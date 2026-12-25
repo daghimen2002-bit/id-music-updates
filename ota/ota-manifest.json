@@ -1,10 +1,10 @@
 {
-  "otaVersion": 14,
-  "label": "v2.2.7",
+  "otaVersion": 15,
+  "label": "v2.2.8",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إظهار رسالة خطأ واضحة عند فشل التنزيل أو رفض الرابط (401/403/404/410) بدلاً من التعلق عند 2%، إضافة ترميز آمن للروابط، وتجاوز كاش التحديثات الهوائية (5 دقائق) تلقائياً.",
-  "notesEn": "Show exact download error alerts and fail fast on 401/403/404/410 links instead of sticking at 2%, encode spaces in URLs, and bust OTA manifest CDN cache.",
+  "notesAr": "استبدال فحص HEAD بفحص GET Range شفاف لإظهار حالة HTTP وحجم الملف أو سبب الخطأ مباشرةً أسفل شريط التنزيل بدلاً من التعليق الصامت عند 2%.",
+  "notesEn": "Replace HEAD check with transparent Range: bytes=0-0 probe to display exact HTTP status, file size, or error directly under the download bar.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "d3ff5852f72140d74124949cf0f159f6375d7dddf1a2e2cc0892e38545497391",
+  "sha256": "d183e3fd6fc14dfd8715142b40cd69cd5667deef2b80f4423990125dd0e6f6f8",
   "mandatory": false
 }
