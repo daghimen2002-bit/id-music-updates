@@ -1,10 +1,10 @@
 {
-  "otaVersion": 28,
-  "label": "v2.4.4",
+  "otaVersion": 29,
+  "label": "v2.4.5",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح جذري لتهنيج الأزرار والبطء: إزالة الظلال الشفافة الثقيلة عن الشريط السفلي والمشغل المصغر، إزالة توهج النص المموّه (textShadowRadius) عن الكلمات، تخفيف التمويه (blurRadius)، تقليل معدل تحديث الكلمات إلى 180ms، وتأخير حفظ الإعدادات 400ms لعدم تعطيل استجابة الأزرار.",
-  "notesEn": "Fix button lag & freezing: remove expensive translucent CoreAnimation shadowRadius passes from tab bar/mini-player/cards, remove CPU textShadowRadius blur from lyrics, lower GPU blurRadius, reduce lyric timer from 90ms to 180ms, and debounce KV persistence writes.",
+  "notesAr": "إصلاح السبب الأكبر لتهنيج الأزرار أثناء التنزيل (تحديد معدل تحديث نسبة التحميل 53%/88% بدلاً من مئات المرات في الثانية!)، فصل المشغل المصغر عن شريط التبويب السفلي نهائياً لمنع التداخل، وإزالة آخر توهج نص ثقيل من شاشة الكلمات.",
+  "notesEn": "Fix major freeze caused by unthrottled onDownloadProgress bridge events (throttle to ~350-450ms & integer %), fix floating mini-player overlapping bottom tab bar via flex layout, and remove remaining textShadowRadius blur in NowPlayingModal.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "492d2a67c6c2a375bd731818693671c7f4ec9051c4ec0bbbc3d6cd3e70f225ba",
+  "sha256": "aba5ed00e92ebe9aa39752e1c18d1f85a9698e4144edae05bb198c24e8549aee",
   "mandatory": false
 }
