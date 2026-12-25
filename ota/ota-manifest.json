@@ -1,10 +1,10 @@
 {
-  "otaVersion": 38,
-  "label": "v2.5.8",
+  "otaVersion": 39,
+  "label": "v2.5.9",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة حارس 900ms عند القفز وشريط تشخيص صغير يظهر فقط عند حدوث خطأ أو توقف غير متوقع (مصحوب ببناء v2.5.2 الأصلي لإصلاح خيط AVPlayer ودقة مدة الملفات المحلية وإعادة التشغيل عند التعليق)",
-  "notesEn": "Add 900ms seek toggle guard and compact diagnostic pill shown only on unexpected AVPlayer stop/stall/error (paired with native v2.5.2 thread-safe timeObserver, precise asset timing & stall auto-retry)",
+  "notesAr": "Fix seek/lyric-tap stops, smooth drag scrubber, auto-play on lyric tap, hard-stop UI sync, and smarter synced lyrics",
+  "notesEn": "Fix seek/lyric-tap stops, smooth drag scrubber, auto-play on lyric tap, hard-stop UI sync, and smarter synced lyrics",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "7d006d73944ba8772d3162f80b6d29eb063c44537cbd447ff6104eacad71a808",
+  "sha256": "a6805effd86d2dc7e14dc3f84938504c46fccc48b752785ed65f06be1ded2b31",
   "mandatory": false
 }
