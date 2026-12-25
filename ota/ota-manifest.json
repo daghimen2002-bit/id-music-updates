@@ -1,10 +1,10 @@
 {
-  "otaVersion": 24,
-  "label": "v2.3.6",
+  "otaVersion": 25,
+  "label": "v2.4.1",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تنظيف وتسريع الشريط السفلي في شاشة المشغّل: حذف الأزرار المكررة (الكلمات والانتظار الموجودة أصلاً بالأعلى) وزر AirPlay البطيء، والإبقاء فقط على زري «الاهتزاز» و«مؤقت النوم» بشكل أنيق وفوري الاستجابة، مع تسريع استجابة شاشة المشغّل.",
-  "notesEn": "Clean up and speed up NowPlayingModal bottom bar: remove redundant Lyrics/Queue duplicates (already in top switcher) and unreliable behind-modal AirPlay button, keep sleek instant Liquid Glass Haptics and Sleep Timer pills, and reduce lyrics render interval load.",
+  "notesAr": "إضافة جلب تلقائي لصورة الغلاف الأصلية عالية الدقة (600×600) واسم الفنان/الألبوم الحقيقي للأغاني المستوردة من الملفات عبر iTunes وDeezer، وتحسين تنظيف أسماء الملفات لجلب الكلمات المتزامنة (LRCLIB) للأغاني العربية والإنجليزية المستوردة.",
+  "notesEn": "Automatically fetch original high-res album cover artwork (600×600) and canonical artist/album metadata from iTunes/Deezer for imported Files tracks, and upgrade LRCLIB synced lyrics matching for noisy Arabic & English filenames.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "0aa392a62219acf81f27c44be370e9da4f068bb2ffc65173aa8e5364c76f65fe",
+  "sha256": "e22ae37a7dda399a402d470beab55dd9e09099b1a71ddf34c565573083dbc12e",
   "mandatory": false
 }
