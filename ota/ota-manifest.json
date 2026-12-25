@@ -1,10 +1,10 @@
 {
-  "otaVersion": 1,
-  "label": "v2.0.1",
+  "otaVersion": 2,
+  "label": "v2.0.2",
   "minBinaryVersion": "2.0.0",
-  "notesAr": "الإصدار الأولي من محرك التحديث الهوائي الفوري لـ iD Music.",
-  "notesEn": "Initial Instant OTA bundle for iD Music v2.0.0.",
+  "notesAr": "إضافة تسجيل الدخول بحساب Google والمزامنة السحابية الفورية لسجل الاستماع والمفضلة والقوائم بين الآيفون والآيباد.",
+  "notesEn": "Added Google Sign-In and instant Firestore cloud sync for listening history, favorites, and playlists.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9e1f416a5d08d4d8928858d4001157c5bede7e9dfc61dd909e9d02080e0d666f",
+  "sha256": "48acee18183fc7ede78159013554849b0fbeaf749372c3b8757e13c9bc13b34a",
   "mandatory": false
 }
