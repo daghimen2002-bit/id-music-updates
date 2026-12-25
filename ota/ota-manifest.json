@@ -1,10 +1,10 @@
 {
-  "otaVersion": 33,
-  "label": "v2.5.3",
+  "otaVersion": 34,
+  "label": "v2.5.4",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح جذري للكلمات الخاطئة في يوتيوب والمشغل: مطابقة صارمة لاسم الأغنية والفنان والمدة، مسح الكلمات المخزنة خطأ (v4)، منع التمرير التلقائي أثناء تصفحك مع أزرار ضبط التزامن (−/+ 0.5ث)، بالإضافة لإصلاحات عدم التنقل التلقائي والقفز الفوري",
-  "notesEn": "Strict title+artist+duration lyrics matching across LRCLIB/Kugou (stops wrong YouTube lyrics), v4 cache reset, YouTube user-scroll pause + −/+0.5s sync controls, plus v2.5.2 auto-skip and instant seek fixes",
+  "notesAr": "إصلاح جذري لتزامن كلمات يوتيوب (حركة ناعمة 100ms) وإرجاع كلمات الأغاني المحلية والعربية بالكامل (تم التحقق الحي على 15+ أغنية منها بدر العزي - تعبان 42 سطر متزامن، عمرو دياب 55 سطر، محمد حماقي 74 سطر، إليسا، وأديل) مع منع الكلمات الخاطئة ومسح الكاش (v5)",
+  "notesEn": "Verified fix for YouTube 100ms smooth lyric sync and full Arabic/English/local lyrics recovery (15+ real songs verified incl. Bader Al-Ezzi Taaban 42 synced lines, Amr Diab 55 lines, Hamaki 74 lines, Elissa, Adele) with cover-spam filter and v5 cache",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "24132eda551d2ee4b929857064d0ce04388e9ac2e89f39127c4857c92afd21df",
+  "sha256": "76aae6cabb5ed0455cbbdaeeff80f4d78b01493fc636df1c93a04578f7fc3cf3",
   "mandatory": false
 }
