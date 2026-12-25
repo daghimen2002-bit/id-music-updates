@@ -1,10 +1,10 @@
 {
-  "otaVersion": 5,
-  "label": "v2.1.1",
+  "otaVersion": 6,
+  "label": "v2.1.2",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح زر إيقاف/تشغيل الأغنية فوراً، تفعيل الكلمات المتزامنة المضيئة بإزالة وصف Archive، بحث عربي ذكي يمنع النتائج الغريبة والأذكار غير المطابقة ويرفع الأغنية الصحيحة أولاً، وتحسين أزرار المشغّل وشريط التبديل العلوي.",
-  "notesEn": "Fix Play/Pause button toggle immediately, fix synced LRCLIB lyrics loading by removing Archive notes leak, smart Arabic relevance search ranking (removes Bengali/Quran spam), and crisp monochrome Apple Music icons.",
+  "notesAr": "إصلاح جذري للكلمات المتزامنة المضيئة بتجاهل أي وصف Archive محفوظ قديماً وجلب كلمات LRCLIB تلقائياً، بحث فوري أثناء الكتابة مع فلاتر YouTube وAudius وJamendo، وإضافة بطاقة مفاتيح البحث الرسمية في الإعدادات.",
+  "notesEn": "Fix synced glowing LRCLIB lyrics by ignoring junk saved Archive metadata notes, add instant search-as-you-type with YouTube/Audius/Jamendo filters, and on-device API keys card in Settings.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "73e7377c4cebc69124fd1114ead60b1f7b53dcd8077de55c3c5a976dac498666",
+  "sha256": "b6cb27b4a46760ba8dd82989a6445ea2fbb0f70862e75825180f117e511a87c5",
   "mandatory": false
 }
