@@ -1,10 +1,10 @@
 {
-  "otaVersion": 21,
-  "label": "v2.3.3",
+  "otaVersion": 22,
+  "label": "v2.3.4",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تفعيل المزامنة التلقائية للتنزيلات والمجلدات بين الآيفون والآيباد على نفس حساب Google: أي أغنية تنزّلها من رابط عام أو Audius/Archive تُضاف وتُنزَّل محلياً تلقائياً على جهازك الآخر عند فتح التطبيق أو الضغط على مزامنة الآن.",
-  "notesEn": "Enable two-way automatic cloud sync for downloaded tracks and file folders across iPhone & iPad on the same Google account: tracks with valid public URLs auto-download locally onto the other device on launch, foreground resume, or Sync Now.",
+  "notesAr": "إصلاح تشغيل الأغاني المنزّلة (تحديث مسار الملفات تلقائياً بعد تحديث التطبيق + ترتيب صيغ M4A/MP3 المتوافقة مع iOS أولاً وتحذير صيغ WEBM/OPUS غير المدعومة)، إصلاح جلب الكلمات المتزامنة للملفات المحلية بفصل اسم الفنان عن العنوان تلقائياً، وإصلاح خلل المزامنة التلقائية بين الآيفون والآيباد.",
+  "notesEn": "Fix local downloaded track playback (auto-rebase iOS container path on startup + prioritize M4A/MP3 and warn on unsupported WEBM/OPUS), fix LRCLIB synced lyrics for downloaded files by parsing Artist - Title and ignoring placeholder artists, and fix React 18 synchronous merge bug in cross-device cloud sync.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "09045e705d38ca2ff3f7939964fae27e86369e40cfcf8c7d6015529046f6e750",
+  "sha256": "ef5e664bc8b01f6bfc81050b47537cd0732087355f0c60bb798863b91fa001aa",
   "mandatory": false
 }
