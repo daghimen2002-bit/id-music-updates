@@ -1,10 +1,10 @@
 {
-  "otaVersion": 18,
-  "label": "v2.2.10",
+  "otaVersion": 19,
+  "label": "v2.3.1",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحويل مشغّل YouTube المدمج إلى مشغّل عائم مستمر (Mini-Player) فوق شريط التبويبات عند الرجوع للخلف داخل التطبيق، فلا يتوقف الفيديو أثناء التصفح مع أزرار تشغيل/إيقاف وإغلاق.",
-  "notesEn": "Convert built-in YouTube player to a persistent floating mini-dock above the tab bar when collapsing inside the app, so playback continues while browsing with Play/Pause and Close controls.",
+  "notesAr": "إعادة تصميم الواجهة بالكامل بأسلوب Liquid Glass / Acrylic الشفاف مع إضاءة خلفية ناعمة وشريط تبويبات عائم، وإضافة مدير ملفات متكامل داخل «ملفاتي بدون إنترنت» (المجلدات، نقل الملفات، البحث والفرز، تنظيف المكررات، إحصاءات المساحة والمدة، تنزيل الروابط المباشرة، وعرض سرعة التنزيل الفعلية).",
+  "notesEn": "Full Liquid Glass / Acrylic UI redesign with ambient aurora backdrop and floating glass tab pill, plus an upgraded offline File Manager (folders, move, search/sort, duplicate cleaner, stats bar, direct media URL download, and live download speed).",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9c2ab617091d6302c3dcf04f21b4e34fa45253eeb502d0d8c6a71819be77b27d",
+  "sha256": "a5fc01ccb01299d34934cc9b294eb998005acd3eab5d455dc150ab82fd67a478",
   "mandatory": false
 }
