@@ -1,10 +1,10 @@
 {
-  "otaVersion": 29,
-  "label": "v2.4.5",
+  "otaVersion": 30,
+  "label": "v2.5.0",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح السبب الأكبر لتهنيج الأزرار أثناء التنزيل (تحديد معدل تحديث نسبة التحميل 53%/88% بدلاً من مئات المرات في الثانية!)، فصل المشغل المصغر عن شريط التبويب السفلي نهائياً لمنع التداخل، وإزالة آخر توهج نص ثقيل من شاشة الكلمات.",
-  "notesEn": "Fix major freeze caused by unthrottled onDownloadProgress bridge events (throttle to ~350-450ms & integer %), fix floating mini-player overlapping bottom tab bar via flex layout, and remove remaining textShadowRadius blur in NowPlayingModal.",
+  "notesAr": "دعم شارة اهتزاز آبل (Apple Haptics ✓) للتبديل التلقائي الذكي في نسخة iD Music v2.5.0 مع الحفاظ على كامل تحسينات الأداء والكلمات.",
+  "notesEn": "Add Apple Haptics badge support for smart MAMusicHapticsManager handoff in v2.5.0 while keeping all speed & lyrics upgrades.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "aba5ed00e92ebe9aa39752e1c18d1f85a9698e4144edae05bb198c24e8549aee",
+  "sha256": "a7884f9f024bb417cad3c65a751564f8bcb28a6b0457c4cf18d37cfc7890e7af",
   "mandatory": false
 }
