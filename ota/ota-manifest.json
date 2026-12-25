@@ -1,10 +1,10 @@
 {
-  "otaVersion": 11,
-  "label": "v2.2.4",
+  "otaVersion": 12,
+  "label": "v2.2.5",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "ربط رابط الخادم https://media-api-gamma.vercel.app في إعدادات جلب الصيغ والتنزيل داخل التطبيق.",
-  "notesEn": "Connect API_BASE_URL to https://media-api-gamma.vercel.app for URL Format Fetcher.",
+  "notesAr": "عرض تفاصيل رسالة الخطأ الفعلية من السيرفر (حقل detail في FastAPI) بدلاً من الاكتفاء بـ HTTP 400.",
+  "notesEn": "Display actual FastAPI detail error message from server instead of generic HTTP 400.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "baa59b1632163880c02d349a84f450e21cd5d67105bccdecc6b32f04d1cde545",
+  "sha256": "33262e9cc864d56b22f04d378342cacbbc59454ac9aa43f3c8235aed91a1c07a",
   "mandatory": false
 }
