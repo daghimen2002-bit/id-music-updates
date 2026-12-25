@@ -1,10 +1,10 @@
 {
-  "otaVersion": 20,
-  "label": "v2.3.2",
+  "otaVersion": 21,
+  "label": "v2.3.3",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إنزال شريط أزرار الرجوع والإغلاق والمفضلة في مشغّل YouTube أسفل شريط الساعة والبطارية والواي فاي بشكل تلقائي على كل أجهزة iPhone وiPad، مع تنظيف الأقواس الفارغة من عناوين الأغاني.",
-  "notesEn": "Add dynamic iOS safe-area top padding to full-screen YouTubePlayerModal so top controls sit cleanly below the status bar / Dynamic Island on all iPhones and iPads, and strip empty () brackets from cleaned track titles.",
+  "notesAr": "تفعيل المزامنة التلقائية للتنزيلات والمجلدات بين الآيفون والآيباد على نفس حساب Google: أي أغنية تنزّلها من رابط عام أو Audius/Archive تُضاف وتُنزَّل محلياً تلقائياً على جهازك الآخر عند فتح التطبيق أو الضغط على مزامنة الآن.",
+  "notesEn": "Enable two-way automatic cloud sync for downloaded tracks and file folders across iPhone & iPad on the same Google account: tracks with valid public URLs auto-download locally onto the other device on launch, foreground resume, or Sync Now.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "6874d3f674bc9ee7bf319dd6c0f5568cae3ed6510431eae72f677ad6c3899bf5",
+  "sha256": "09045e705d38ca2ff3f7939964fae27e86369e40cfcf8c7d6015529046f6e750",
   "mandatory": false
 }
