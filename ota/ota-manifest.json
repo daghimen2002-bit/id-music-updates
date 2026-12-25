@@ -1,10 +1,10 @@
 {
-  "otaVersion": 23,
-  "label": "v2.3.5",
+  "otaVersion": 24,
+  "label": "v2.3.6",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة زر الحذف (×) بجانب كل أغنية داخل قائمة «المنزّلة» في المكتبة مع تأكيد الحذف، بالإضافة إلى زر «حذف الملف» مباشرةً داخل رسالة تنبيه صيغ WEBM/OPUS غير المدعومة.",
-  "notesEn": "Add a delete (×) button with confirmation to every track in Library → Downloaded, plus a direct Delete File button inside the unsupported WEBM/OPUS alert.",
+  "notesAr": "تنظيف وتسريع الشريط السفلي في شاشة المشغّل: حذف الأزرار المكررة (الكلمات والانتظار الموجودة أصلاً بالأعلى) وزر AirPlay البطيء، والإبقاء فقط على زري «الاهتزاز» و«مؤقت النوم» بشكل أنيق وفوري الاستجابة، مع تسريع استجابة شاشة المشغّل.",
+  "notesEn": "Clean up and speed up NowPlayingModal bottom bar: remove redundant Lyrics/Queue duplicates (already in top switcher) and unreliable behind-modal AirPlay button, keep sleek instant Liquid Glass Haptics and Sleep Timer pills, and reduce lyrics render interval load.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "fc85765243cc6c3102f41936fbaab65567d354ef8e6b82c0b2d5fc221dc1a2f8",
+  "sha256": "0aa392a62219acf81f27c44be370e9da4f068bb2ffc65173aa8e5364c76f65fe",
   "mandatory": false
 }
