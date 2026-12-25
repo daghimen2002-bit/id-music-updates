@@ -1,10 +1,10 @@
 {
-  "otaVersion": 37,
-  "label": "v2.5.7",
+  "otaVersion": 38,
+  "label": "v2.5.8",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح توقف التشغيل بعد القفز من الشريط السفلي أو الكلمات (إزالة استئناف 350ms المتضارب + مزامنة الشريط السفلي فوراً مع الكلمات)، ومصحوب ببناء v2.5.1 الأصلي لإصلاح القفز وبيانات Apple Music Haptics",
-  "notesEn": "Fix playback stopping after scrub-bar or lyric tap seek (remove conflicting 350ms resume timer + instant scrub bar smoothTime sync), paired with native v2.5.1 buffer-safe seek & Apple Music Haptics metadata",
+  "notesAr": "إضافة حارس 900ms عند القفز وشريط تشخيص صغير يظهر فقط عند حدوث خطأ أو توقف غير متوقع (مصحوب ببناء v2.5.2 الأصلي لإصلاح خيط AVPlayer ودقة مدة الملفات المحلية وإعادة التشغيل عند التعليق)",
+  "notesEn": "Add 900ms seek toggle guard and compact diagnostic pill shown only on unexpected AVPlayer stop/stall/error (paired with native v2.5.2 thread-safe timeObserver, precise asset timing & stall auto-retry)",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "000417be343eef9f5aa990455a5997156c64536a6c271dea1b8444d95a5aafb5",
+  "sha256": "7d006d73944ba8772d3162f80b6d29eb063c44537cbd447ff6104eacad71a808",
   "mandatory": false
 }
