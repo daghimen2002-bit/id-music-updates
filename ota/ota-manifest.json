@@ -1,10 +1,10 @@
 {
-  "otaVersion": 22,
-  "label": "v2.3.4",
+  "otaVersion": 23,
+  "label": "v2.3.5",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح تشغيل الأغاني المنزّلة (تحديث مسار الملفات تلقائياً بعد تحديث التطبيق + ترتيب صيغ M4A/MP3 المتوافقة مع iOS أولاً وتحذير صيغ WEBM/OPUS غير المدعومة)، إصلاح جلب الكلمات المتزامنة للملفات المحلية بفصل اسم الفنان عن العنوان تلقائياً، وإصلاح خلل المزامنة التلقائية بين الآيفون والآيباد.",
-  "notesEn": "Fix local downloaded track playback (auto-rebase iOS container path on startup + prioritize M4A/MP3 and warn on unsupported WEBM/OPUS), fix LRCLIB synced lyrics for downloaded files by parsing Artist - Title and ignoring placeholder artists, and fix React 18 synchronous merge bug in cross-device cloud sync.",
+  "notesAr": "إضافة زر الحذف (×) بجانب كل أغنية داخل قائمة «المنزّلة» في المكتبة مع تأكيد الحذف، بالإضافة إلى زر «حذف الملف» مباشرةً داخل رسالة تنبيه صيغ WEBM/OPUS غير المدعومة.",
+  "notesEn": "Add a delete (×) button with confirmation to every track in Library → Downloaded, plus a direct Delete File button inside the unsupported WEBM/OPUS alert.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "ef5e664bc8b01f6bfc81050b47537cd0732087355f0c60bb798863b91fa001aa",
+  "sha256": "fc85765243cc6c3102f41936fbaab65567d354ef8e6b82c0b2d5fc221dc1a2f8",
   "mandatory": false
 }
