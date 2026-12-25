@@ -1,10 +1,10 @@
 {
-  "otaVersion": 26,
-  "label": "v2.4.2",
+  "otaVersion": 27,
+  "label": "v2.4.3",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "توحيد الأحرف المشابهة (مثل е الروسية) وحذف لواحق الريمكس (Deep House/Remix) عند البحث عن الكلمات، مع إضافة مصدر بديل مجاني (api.lyrics.ovh) عندما لا تتوفر الكلمات في LRCLIB.",
-  "notesEn": "Normalize Cyrillic homoglyphs, strip remix/genre suffixes for LRCLIB lookups, and add free api.lyrics.ovh plain-lyrics fallback when LRCLIB has no match.",
+  "notesAr": "إضافة مصدر كلمات متزامنة جديد (Kugou Synced LRC) بجانب LRCLIB وlyrics.ovh مع إعادة جلب الكلمات تلقائياً بعد تحديث اسم الأغنية/الفنان وكاش جديد (v3)، وإصلاح جذري للتعليق والبطء عبر تقليل إعادة الرسم بأكثر من 85% (React.memo + throttling لتحديثات التشغيل + تخفيف ضغط الغلاف المموّه).",
+  "notesEn": "Add Kugou HTTPS synced LRC lyrics source alongside LRCLIB and api.lyrics.ovh, auto re-fetch lyrics after metadata enrichment/rename (cache v3), and fix app lag/freezing by deduplicating/throttling playback state updates (85%+ fewer root re-renders), memoizing AcrylicBackdrop/TrackRow, unmounting hidden NowPlayingModal blur tree, and cutting GPU blurRadius.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b50fd581025b49d7d04437967d1ee3c2e7dd5f14389c49520b9e9a37a4d583fa",
+  "sha256": "3eea8e5b30b7bce7941a506f3e3c17b1338271abc82fb8ff2d6259a9d08a86bb",
   "mandatory": false
 }
