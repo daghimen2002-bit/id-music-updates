@@ -1,10 +1,10 @@
 {
-  "otaVersion": 34,
-  "label": "v2.5.4",
+  "otaVersion": 35,
+  "label": "v2.5.5",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح جذري لتزامن كلمات يوتيوب (حركة ناعمة 100ms) وإرجاع كلمات الأغاني المحلية والعربية بالكامل (تم التحقق الحي على 15+ أغنية منها بدر العزي - تعبان 42 سطر متزامن، عمرو دياب 55 سطر، محمد حماقي 74 سطر، إليسا، وأديل) مع منع الكلمات الخاطئة ومسح الكاش (v5)",
-  "notesEn": "Verified fix for YouTube 100ms smooth lyric sync and full Arabic/English/local lyrics recovery (15+ real songs verified incl. Bader Al-Ezzi Taaban 42 synced lines, Amr Diab 55 lines, Hamaki 74 lines, Elissa, Adele) with cover-spam filter and v5 cache",
+  "notesAr": "إصلاح توقف الأغنية وحركة الكلمات لوحدها بعد الضغط على سطر: تجميد الكلمات فوراً عند التحميل أو التوقف (سقف 0.6ث/0.7ث)، استئناف التشغيل تلقائياً بعد القفز في AVPlayer ويوتيوب، وحارس 4 ثوانٍ بعد القفز لمنع أي إيقاف مفاجئ",
+  "notesEn": "Fix seek stall & runaway lyrics: freeze lyrics immediately during buffering/stalls (0.6s/0.7s drift cap), auto-resume after lyric tap seek on both AVPlayer and YouTube, and add 4s post-seek onTrackEnded guard",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "76aae6cabb5ed0455cbbdaeeff80f4d78b01493fc636df1c93a04578f7fc3cf3",
+  "sha256": "781d7f07ad3396daccd6e4620aa73d5aede698628cb0f998f801a9164aee47a1",
   "mandatory": false
 }
