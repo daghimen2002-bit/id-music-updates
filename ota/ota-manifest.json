@@ -1,10 +1,10 @@
 {
-  "otaVersion": 19,
-  "label": "v2.3.1",
+  "otaVersion": 20,
+  "label": "v2.3.2",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إعادة تصميم الواجهة بالكامل بأسلوب Liquid Glass / Acrylic الشفاف مع إضاءة خلفية ناعمة وشريط تبويبات عائم، وإضافة مدير ملفات متكامل داخل «ملفاتي بدون إنترنت» (المجلدات، نقل الملفات، البحث والفرز، تنظيف المكررات، إحصاءات المساحة والمدة، تنزيل الروابط المباشرة، وعرض سرعة التنزيل الفعلية).",
-  "notesEn": "Full Liquid Glass / Acrylic UI redesign with ambient aurora backdrop and floating glass tab pill, plus an upgraded offline File Manager (folders, move, search/sort, duplicate cleaner, stats bar, direct media URL download, and live download speed).",
+  "notesAr": "إنزال شريط أزرار الرجوع والإغلاق والمفضلة في مشغّل YouTube أسفل شريط الساعة والبطارية والواي فاي بشكل تلقائي على كل أجهزة iPhone وiPad، مع تنظيف الأقواس الفارغة من عناوين الأغاني.",
+  "notesEn": "Add dynamic iOS safe-area top padding to full-screen YouTubePlayerModal so top controls sit cleanly below the status bar / Dynamic Island on all iPhones and iPads, and strip empty () brackets from cleaned track titles.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a5fc01ccb01299d34934cc9b294eb998005acd3eab5d455dc150ab82fd67a478",
+  "sha256": "6874d3f674bc9ee7bf319dd6c0f5568cae3ed6510431eae72f677ad6c3899bf5",
   "mandatory": false
 }
