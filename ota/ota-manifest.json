@@ -1,10 +1,10 @@
 {
-  "otaVersion": 25,
-  "label": "v2.4.1",
+  "otaVersion": 26,
+  "label": "v2.4.2",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة جلب تلقائي لصورة الغلاف الأصلية عالية الدقة (600×600) واسم الفنان/الألبوم الحقيقي للأغاني المستوردة من الملفات عبر iTunes وDeezer، وتحسين تنظيف أسماء الملفات لجلب الكلمات المتزامنة (LRCLIB) للأغاني العربية والإنجليزية المستوردة.",
-  "notesEn": "Automatically fetch original high-res album cover artwork (600×600) and canonical artist/album metadata from iTunes/Deezer for imported Files tracks, and upgrade LRCLIB synced lyrics matching for noisy Arabic & English filenames.",
+  "notesAr": "توحيد الأحرف المشابهة (مثل е الروسية) وحذف لواحق الريمكس (Deep House/Remix) عند البحث عن الكلمات، مع إضافة مصدر بديل مجاني (api.lyrics.ovh) عندما لا تتوفر الكلمات في LRCLIB.",
+  "notesEn": "Normalize Cyrillic homoglyphs, strip remix/genre suffixes for LRCLIB lookups, and add free api.lyrics.ovh plain-lyrics fallback when LRCLIB has no match.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "e22ae37a7dda399a402d470beab55dd9e09099b1a71ddf34c565573083dbc12e",
+  "sha256": "b50fd581025b49d7d04437967d1ee3c2e7dd5f14389c49520b9e9a37a4d583fa",
   "mandatory": false
 }
