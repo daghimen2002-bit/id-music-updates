@@ -1,10 +1,10 @@
 {
-  "otaVersion": 10,
-  "label": "v2.2.3",
+  "otaVersion": 11,
+  "label": "v2.2.4",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تنظيف واجهة «جلب الصيغ والتنزيل من رابط»: إزالة خانة API_BASE_URL وزر حفظ وشارة الخادم وعنوان (POST /extract)، والإبقاء فقط على خانة الرابط وزر جلب وقائمة ملفاتي بدون إنترنت مع الإبقاء على API_BASE_URL مخفياً داخل ملف الإعداد.",
-  "notesEn": "Clean up URL Format Fetcher UI: remove API_BASE_URL input, Save button, Server badge, and (POST /extract) subtitle; keep only URL input, Fetch button, Quality Picker Sheet, active downloads, and Offline My Files list.",
+  "notesAr": "ربط رابط الخادم https://media-api-gamma.vercel.app في إعدادات جلب الصيغ والتنزيل داخل التطبيق.",
+  "notesEn": "Connect API_BASE_URL to https://media-api-gamma.vercel.app for URL Format Fetcher.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "675b2ab2103b36a211d8a160fe12e5b3f9fa7faa41ad65acc4b85bd166f15989",
+  "sha256": "baa59b1632163880c02d349a84f450e21cd5d67105bccdecc6b32f04d1cde545",
   "mandatory": false
 }
