@@ -1,10 +1,10 @@
 {
-  "otaVersion": 6,
-  "label": "v2.1.2",
+  "otaVersion": 8,
+  "label": "v2.2.1",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح جذري للكلمات المتزامنة المضيئة بتجاهل أي وصف Archive محفوظ قديماً وجلب كلمات LRCLIB تلقائياً، بحث فوري أثناء الكتابة مع فلاتر YouTube وAudius وJamendo، وإضافة بطاقة مفاتيح البحث الرسمية في الإعدادات.",
-  "notesEn": "Fix synced glowing LRCLIB lyrics by ignoring junk saved Archive metadata notes, add instant search-as-you-type with YouTube/Audius/Jamendo filters, and on-device API keys card in Settings.",
+  "notesAr": "إزالة الشريط المتحرك تحت السطر، تفعيل إضاءة الكلمات كلمةً بكلمة بالأبيض الساطع بسلاسة (Apple Music Sing)، إصلاح ظهور كلمات إنجليزية خاطئة لأغنية علوش بمطابقة اسم الفنان بصرامة، وإزالة بطاقة مفاتيح البحث من الإعدادات وشريط التحذير من البحث.",
+  "notesEn": "Remove moving line progress bar, add smooth word-by-word glowing white lyrics, fix wrong-artist LRCLIB lyrics (strict artist matching + cache v2), remove API keys card from Settings & red warning banner from Search.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b6cb27b4a46760ba8dd82989a6445ea2fbb0f70862e75825180f117e511a87c5",
+  "sha256": "ef8d98b5bf4e606eac51219f72edc8f77d4aaa6f7e24b4dfe65d1a61728a85d4",
   "mandatory": false
 }
