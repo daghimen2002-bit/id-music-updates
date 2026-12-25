@@ -1,10 +1,10 @@
 {
-  "otaVersion": 8,
-  "label": "v2.2.1",
+  "otaVersion": 9,
+  "label": "v2.2.2",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إزالة الشريط المتحرك تحت السطر، تفعيل إضاءة الكلمات كلمةً بكلمة بالأبيض الساطع بسلاسة (Apple Music Sing)، إصلاح ظهور كلمات إنجليزية خاطئة لأغنية علوش بمطابقة اسم الفنان بصرامة، وإزالة بطاقة مفاتيح البحث من الإعدادات وشريط التحذير من البحث.",
-  "notesEn": "Remove moving line progress bar, add smooth word-by-word glowing white lyrics, fix wrong-artist LRCLIB lyrics (strict artist matching + cache v2), remove API keys card from Settings & red warning banner from Search.",
+  "notesAr": "إضافة قسم «جلب من رابط وملفاتي» داخل المكتبة (متوافق 100% مع OTA بدون أي تعديل أصلي): إدخال رابط مع زر جلب عبر POST API_BASE_URL/extract، قائمة اختيار الصيغة والجودة مقسّمة إلى صوت (MP3/M4A) وفيديو (MP4)، مدير تنزيلات بشريط تقدم مباشر، وقائمة ملفاتي بدون إنترنت مع إعادة التسمية والحذف والتشغيل المباشر.",
+  "notesEn": "Add OTA-safe URL Fetcher & My Files section inside Library: POST API_BASE_URL/extract URL fetcher, Audio/Video Quality Picker Sheet, live Download Manager progress bars, and Offline My Files list with rename/delete/play.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "ef8d98b5bf4e606eac51219f72edc8f77d4aaa6f7e24b4dfe65d1a61728a85d4",
+  "sha256": "ea9fea910153e7f6df45d4fef2a124c584b750793ac266962666565342e04461",
   "mandatory": false
 }
