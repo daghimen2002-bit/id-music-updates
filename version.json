@@ -1,0 +1,10 @@
+{
+  "version": "1.1.0",
+  "build": 2,
+  "titleAr": "تحديث iD Music v1.1.0",
+  "titleEn": "iD Music v1.1.0 Update",
+  "notesAr": "إصلاح تشويش الأيقونات والأغلفة، تسريع البحث 10× مع دعم Deezer للعربية، اهتزاز iPhone مع الإيقاع (Music Haptics)، فحص التحديثات التلقائي، ونسخ احتياطي للسجل والمكتبة.",
+  "notesEn": "Fixed stretched artwork/waveform overflow, 10× faster progressive search with Deezer Arabic catalog, CoreHaptics beat-synced vibrations, automatic update checker, and library backup export/import.",
+  "downloadURL": "https://github.com/daghimen2002-bit/id-music-ios/releases/latest",
+  "mandatory": false
+}
