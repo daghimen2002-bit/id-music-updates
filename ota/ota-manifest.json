@@ -1,10 +1,10 @@
 {
-  "otaVersion": 13,
-  "label": "v2.2.6",
+  "otaVersion": 14,
+  "label": "v2.2.7",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحديث قارئ استجابة formats لدعم الحقول url وformat_id وext وquality وduration (مع بقاء دعم download_url وid).",
-  "notesEn": "Update formats response parser to accept url, format_id, ext, quality, and duration (while keeping download_url and id compatibility).",
+  "notesAr": "إظهار رسالة خطأ واضحة عند فشل التنزيل أو رفض الرابط (401/403/404/410) بدلاً من التعلق عند 2%، إضافة ترميز آمن للروابط، وتجاوز كاش التحديثات الهوائية (5 دقائق) تلقائياً.",
+  "notesEn": "Show exact download error alerts and fail fast on 401/403/404/410 links instead of sticking at 2%, encode spaces in URLs, and bust OTA manifest CDN cache.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "4702cc65fbd64d4d1a1642b39548d9374d0a57d30872b0f481eac0fbcf87d19c",
+  "sha256": "d3ff5852f72140d74124949cf0f159f6375d7dddf1a2e2cc0892e38545497391",
   "mandatory": false
 }
