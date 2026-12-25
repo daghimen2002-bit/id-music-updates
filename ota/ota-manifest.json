@@ -1,10 +1,10 @@
 {
-  "otaVersion": 32,
-  "label": "v2.5.2",
+  "otaVersion": 33,
+  "label": "v2.5.3",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "منع التنقل التلقائي منتصف الأغنية، إصلاح القفز الفوري عند الضغط على أي سطر في الكلمات، إزالة التقديم المبكر وإضافة زر ضبط تزامن الكلمات (−/+ 0.5ث)",
-  "notesEn": "Fix mid-song auto-skipping, instant lyric tap seek with stale-time guard, remove early lyric offsets, and add −/+ 0.5s lyric sync controls",
+  "notesAr": "إصلاح جذري للكلمات الخاطئة في يوتيوب والمشغل: مطابقة صارمة لاسم الأغنية والفنان والمدة، مسح الكلمات المخزنة خطأ (v4)، منع التمرير التلقائي أثناء تصفحك مع أزرار ضبط التزامن (−/+ 0.5ث)، بالإضافة لإصلاحات عدم التنقل التلقائي والقفز الفوري",
+  "notesEn": "Strict title+artist+duration lyrics matching across LRCLIB/Kugou (stops wrong YouTube lyrics), v4 cache reset, YouTube user-scroll pause + −/+0.5s sync controls, plus v2.5.2 auto-skip and instant seek fixes",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9d9dfd9c652cbc46553a9123461a8e32326e74cf3306ff14abc63ccd4b4d09c1",
+  "sha256": "24132eda551d2ee4b929857064d0ce04388e9ac2e89f39127c4857c92afd21df",
   "mandatory": false
 }
