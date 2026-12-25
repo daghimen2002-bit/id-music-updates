@@ -1,10 +1,10 @@
 {
-  "otaVersion": 15,
-  "label": "v2.2.8",
+  "otaVersion": 17,
+  "label": "v2.2.9",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "استبدال فحص HEAD بفحص GET Range شفاف لإظهار حالة HTTP وحجم الملف أو سبب الخطأ مباشرةً أسفل شريط التنزيل بدلاً من التعليق الصامت عند 2%.",
-  "notesEn": "Replace HEAD check with transparent Range: bytes=0-0 probe to display exact HTTP status, file size, or error directly under the download bar.",
+  "notesAr": "ربط تبويب YouTube في البحث مباشرة بنتائج /search مع التشغيل في المشغّل الرسمي المدمج وإضافة أيقونة نسخ الرابط بجانب كل نتيجة.",
+  "notesEn": "Wire YouTube search tab directly to /search results with built-in official player playback and a per-row copy-link button.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "d183e3fd6fc14dfd8715142b40cd69cd5667deef2b80f4423990125dd0e6f6f8",
+  "sha256": "e1781cdd3973fa986f8a2471b0c272091619b4ac822d84d5bef76bbcc23339bd",
   "mandatory": false
 }
