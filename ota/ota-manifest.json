@@ -1,10 +1,10 @@
 {
-  "otaVersion": 3,
-  "label": "v2.0.3",
-  "minBinaryVersion": "2.0.0",
-  "notesAr": "توسيع البحث العربي الذكي (عربي + إنجليزي تلقائياً)، إيجاد المقاطع الكاملة من Archive ورفعها أعلى النتائج، إصلاح شريط فلاتر البحث على iPad RTL، وتحسين أزرار الصفوف.",
-  "notesEn": "Smart Arabic-to-English search expansion, unquoted Archive full-track matching ranked first, fixed RTL filter pills on iPad, and polished TrackRow action buttons.",
+  "otaVersion": 5,
+  "label": "v2.1.1",
+  "minBinaryVersion": "2.1.0",
+  "notesAr": "إصلاح زر إيقاف/تشغيل الأغنية فوراً، تفعيل الكلمات المتزامنة المضيئة بإزالة وصف Archive، بحث عربي ذكي يمنع النتائج الغريبة والأذكار غير المطابقة ويرفع الأغنية الصحيحة أولاً، وتحسين أزرار المشغّل وشريط التبديل العلوي.",
+  "notesEn": "Fix Play/Pause button toggle immediately, fix synced LRCLIB lyrics loading by removing Archive notes leak, smart Arabic relevance search ranking (removes Bengali/Quran spam), and crisp monochrome Apple Music icons.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "8ac7686aca94035618b94256382dbf0722dc6101995d6f698f7f9529d28fcbfd",
+  "sha256": "73e7377c4cebc69124fd1114ead60b1f7b53dcd8077de55c3c5a976dac498666",
   "mandatory": false
 }
