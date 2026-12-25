@@ -1,10 +1,10 @@
 {
-  "otaVersion": 31,
-  "label": "v2.5.1",
+  "otaVersion": 32,
+  "label": "v2.5.2",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح مشكلة تغيير الأغاني تلقائياً بشكل عشوائي (تثبيت مستمعي الأحداث مرة واحدة بدلاً من إعادة تركيبهم كل نصف ثانية مع حماية ضد تكرار onTrackEnded)، وتحسين دقة إضاءة الكلمات لتضيء الكلمة المنطوقة حالياً فقط بوضوح وتوازن زمني أدق (120ms + سقف زمني للفواصل الموسيقية).",
-  "notesEn": "Fix erratic auto-skipping (mount AudioEvents/DownloadEvents once with refs instead of tearing down every 450ms + guard phantom/premature onTrackEnded), and upgrade lyric spotlight so ONLY the currently spoken word glows bright white with capped line pacing and 120ms sync.",
+  "notesAr": "منع التنقل التلقائي منتصف الأغنية، إصلاح القفز الفوري عند الضغط على أي سطر في الكلمات، إزالة التقديم المبكر وإضافة زر ضبط تزامن الكلمات (−/+ 0.5ث)",
+  "notesEn": "Fix mid-song auto-skipping, instant lyric tap seek with stale-time guard, remove early lyric offsets, and add −/+ 0.5s lyric sync controls",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b93cd74b5e9892a52ad22dfb132caae0a9b686ed5aca8298c4ef2739e656465b",
+  "sha256": "9d9dfd9c652cbc46553a9123461a8e32326e74cf3306ff14abc63ccd4b4d09c1",
   "mandatory": false
 }
