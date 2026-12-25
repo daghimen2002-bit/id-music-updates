@@ -1,10 +1,10 @@
 {
-  "otaVersion": 17,
-  "label": "v2.2.9",
+  "otaVersion": 18,
+  "label": "v2.2.10",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "ربط تبويب YouTube في البحث مباشرة بنتائج /search مع التشغيل في المشغّل الرسمي المدمج وإضافة أيقونة نسخ الرابط بجانب كل نتيجة.",
-  "notesEn": "Wire YouTube search tab directly to /search results with built-in official player playback and a per-row copy-link button.",
+  "notesAr": "تحويل مشغّل YouTube المدمج إلى مشغّل عائم مستمر (Mini-Player) فوق شريط التبويبات عند الرجوع للخلف داخل التطبيق، فلا يتوقف الفيديو أثناء التصفح مع أزرار تشغيل/إيقاف وإغلاق.",
+  "notesEn": "Convert built-in YouTube player to a persistent floating mini-dock above the tab bar when collapsing inside the app, so playback continues while browsing with Play/Pause and Close controls.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "e1781cdd3973fa986f8a2471b0c272091619b4ac822d84d5bef76bbcc23339bd",
+  "sha256": "9c2ab617091d6302c3dcf04f21b4e34fa45253eeb502d0d8c6a71819be77b27d",
   "mandatory": false
 }
