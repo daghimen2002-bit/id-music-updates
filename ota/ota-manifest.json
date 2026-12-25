@@ -1,10 +1,10 @@
 {
-  "otaVersion": 30,
-  "label": "v2.5.0",
+  "otaVersion": 31,
+  "label": "v2.5.1",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "دعم شارة اهتزاز آبل (Apple Haptics ✓) للتبديل التلقائي الذكي في نسخة iD Music v2.5.0 مع الحفاظ على كامل تحسينات الأداء والكلمات.",
-  "notesEn": "Add Apple Haptics badge support for smart MAMusicHapticsManager handoff in v2.5.0 while keeping all speed & lyrics upgrades.",
+  "notesAr": "إصلاح مشكلة تغيير الأغاني تلقائياً بشكل عشوائي (تثبيت مستمعي الأحداث مرة واحدة بدلاً من إعادة تركيبهم كل نصف ثانية مع حماية ضد تكرار onTrackEnded)، وتحسين دقة إضاءة الكلمات لتضيء الكلمة المنطوقة حالياً فقط بوضوح وتوازن زمني أدق (120ms + سقف زمني للفواصل الموسيقية).",
+  "notesEn": "Fix erratic auto-skipping (mount AudioEvents/DownloadEvents once with refs instead of tearing down every 450ms + guard phantom/premature onTrackEnded), and upgrade lyric spotlight so ONLY the currently spoken word glows bright white with capped line pacing and 120ms sync.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a7884f9f024bb417cad3c65a751564f8bcb28a6b0457c4cf18d37cfc7890e7af",
+  "sha256": "b93cd74b5e9892a52ad22dfb132caae0a9b686ed5aca8298c4ef2739e656465b",
   "mandatory": false
 }
