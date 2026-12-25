@@ -1,0 +1,10 @@
+{
+  "otaVersion": 1,
+  "label": "v2.0.1",
+  "minBinaryVersion": "2.0.0",
+  "notesAr": "الإصدار الأولي من محرك التحديث الهوائي الفوري لـ iD Music.",
+  "notesEn": "Initial Instant OTA bundle for iD Music v2.0.0.",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
+  "sha256": "9e1f416a5d08d4d8928858d4001157c5bede7e9dfc61dd909e9d02080e0d666f",
+  "mandatory": false
+}
