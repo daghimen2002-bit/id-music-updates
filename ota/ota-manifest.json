@@ -1,10 +1,10 @@
 {
-  "otaVersion": 27,
-  "label": "v2.4.3",
+  "otaVersion": 28,
+  "label": "v2.4.4",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة مصدر كلمات متزامنة جديد (Kugou Synced LRC) بجانب LRCLIB وlyrics.ovh مع إعادة جلب الكلمات تلقائياً بعد تحديث اسم الأغنية/الفنان وكاش جديد (v3)، وإصلاح جذري للتعليق والبطء عبر تقليل إعادة الرسم بأكثر من 85% (React.memo + throttling لتحديثات التشغيل + تخفيف ضغط الغلاف المموّه).",
-  "notesEn": "Add Kugou HTTPS synced LRC lyrics source alongside LRCLIB and api.lyrics.ovh, auto re-fetch lyrics after metadata enrichment/rename (cache v3), and fix app lag/freezing by deduplicating/throttling playback state updates (85%+ fewer root re-renders), memoizing AcrylicBackdrop/TrackRow, unmounting hidden NowPlayingModal blur tree, and cutting GPU blurRadius.",
+  "notesAr": "إصلاح جذري لتهنيج الأزرار والبطء: إزالة الظلال الشفافة الثقيلة عن الشريط السفلي والمشغل المصغر، إزالة توهج النص المموّه (textShadowRadius) عن الكلمات، تخفيف التمويه (blurRadius)، تقليل معدل تحديث الكلمات إلى 180ms، وتأخير حفظ الإعدادات 400ms لعدم تعطيل استجابة الأزرار.",
+  "notesEn": "Fix button lag & freezing: remove expensive translucent CoreAnimation shadowRadius passes from tab bar/mini-player/cards, remove CPU textShadowRadius blur from lyrics, lower GPU blurRadius, reduce lyric timer from 90ms to 180ms, and debounce KV persistence writes.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "3eea8e5b30b7bce7941a506f3e3c17b1338271abc82fb8ff2d6259a9d08a86bb",
+  "sha256": "492d2a67c6c2a375bd731818693671c7f4ec9051c4ec0bbbc3d6cd3e70f225ba",
   "mandatory": false
 }
