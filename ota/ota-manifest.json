@@ -1,10 +1,10 @@
 {
-  "otaVersion": 9,
-  "label": "v2.2.2",
+  "otaVersion": 10,
+  "label": "v2.2.3",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة قسم «جلب من رابط وملفاتي» داخل المكتبة (متوافق 100% مع OTA بدون أي تعديل أصلي): إدخال رابط مع زر جلب عبر POST API_BASE_URL/extract، قائمة اختيار الصيغة والجودة مقسّمة إلى صوت (MP3/M4A) وفيديو (MP4)، مدير تنزيلات بشريط تقدم مباشر، وقائمة ملفاتي بدون إنترنت مع إعادة التسمية والحذف والتشغيل المباشر.",
-  "notesEn": "Add OTA-safe URL Fetcher & My Files section inside Library: POST API_BASE_URL/extract URL fetcher, Audio/Video Quality Picker Sheet, live Download Manager progress bars, and Offline My Files list with rename/delete/play.",
+  "notesAr": "تنظيف واجهة «جلب الصيغ والتنزيل من رابط»: إزالة خانة API_BASE_URL وزر حفظ وشارة الخادم وعنوان (POST /extract)، والإبقاء فقط على خانة الرابط وزر جلب وقائمة ملفاتي بدون إنترنت مع الإبقاء على API_BASE_URL مخفياً داخل ملف الإعداد.",
+  "notesEn": "Clean up URL Format Fetcher UI: remove API_BASE_URL input, Save button, Server badge, and (POST /extract) subtitle; keep only URL input, Fetch button, Quality Picker Sheet, active downloads, and Offline My Files list.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "ea9fea910153e7f6df45d4fef2a124c584b750793ac266962666565342e04461",
+  "sha256": "675b2ab2103b36a211d8a160fe12e5b3f9fa7faa41ad65acc4b85bd166f15989",
   "mandatory": false
 }
