@@ -1,10 +1,10 @@
 {
-  "otaVersion": 36,
-  "label": "v2.5.6",
+  "otaVersion": 37,
+  "label": "v2.5.7",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تزامن فائق الدقة: تحديث 50ms، دعم Enhanced LRC كلمة بكلمة، إضاءة متدرجة ناعمة بأسلوب Apple Music Sing، وتعويض تأخر AirPods للكلمات (مع بناء v2.5.1 لإصلاح القفز الأصلي في الملفات المحلية)",
-  "notesEn": "Precision sync: 50ms clock, Enhanced LRC word-by-word timestamps, smooth Apple Music Sing luminous ramp, and AirPods outputLatency compensation for lyrics (paired with native v2.5.1 local seek fix)",
+  "notesAr": "إصلاح توقف التشغيل بعد القفز من الشريط السفلي أو الكلمات (إزالة استئناف 350ms المتضارب + مزامنة الشريط السفلي فوراً مع الكلمات)، ومصحوب ببناء v2.5.1 الأصلي لإصلاح القفز وبيانات Apple Music Haptics",
+  "notesEn": "Fix playback stopping after scrub-bar or lyric tap seek (remove conflicting 350ms resume timer + instant scrub bar smoothTime sync), paired with native v2.5.1 buffer-safe seek & Apple Music Haptics metadata",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "f30c5e66f2da036141d8c9fbe1da0c78496e7c5b40a60cb53f54266a233723bb",
+  "sha256": "000417be343eef9f5aa990455a5997156c64536a6c271dea1b8444d95a5aafb5",
   "mandatory": false
 }
