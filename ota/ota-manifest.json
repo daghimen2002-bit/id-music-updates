@@ -1,10 +1,10 @@
 {
-  "otaVersion": 12,
-  "label": "v2.2.5",
+  "otaVersion": 13,
+  "label": "v2.2.6",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "عرض تفاصيل رسالة الخطأ الفعلية من السيرفر (حقل detail في FastAPI) بدلاً من الاكتفاء بـ HTTP 400.",
-  "notesEn": "Display actual FastAPI detail error message from server instead of generic HTTP 400.",
+  "notesAr": "تحديث قارئ استجابة formats لدعم الحقول url وformat_id وext وquality وduration (مع بقاء دعم download_url وid).",
+  "notesEn": "Update formats response parser to accept url, format_id, ext, quality, and duration (while keeping download_url and id compatibility).",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "33262e9cc864d56b22f04d378342cacbbc59454ac9aa43f3c8235aed91a1c07a",
+  "sha256": "4702cc65fbd64d4d1a1642b39548d9374d0a57d30872b0f481eac0fbcf87d19c",
   "mandatory": false
 }
