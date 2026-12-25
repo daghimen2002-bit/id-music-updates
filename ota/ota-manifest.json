@@ -1,10 +1,10 @@
 {
-  "otaVersion": 2,
-  "label": "v2.0.2",
+  "otaVersion": 3,
+  "label": "v2.0.3",
   "minBinaryVersion": "2.0.0",
-  "notesAr": "إضافة تسجيل الدخول بحساب Google والمزامنة السحابية الفورية لسجل الاستماع والمفضلة والقوائم بين الآيفون والآيباد.",
-  "notesEn": "Added Google Sign-In and instant Firestore cloud sync for listening history, favorites, and playlists.",
+  "notesAr": "توسيع البحث العربي الذكي (عربي + إنجليزي تلقائياً)، إيجاد المقاطع الكاملة من Archive ورفعها أعلى النتائج، إصلاح شريط فلاتر البحث على iPad RTL، وتحسين أزرار الصفوف.",
+  "notesEn": "Smart Arabic-to-English search expansion, unquoted Archive full-track matching ranked first, fixed RTL filter pills on iPad, and polished TrackRow action buttons.",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "48acee18183fc7ede78159013554849b0fbeaf749372c3b8757e13c9bc13b34a",
+  "sha256": "8ac7686aca94035618b94256382dbf0722dc6101995d6f698f7f9529d28fcbfd",
   "mandatory": false
 }
