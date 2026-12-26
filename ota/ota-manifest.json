@@ -1,10 +1,10 @@
 {
-  "otaVersion": 52,
-  "label": "v2.5.20",
+  "otaVersion": 53,
+  "label": "v2.5.21",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "6 ميزات احترافية جديدة: خلفية غلاف ديناميكية متدرجة بنمط Apple Music، وضع أسود OLED خالص مع ألوان مميزة مخصصة (أحمر/ذهبي/أزرق/بنفسجي)، قائمة انتظار ذكية (تشغيل تالٍ + إضافة لآخر القائمة + ترتيب وحذف)، محرر بيانات وغلاف الأغاني المحلية، بطاقة مشاركة الكلمات، وإحصائيات الاستماع المحلية (إحصائياتي)",
-  "notesEn": "6 Pro upgrades: Dynamic blurred cover-art ambient backdrop, OLED Pure Black mode & custom accent colors (Red/Gold/Blue/Purple), Smart Queue (Play Next, Add to Queue, Up/Down reorder & remove), Offline Track Metadata & Cover Editor, Lyrics Share Card, and local Listening Stats (Mini Wrapped)",
+  "notesAr": "تحديث عنوان وخيار اهتزاز الإيقاع في الإعدادات إلى Haptic Music مع الحفاظ على جميع خيارات الشدة كما هي",
+  "notesEn": "Update Settings Music Haptics header and toggle label to 'Haptic Music'",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b23856400a1cc29cd207c090abed57040e70efa0669ef96ca148ce84787eb151",
+  "sha256": "9f57b4aa7a1994d2590ca7220f0f3d559e3ed2b104c55ec5cfd17d571e5a63d7",
   "mandatory": false
 }
