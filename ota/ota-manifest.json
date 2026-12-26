@@ -1,10 +1,10 @@
 {
-  "otaVersion": 44,
-  "label": "v2.5.13",
+  "otaVersion": 45,
+  "label": "v2.5.14",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح خطأ HTTP 403 في جلب الصيغ والتنزيل من روابط YouTube عبر الاستخراج المباشر من نفس IP الجهاز مع عرض تفاصيل الخطأ والمرحلة بوضوح",
-  "notesEn": "Fix HTTP 403 on URL format fetcher & YouTube downloads by extracting directly on-device via InnerTube (ANDROID_VR/IOS/ANDROID) so stream URLs match device IP, plus stage/host error diagnostics",
+  "notesAr": "إصلاح خطأ 403 في التنزيل بإضافة ترويسات عميل YouTube وإلغاء الكوكيز وفحص صلاحية الرابط قبل قبوله مع إظهار مصدر الاستخراج في رسائل الخطأ",
+  "notesEn": "Fix native-download HTTP 403: add X-YouTube-Client-Name/Version headers, credentials: omit, live 200/206 stream probing across 4 InnerTube clients (ANDROID_VR/IOS/ANDROID/TV_EMBEDDED), and include extraction source in error alerts",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "975fb43f3141f511bdcf6e1d964a0e43947eed6f77ebfbbd5f96a327942303fc",
+  "sha256": "c7e79051849a1a42bcd456480c338b72ba46f95964b82a740fbe2038de75d0de",
   "mandatory": false
 }
