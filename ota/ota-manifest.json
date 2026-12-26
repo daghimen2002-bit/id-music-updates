@@ -1,10 +1,10 @@
 {
-  "otaVersion": 42,
-  "label": "v2.5.11",
+  "otaVersion": 43,
+  "label": "v2.5.12",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة قائمة الضغط المطوّل لكل الأغاني: مشاركة الملف الصوتي (ملفات/AirDrop/واتساب)، المفضلة، إضافة لقائمة تشغيل، تشغيل تالي، وحذف الملف من الجهاز",
-  "notesEn": "Add Long-Press Context Menu across all tracks: Share Audio File/Link, Add/Remove Favorite, Add to Playlist, Play Next, and Delete from Device (RTL-ready)",
+  "notesAr": "تحسين تصميم قائمة الضغط المطوّل لتظهر بوضوح في منتصف الشاشة بخلفية داكنة معتمة وحدود واضحة",
+  "notesEn": "Center Long-Press Context Menu on screen with solid opaque dark card (#141926), dimmed backdrop, and subtle dividers",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "45c4c823e6cfcd65a2444913e3f33089ec5d85327dcea6a54a5a973306616054",
+  "sha256": "cf978f15bddf8f486faccedd94cc04246d3a14f8285ceda542359eef74777687",
   "mandatory": false
 }
