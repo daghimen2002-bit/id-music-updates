@@ -1,10 +1,10 @@
 {
-  "otaVersion": 39,
-  "label": "v2.5.9",
+  "otaVersion": 41,
+  "label": "v2.5.10",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "Fix seek/lyric-tap stops, smooth drag scrubber, auto-play on lyric tap, hard-stop UI sync, and smarter synced lyrics",
-  "notesEn": "Fix seek/lyric-tap stops, smooth drag scrubber, auto-play on lyric tap, hard-stop UI sync, and smarter synced lyrics",
+  "notesAr": "إبقاء مزامنة حساب Google للسجل والمفضلة والقوائم فقط مع إيقاف مزامنة وتنزيل الملفات المحلية تلقائياً بين الأجهزة",
+  "notesEn": "Keep Google cloud sync for history, favorites, playlists & lyrics while disabling offlineTracks sync/auto-downloads and stripping foreign local file paths",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a6805effd86d2dc7e14dc3f84938504c46fccc48b752785ed65f06be1ded2b31",
+  "sha256": "23f61a1e7c88000651f06744d9f5d861913a3109ff3ae96fcd01723a1d900bba",
   "mandatory": false
 }
