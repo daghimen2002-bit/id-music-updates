@@ -1,10 +1,10 @@
 {
-  "otaVersion": 45,
-  "label": "v2.5.14",
+  "otaVersion": 47,
+  "label": "v2.5.15",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح خطأ 403 في التنزيل بإضافة ترويسات عميل YouTube وإلغاء الكوكيز وفحص صلاحية الرابط قبل قبوله مع إظهار مصدر الاستخراج في رسائل الخطأ",
-  "notesEn": "Fix native-download HTTP 403: add X-YouTube-Client-Name/Version headers, credentials: omit, live 200/206 stream probing across 4 InnerTube clients (ANDROID_VR/IOS/ANDROID/TV_EMBEDDED), and include extraction source in error alerts",
+  "notesAr": "تفعيل ترويسات التنزيل المباشر في v2.5.5 (ANDROID_VR → TV_EMBEDDED → ANDROID بدون بروكسي)، حصر مزامنة Google في المفضلة والسجل والقوائم والكلمات مع التشغيل المباشر من الإنترنت، وتحسين مطابقة كلمات LRCLIB (±8 ثوانٍ) مع تظليل سلس للكلمات",
+  "notesEn": "Activate v2.5.5 native downloadTrackWithHeaders (ANDROID_VR -> TV_EMBEDDED -> ANDROID, GET+abort 200/206 probe), strict cloud sync without offlineTracks (online streaming fallback), and accurate bilingual LRCLIB matching (±8s) with smooth word highlighting",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c7e79051849a1a42bcd456480c338b72ba46f95964b82a740fbe2038de75d0de",
+  "sha256": "ca4a4a395fdb5fd12707763b8eae3b7fd58e6fc286258baa1bdd33871435aee9",
   "mandatory": false
 }
