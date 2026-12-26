@@ -1,10 +1,10 @@
 {
-  "otaVersion": 48,
-  "label": "v2.5.16",
+  "otaVersion": 50,
+  "label": "v2.5.18",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح خطأ 403 في تنزيل YouTube عبر إرسال ترويسة Range محددة (bytes=0-N) والتحقق بها قبل التنزيل، واستبعاد الملفات المحلية والمستوردة تماماً من مزامنة Google Cloud بحيث تتزامن الأغاني الأونلاين فقط بين الأجهزة",
-  "notesEn": "Fix YouTube HTTP 403 downloads using bounded Range: bytes=0-(totalBytes-1) probing and native headers, and strictly exclude local/imported tracks from Google Cloud Sync (push & pull) so only online tracks sync across devices",
+  "notesAr": "تبسيط قسم التنزيل من رابط بزر واحد واضح «تحميل ملف موسيقى عبر رابط خارجي» يفتح المتصفح المدمج مباشرةً على app.ytsave.to للحفظ التلقائي في ملفاتك بدون إنترنت",
+  "notesEn": "Replace URL input box with a single clear button opening https://app.ytsave.to/en4/ in the native In-App Browser (IDBrowserModule) for automatic offline saving",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a09893b7bebd5d9b3f2c9e93d9bb53c23555a120ae4be2b6e746d46283c50a8c",
+  "sha256": "c8cc304eb547643110b56e5d65efa4a3b2bd404a09606a0290560c81a27505c8",
   "mandatory": false
 }
