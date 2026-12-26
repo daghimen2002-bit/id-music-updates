@@ -1,10 +1,10 @@
 {
-  "otaVersion": 54,
-  "label": "v2.5.22",
+  "otaVersion": 55,
+  "label": "v2.5.23",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة شبكة الاختيار السريع (Speed Dial 3×3) بأسلوب YouTube Music في أعلى الرئيسية مع دعم التمرير لـ 3 صفحات (27 أغنية)، ميزة التثبيت في الرئيسية (📌) من أي قائمة أو بالضغط المطوّل، والدمج الذكي مع أغانيك الأكثر استماعاً",
-  "notesEn": "Add YouTube Music-style Speed Dial 3x3 swipeable grid (3 pages x 9 tiles) at the top of Home with Pin to Home (📌), smart merge with local top-played & YTM tracks, and instant cached loading",
+  "notesAr": "تنظيف الواجهة: إخفاء زر YouTube Music من الترويسة العلوية في جميع التبويبات وإزالة الدوائر الجانبية (× و + و ♡) من صفوف الأغاني لإعطاء العناوين مساحة كاملة مع إبقاء كل الخيارات عبر الضغط المطوّل",
+  "notesEn": "UI declutter: hide '▶ YouTube Music' header pill across all 4 tabs and remove inline action circles (×, +, ♡) from track rows for full title width while keeping all actions in the long-press menu",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "1798baabc9f5d634ca08b51568f9b80587d95d38a7b1f597b828aea1adb47465",
+  "sha256": "9dc59145f12bf335428f36b98d3c6712719f963a84bde354585f02b0fd55f807",
   "mandatory": false
 }
