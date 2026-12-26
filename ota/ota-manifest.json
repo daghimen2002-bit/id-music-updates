@@ -1,10 +1,10 @@
 {
-  "otaVersion": 50,
-  "label": "v2.5.18",
+  "otaVersion": 51,
+  "label": "v2.5.19",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تبسيط قسم التنزيل من رابط بزر واحد واضح «تحميل ملف موسيقى عبر رابط خارجي» يفتح المتصفح المدمج مباشرةً على app.ytsave.to للحفظ التلقائي في ملفاتك بدون إنترنت",
-  "notesEn": "Replace URL input box with a single clear button opening https://app.ytsave.to/en4/ in the native In-App Browser (IDBrowserModule) for automatic offline saving",
+  "notesAr": "تنظيف أسماء الأغاني المحمّلة من المتصفح المدمج (حذف YTSave.to والدقة ومعرّفات YouTube والنطاقات مثل files.workercdn.com) مع جلب تلقائي لصورة الألبوم واسم الفنان والكلمات المتزامنة عند التحميل وعند التشغيل",
+  "notesEn": "Sanitize browser-downloaded track titles and strip domain artists (YTSave.to, resolutions, YouTube IDs, files.workercdn.com), and auto-enrich cover artwork, clean artist/title, and synced lyrics on download and playback",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c8cc304eb547643110b56e5d65efa4a3b2bd404a09606a0290560c81a27505c8",
+  "sha256": "0ec7b558dc254e26f40bf2af09f4c0d10bff23d9b293a31dc54f1c1c832ae89b",
   "mandatory": false
 }
