@@ -1,10 +1,10 @@
 {
-  "otaVersion": 51,
-  "label": "v2.5.19",
+  "otaVersion": 52,
+  "label": "v2.5.20",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تنظيف أسماء الأغاني المحمّلة من المتصفح المدمج (حذف YTSave.to والدقة ومعرّفات YouTube والنطاقات مثل files.workercdn.com) مع جلب تلقائي لصورة الألبوم واسم الفنان والكلمات المتزامنة عند التحميل وعند التشغيل",
-  "notesEn": "Sanitize browser-downloaded track titles and strip domain artists (YTSave.to, resolutions, YouTube IDs, files.workercdn.com), and auto-enrich cover artwork, clean artist/title, and synced lyrics on download and playback",
+  "notesAr": "6 ميزات احترافية جديدة: خلفية غلاف ديناميكية متدرجة بنمط Apple Music، وضع أسود OLED خالص مع ألوان مميزة مخصصة (أحمر/ذهبي/أزرق/بنفسجي)، قائمة انتظار ذكية (تشغيل تالٍ + إضافة لآخر القائمة + ترتيب وحذف)، محرر بيانات وغلاف الأغاني المحلية، بطاقة مشاركة الكلمات، وإحصائيات الاستماع المحلية (إحصائياتي)",
+  "notesEn": "6 Pro upgrades: Dynamic blurred cover-art ambient backdrop, OLED Pure Black mode & custom accent colors (Red/Gold/Blue/Purple), Smart Queue (Play Next, Add to Queue, Up/Down reorder & remove), Offline Track Metadata & Cover Editor, Lyrics Share Card, and local Listening Stats (Mini Wrapped)",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "0ec7b558dc254e26f40bf2af09f4c0d10bff23d9b293a31dc54f1c1c832ae89b",
+  "sha256": "b23856400a1cc29cd207c090abed57040e70efa0669ef96ca148ce84787eb151",
   "mandatory": false
 }
