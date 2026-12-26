@@ -1,10 +1,10 @@
 {
-  "otaVersion": 57,
-  "label": "v2.5.25",
+  "otaVersion": 58,
+  "label": "v2.5.26",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إزالة شبكة بطاقات التصنيفات الملونة من شاشة البحث لإظهار شريط البحث وعمليات البحث الأخيرة بشكل أنظف دون التأثير على شاشة استكشاف",
-  "notesEn": "Remove colored genre browse tiles grid from empty Search screen while preserving Search bar, Recent Searches, and Explore categories",
+  "notesAr": "إزالة زري التعديل (✎) والحذف (×) الجانبيين من صفوف قائمة «ملفاتي بدون إنترنت» لإعطاء عناوين الأغاني مساحة كاملة مع إبقاء تعديل البيانات والحذف عبر الضغط المطوّل",
+  "notesEn": "Remove inline Edit Pencil (✎) and Red Delete (×) buttons from Offline/Downloaded track rows for full title width while keeping Edit Metadata and Delete in the long-press menu",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "dd597479a6013a5bb2a5a89b3d83839355c0b3c306717a2d3770efcbe8c0e3ac",
+  "sha256": "b70f0a24692ca8d023b29fc69d39fdc743333b02454381cca6188a752676c93d",
   "mandatory": false
 }
