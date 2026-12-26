@@ -1,10 +1,10 @@
 {
-  "otaVersion": 55,
-  "label": "v2.5.23",
+  "otaVersion": 56,
+  "label": "v2.5.24",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تنظيف الواجهة: إخفاء زر YouTube Music من الترويسة العلوية في جميع التبويبات وإزالة الدوائر الجانبية (× و + و ♡) من صفوف الأغاني لإعطاء العناوين مساحة كاملة مع إبقاء كل الخيارات عبر الضغط المطوّل",
-  "notesEn": "UI declutter: hide '▶ YouTube Music' header pill across all 4 tabs and remove inline action circles (×, +, ♡) from track rows for full title width while keeping all actions in the long-press menu",
+  "notesAr": "تحسينات واجهة: أيقونة إعدادات بيضاء مفرغة بأسلوب YouTube Music، تصغير بطاقات التصنيفات في «استكشاف» مع إظهار أغاني التصنيف مباشرةً أسفلها، وإزالة شرائط فلتر المصادر من شاشة البحث",
+  "notesEn": "UI polish: minimalist white outline Settings gear icon across all tabs, compact Explore category chips with immediately visible category tracks & auto-scroll, and cleaner Search screen without source filter chips",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9dc59145f12bf335428f36b98d3c6712719f963a84bde354585f02b0fd55f807",
+  "sha256": "a6ca7ce02c15a4ddb398b1e31c73ae3076043b6aadcc411bb48d64d2e49637b3",
   "mandatory": false
 }
