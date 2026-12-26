@@ -1,10 +1,10 @@
 {
-  "otaVersion": 53,
-  "label": "v2.5.21",
+  "otaVersion": 54,
+  "label": "v2.5.22",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحديث عنوان وخيار اهتزاز الإيقاع في الإعدادات إلى Haptic Music مع الحفاظ على جميع خيارات الشدة كما هي",
-  "notesEn": "Update Settings Music Haptics header and toggle label to 'Haptic Music'",
+  "notesAr": "إضافة شبكة الاختيار السريع (Speed Dial 3×3) بأسلوب YouTube Music في أعلى الرئيسية مع دعم التمرير لـ 3 صفحات (27 أغنية)، ميزة التثبيت في الرئيسية (📌) من أي قائمة أو بالضغط المطوّل، والدمج الذكي مع أغانيك الأكثر استماعاً",
+  "notesEn": "Add YouTube Music-style Speed Dial 3x3 swipeable grid (3 pages x 9 tiles) at the top of Home with Pin to Home (📌), smart merge with local top-played & YTM tracks, and instant cached loading",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9f57b4aa7a1994d2590ca7220f0f3d559e3ed2b104c55ec5cfd17d571e5a63d7",
+  "sha256": "1798baabc9f5d634ca08b51568f9b80587d95d38a7b1f597b828aea1adb47465",
   "mandatory": false
 }
