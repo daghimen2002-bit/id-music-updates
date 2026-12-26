@@ -1,10 +1,10 @@
 {
-  "otaVersion": 56,
-  "label": "v2.5.24",
+  "otaVersion": 57,
+  "label": "v2.5.25",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحسينات واجهة: أيقونة إعدادات بيضاء مفرغة بأسلوب YouTube Music، تصغير بطاقات التصنيفات في «استكشاف» مع إظهار أغاني التصنيف مباشرةً أسفلها، وإزالة شرائط فلتر المصادر من شاشة البحث",
-  "notesEn": "UI polish: minimalist white outline Settings gear icon across all tabs, compact Explore category chips with immediately visible category tracks & auto-scroll, and cleaner Search screen without source filter chips",
+  "notesAr": "إزالة شبكة بطاقات التصنيفات الملونة من شاشة البحث لإظهار شريط البحث وعمليات البحث الأخيرة بشكل أنظف دون التأثير على شاشة استكشاف",
+  "notesEn": "Remove colored genre browse tiles grid from empty Search screen while preserving Search bar, Recent Searches, and Explore categories",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a6ca7ce02c15a4ddb398b1e31c73ae3076043b6aadcc411bb48d64d2e49637b3",
+  "sha256": "dd597479a6013a5bb2a5a89b3d83839355c0b3c306717a2d3770efcbe8c0e3ac",
   "mandatory": false
 }
