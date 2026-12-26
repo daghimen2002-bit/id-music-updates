@@ -1,10 +1,10 @@
 {
-  "otaVersion": 43,
-  "label": "v2.5.12",
+  "otaVersion": 44,
+  "label": "v2.5.13",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحسين تصميم قائمة الضغط المطوّل لتظهر بوضوح في منتصف الشاشة بخلفية داكنة معتمة وحدود واضحة",
-  "notesEn": "Center Long-Press Context Menu on screen with solid opaque dark card (#141926), dimmed backdrop, and subtle dividers",
+  "notesAr": "إصلاح خطأ HTTP 403 في جلب الصيغ والتنزيل من روابط YouTube عبر الاستخراج المباشر من نفس IP الجهاز مع عرض تفاصيل الخطأ والمرحلة بوضوح",
+  "notesEn": "Fix HTTP 403 on URL format fetcher & YouTube downloads by extracting directly on-device via InnerTube (ANDROID_VR/IOS/ANDROID) so stream URLs match device IP, plus stage/host error diagnostics",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "cf978f15bddf8f486faccedd94cc04246d3a14f8285ceda542359eef74777687",
+  "sha256": "975fb43f3141f511bdcf6e1d964a0e43947eed6f77ebfbbd5f96a327942303fc",
   "mandatory": false
 }
