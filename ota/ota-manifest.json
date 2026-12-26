@@ -1,10 +1,10 @@
 {
-  "otaVersion": 47,
-  "label": "v2.5.15",
+  "otaVersion": 48,
+  "label": "v2.5.16",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تفعيل ترويسات التنزيل المباشر في v2.5.5 (ANDROID_VR → TV_EMBEDDED → ANDROID بدون بروكسي)، حصر مزامنة Google في المفضلة والسجل والقوائم والكلمات مع التشغيل المباشر من الإنترنت، وتحسين مطابقة كلمات LRCLIB (±8 ثوانٍ) مع تظليل سلس للكلمات",
-  "notesEn": "Activate v2.5.5 native downloadTrackWithHeaders (ANDROID_VR -> TV_EMBEDDED -> ANDROID, GET+abort 200/206 probe), strict cloud sync without offlineTracks (online streaming fallback), and accurate bilingual LRCLIB matching (±8s) with smooth word highlighting",
+  "notesAr": "إصلاح خطأ 403 في تنزيل YouTube عبر إرسال ترويسة Range محددة (bytes=0-N) والتحقق بها قبل التنزيل، واستبعاد الملفات المحلية والمستوردة تماماً من مزامنة Google Cloud بحيث تتزامن الأغاني الأونلاين فقط بين الأجهزة",
+  "notesEn": "Fix YouTube HTTP 403 downloads using bounded Range: bytes=0-(totalBytes-1) probing and native headers, and strictly exclude local/imported tracks from Google Cloud Sync (push & pull) so only online tracks sync across devices",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "ca4a4a395fdb5fd12707763b8eae3b7fd58e6fc286258baa1bdd33871435aee9",
+  "sha256": "a09893b7bebd5d9b3f2c9e93d9bb53c23555a120ae4be2b6e746d46283c50a8c",
   "mandatory": false
 }
