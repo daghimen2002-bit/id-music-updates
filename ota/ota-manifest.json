@@ -1,10 +1,10 @@
 {
-  "otaVersion": 62,
-  "label": "v2.5.30",
+  "otaVersion": 63,
+  "label": "v2.5.31",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تنظيف قسم المظهر والألوان مع منتقي ألوان حديث يضم 14 لوناً، دمج اللون المميز تفاعلياً في أسطح الأكريليك والبطاقات، ورفع تجميد الأشرطة العائمة لوضوح أفضل",
-  "notesEn": "Clean Settings Appearance with 14-color Accent Picker sheet, adaptive accent-tinted acrylic surfaces, and stronger 0.88 frosted opacity on floating tab bar & mini-player",
+  "notesAr": "تبسيط تسجيل الدخول بحساب Google بزر واحد أساسي مع اكتشاف تلقائي لرمز التحقق من الحافظة وإرسال تلقائي وتجديد صامت للجلسة",
+  "notesEn": "Streamlined Google Sign-In with a single Continue with Google button, automatic clipboard code detection & 6-digit auto-submit, and silent refresh_token renewal",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "4e08d8f54e60596810ce8aa2b6658dfbb1445c9a6d3ec65bad5ecc4575d33ffa",
+  "sha256": "8fe76a7627efa608d904e96799725a03351939a0d9fbde5f6798c36d60e78009",
   "mandatory": false
 }
