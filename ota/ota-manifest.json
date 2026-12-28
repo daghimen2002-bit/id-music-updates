@@ -1,10 +1,10 @@
 {
-  "otaVersion": 61,
-  "label": "v2.5.29",
+  "otaVersion": 62,
+  "label": "v2.5.30",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "شريط تبويبات ومشغّل مصغّر عائمان حقيقيان بشفافية أكريليك واضحة (يمتد المحتوى خلفهما)، تخطيط متجاوب أصيل للآيباد (4-6 أعمدة)، واستبدال زر التحديث بالسحب للتحديث",
-  "notesEn": "True floating edge-to-edge acrylic tab bar & mini-player with visible translucency, native iPad responsive layout (4-6 cols & centered pills), and native Pull-to-Refresh",
+  "notesAr": "تنظيف قسم المظهر والألوان مع منتقي ألوان حديث يضم 14 لوناً، دمج اللون المميز تفاعلياً في أسطح الأكريليك والبطاقات، ورفع تجميد الأشرطة العائمة لوضوح أفضل",
+  "notesEn": "Clean Settings Appearance with 14-color Accent Picker sheet, adaptive accent-tinted acrylic surfaces, and stronger 0.88 frosted opacity on floating tab bar & mini-player",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c646c8e88e6a7bfcde23cd34d52d394638f233c8116c131669ed4a3404ff8ce6",
+  "sha256": "4e08d8f54e60596810ce8aa2b6658dfbb1445c9a6d3ec65bad5ecc4575d33ffa",
   "mandatory": false
 }
