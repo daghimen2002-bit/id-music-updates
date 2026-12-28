@@ -1,10 +1,10 @@
 {
-  "otaVersion": 80,
-  "label": "v2.5.48",
+  "otaVersion": 81,
+  "label": "v2.5.49",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة بحث YouTube مباشر من الجهاز كبديل تلقائي فوري عند حظر الخادم (429/400) بدون إظهار رسالة خطأ، مع دعم كامل للنتائج العربية والإنجليزية",
-  "notesEn": "Add direct client-side YouTube InnerTube search fallback when the proxy returns 429/400 so search works seamlessly in Arabic & English",
+  "notesAr": "ترقية الاختيار السريع (3 صفحات) لعرض أغانيك الأكثر تشغيلاً في التطبيق (المحلي + YouTube) مع احتساب ذكي بعد 5 ثوانٍ، استبعاد معاينات 30 ثانية، ومنع التكرار",
+  "notesEn": "Upgrade 3-page Speed Dial to rank your most-played in-app tracks (local + YouTube) with 5s play threshold, 30s preview exclusion, and smart deduplication",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "86401e528cbb89de52c962d815a1ea2b3a0c2c695fa88de80947686d4a888bed",
+  "sha256": "9979f9aa47ce91a2b1c507f875f995ac9323c82568b953cbd5973f7a8fdce696",
   "mandatory": false
 }
