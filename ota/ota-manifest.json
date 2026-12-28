@@ -1,10 +1,10 @@
 {
-  "otaVersion": 82,
-  "label": "v2.5.50",
+  "otaVersion": 83,
+  "label": "v2.5.51",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة زر «✓ تحديد» المباشر في ملفاتي، تفعيل «تحديد» من قائمة الضغط المطوّل لأي أغنية منزّلة، ومنع تداخل شريط المشاركة والحذف مع المشغّل المصغّر",
-  "notesEn": "Add direct Select button in My Files, enable Select in long-press menu for all downloaded tracks, and align the batch Share/Favorite/Delete bar above both mini-players",
-  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=82",
-  "sha256": "ca710e73b88e55fb9c3075340ddd3cdc96f2606bacabdb18c0ba0a18011febbf",
+  "notesAr": "إصلاح تجمّد الشاشة عند الضغط على «تعديل» في قائمة الضغط المطوّل بانتظار إغلاق القائمة تماماً قبل فتح نافذة تعديل البيانات",
+  "notesEn": "Fix iOS screen freeze when tapping Edit from the long-press action sheet by waiting for modal dismissal before presenting TrackEditorModal",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=83",
+  "sha256": "d6b6cc18df4cff3e134c6913c2b1fcf800879067aa96e2fb7098f06c33764b7c",
   "mandatory": false
 }
