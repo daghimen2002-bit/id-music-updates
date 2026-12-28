@@ -1,10 +1,10 @@
 {
-  "otaVersion": 65,
-  "label": "v2.5.33",
+  "otaVersion": 66,
+  "label": "v2.5.34",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحسينات iD Colour وأسماء الألوان، نقل شدة الاهتزاز للضغط المطول في المشغل، تكبير وتوزيع أيقونات الشريط السفلي، تحديث بطاقة حساب iD MUSIC ACCOUNT، منع التخطي التلقائي من سرقة الشاشة الحالية، وإصلاح تشغيل البث المباشر في الخلفية",
-  "notesEn": "iD Colour naming & long-press Haptics intensity picker in player, larger evenly-spaced tab icons, iD MUSIC ACCOUNT card cleanup, silent auto-advance without hijacking current screen, and background playback fix for headerless online streams",
+  "notesAr": "منع كلمات lyrics.ovh الخاطئة مع الإبقاء على محرك LRCLIB المتزامن، وإضافة خيار البحث في LRCLIB داخل محرر الكلمات",
+  "notesEn": "Tighten lyrics.ovh fallback against placeholder/mismatched artists while preserving LRCLIB synced lyrics, and add optional Search LRCLIB inside the Edit Lyrics modal",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "32e5b2ce20bdbed92b28dc430c83786aabd88f1d76e137eb1b97a2f6d09c4e91",
+  "sha256": "c521ecafdbbd98962b83f32532a9e924942a94b4a0d13c375187c551a09cd4c9",
   "mandatory": false
 }
