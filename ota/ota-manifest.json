@@ -1,10 +1,10 @@
 {
-  "otaVersion": 75,
-  "label": "v2.5.43",
+  "otaVersion": 76,
+  "label": "v2.5.44",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تشغيل فوري للتطبيق من اللقطة المحلية المخزنة، تخزين مؤقت لأغلفة الألبومات على القرص، عزل مؤقت التقدم الصوتي لمنع إعادة رسم الرئيسية والمكتبة، وإبقاء التبويبات نشطة للتنقل الفوري",
-  "notesEn": "Instant local-first boot snapshot hydration, persistent disk artwork cache, isolated playback progress ticker, stale-while-revalidate background refresh, and hot-kept tabs",
+  "notesAr": "فتح مشغل يوتيوب مباشرة للأغاني غير المحملة مع عرض الغلاف المخزن بدلاً من الشاشة السوداء، وإضافة بطاقة تواصل معنا عبر واتساب في الإعدادات",
+  "notesEn": "Open YouTube Player directly on frame 1 for non-downloaded tracks with cached artwork placeholder, plus Contact Us WhatsApp card in Settings",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "5e6654a86873d2966c62125db0108b5b518f25c50a8f1e0dd2d94502c2309cc8",
+  "sha256": "a91ab95ac522eb107049c4e825db5ed43fad2751558e5be1db637387fe0c5647",
   "mandatory": false
 }
