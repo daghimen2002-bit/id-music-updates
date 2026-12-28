@@ -1,10 +1,10 @@
 {
-  "otaVersion": 74,
-  "label": "v2.5.42",
+  "otaVersion": 75,
+  "label": "v2.5.43",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحديث قائمة الضغط المطول: نسخ الرابط فقط للأغاني الأونلاين مع إشعار توجيه، وإضافة زر حذف باللون الأحمر للأغاني المحملة مع تأكيد الحذف الفعلي من الجهاز",
-  "notesEn": "Update unified long-press menu: Copy Link only for online tracks (no browser auto-open), and destructive red Delete action with confirmation for downloaded tracks",
+  "notesAr": "تشغيل فوري للتطبيق من اللقطة المحلية المخزنة، تخزين مؤقت لأغلفة الألبومات على القرص، عزل مؤقت التقدم الصوتي لمنع إعادة رسم الرئيسية والمكتبة، وإبقاء التبويبات نشطة للتنقل الفوري",
+  "notesEn": "Instant local-first boot snapshot hydration, persistent disk artwork cache, isolated playback progress ticker, stale-while-revalidate background refresh, and hot-kept tabs",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "e3f60c7d0590809c889ce3a79a1d68c3481cfc858244b1d7e343f20f8a4dfa1e",
+  "sha256": "5e6654a86873d2966c62125db0108b5b518f25c50a8f1e0dd2d94502c2309cc8",
   "mandatory": false
 }
