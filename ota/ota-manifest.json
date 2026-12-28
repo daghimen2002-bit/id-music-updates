@@ -1,10 +1,10 @@
 {
-  "otaVersion": 81,
-  "label": "v2.5.49",
+  "otaVersion": 82,
+  "label": "v2.5.50",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "ترقية الاختيار السريع (3 صفحات) لعرض أغانيك الأكثر تشغيلاً في التطبيق (المحلي + YouTube) مع احتساب ذكي بعد 5 ثوانٍ، استبعاد معاينات 30 ثانية، ومنع التكرار",
-  "notesEn": "Upgrade 3-page Speed Dial to rank your most-played in-app tracks (local + YouTube) with 5s play threshold, 30s preview exclusion, and smart deduplication",
-  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "9979f9aa47ce91a2b1c507f875f995ac9323c82568b953cbd5973f7a8fdce696",
+  "notesAr": "إضافة زر «✓ تحديد» المباشر في ملفاتي، تفعيل «تحديد» من قائمة الضغط المطوّل لأي أغنية منزّلة، ومنع تداخل شريط المشاركة والحذف مع المشغّل المصغّر",
+  "notesEn": "Add direct Select button in My Files, enable Select in long-press menu for all downloaded tracks, and align the batch Share/Favorite/Delete bar above both mini-players",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=82",
+  "sha256": "ca710e73b88e55fb9c3075340ddd3cdc96f2606bacabdb18c0ba0a18011febbf",
   "mandatory": false
 }
