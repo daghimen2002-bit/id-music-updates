@@ -1,10 +1,10 @@
 {
-  "otaVersion": 78,
-  "label": "v2.5.46",
+  "otaVersion": 79,
+  "label": "v2.5.47",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "جلب الغلاف والكلمات المتزامنة تلقائياً بعد استيراد الملفات الصوتية مع YouTube كمصدر أساسي، أسماء ملفات مقروءة للتنزيلات الجديدة، وتنظيف ذكي لأسماء الملفات المستوردة",
-  "notesEn": "Auto-fetch YouTube cover art and synced lyrics after importing audio files, readable filenames for new downloads, and smart imported filename cleanup",
+  "notesAr": "إصلاح خطأ 429 في بحث YouTube عبر تقليل طلبات الخلفية، إرجاع iTunes/Deezer أولاً، إضافة ذاكرة مؤقتة للبحث مع إلغاء الطلبات القديمة، وتأخير 500ms أثناء الكتابة",
+  "notesEn": "Fix YouTube Search HTTP 429 rate-limit by prioritizing iTunes/Deezer for background enrichment, throttling fallback calls, and adding search cache, abort & 500ms debounce",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "3ffd0187ef5e2921f66f0074dda10b60d1b7f5d3257a9cd1e5c4116d69c96ef2",
+  "sha256": "a1666601140a44f4e19c88d7858a410718a98bebdf3a56e7ca99e963381d90a7",
   "mandatory": false
 }
