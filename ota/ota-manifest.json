@@ -1,10 +1,10 @@
 {
-  "otaVersion": 64,
-  "label": "v2.5.32",
+  "otaVersion": 65,
+  "label": "v2.5.33",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "شعار Music على نمط YouTube Music، جرس الإشعارات مع تحديثات OTA، إصلاح تشغيل البث المباشر في الخلفية، أيقونات الاهتزاز ومؤقت النوم، تنظيف الإعدادات، وشبكة ألوان iOS 12×10",
-  "notesEn": "YouTube Music-style Music header & Notification Bell OTA center, background playback fix for online YouTube streams, vector Haptics/Sleep icons, cleaner Settings, and iOS 12x10 Color Grid with auto-contrast",
+  "notesAr": "تحسينات iD Colour وأسماء الألوان، نقل شدة الاهتزاز للضغط المطول في المشغل، تكبير وتوزيع أيقونات الشريط السفلي، تحديث بطاقة حساب iD MUSIC ACCOUNT، منع التخطي التلقائي من سرقة الشاشة الحالية، وإصلاح تشغيل البث المباشر في الخلفية",
+  "notesEn": "iD Colour naming & long-press Haptics intensity picker in player, larger evenly-spaced tab icons, iD MUSIC ACCOUNT card cleanup, silent auto-advance without hijacking current screen, and background playback fix for headerless online streams",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "6ccff598a4051b2523390d852a3cff86a120fc6f1d89d410a5eb5d2285b93d64",
+  "sha256": "32e5b2ce20bdbed92b28dc430c83786aabd88f1d76e137eb1b97a2f6d09c4e91",
   "mandatory": false
 }
