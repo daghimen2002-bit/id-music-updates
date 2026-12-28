@@ -1,10 +1,10 @@
 {
-  "otaVersion": 67,
-  "label": "v2.5.35",
+  "otaVersion": 68,
+  "label": "v2.5.36",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة ميزة الاستماع للأغنية واستخراج الكلمات (اسمع الأغنية وجيب الكلمات) عبر التعرف الصوتي ونسخ الذكاء الاصطناعي، مع الحفاظ على محرك LRCLIB المتزامن",
-  "notesEn": "Add Listen & Get Lyrics audio fingerprinting (Stage 1 -> LRCLIB) and AI Whisper transcription (Stage 2) integration while preserving synced LRCLIB lyrics",
+  "notesAr": "إضافة شارة الصح الخضراء المميزة للأغاني المحملة في جميع أقسام الشاشة الرئيسية (الاختيار السريع، المشغلة مؤخراً، القوائم، والصفوف) بدون تداخل مع أيقونة التثبيت",
+  "notesEn": "Add crisp emerald-green downloaded checkmark badge across all Home screen sections (Speed Dial, Recently Played, shelves, Top Picks, and ranked rows) with non-overlapping Pin alignment",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "15251bfbe24c7737cbf1c1a93222ecb5f52a16f41ce777b4cff7ff99893fb153",
+  "sha256": "e304971a2114f1b0f82782df71ca919ec9808d9c955e607b3472cb1309ebc4fa",
   "mandatory": false
 }
