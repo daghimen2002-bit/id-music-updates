@@ -1,10 +1,10 @@
 {
-  "otaVersion": 70,
-  "label": "v2.5.38",
+  "otaVersion": 71,
+  "label": "v2.5.39",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة أيقونة البحث في أعلى الشاشة الرئيسية، وتصميم شاشة البحث على نمط YouTube Music مع سجل عمليات البحث الأخيرة (أغاني مصغرة وقائمة استعلامات قابلة للتعديل والمسح)",
-  "notesEn": "Add Search icon to Home header and YouTube Music-style Search screen with persistent Recent searches (opened track thumbnails + query list with autofill and clear)",
+  "notesAr": "توحيد قائمة الضغط المطول في بطاقة مدمجة من صفحة واحدة (5 مربعات: تثبيت، مشاركة، المفضلة، تحميل، تعديل) مع نسخ الرابط والانتقال لصفحة التحميل تلقائياً وأيقونات فيكتور عالية التباين",
+  "notesEn": "Unified 1-page 5-tile long-press action sheet (Pin, Share, Favorite, Download, Edit) with auto-copy Download redirect and high-contrast Light/Dark vector icons",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c85a3630881ffcdd0cc3373b50d7014ac0b44d70329dc2aecd02dedee1dc104b",
+  "sha256": "19cd9903513594767e6b18ba0d514649b6fcce0ef017ce3c313815d7da3b83ff",
   "mandatory": false
 }
