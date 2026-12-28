@@ -1,10 +1,10 @@
 {
-  "otaVersion": 83,
-  "label": "v2.5.51",
+  "otaVersion": 84,
+  "label": "v2.5.52",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح تجمّد الشاشة عند الضغط على «تعديل» في قائمة الضغط المطوّل بانتظار إغلاق القائمة تماماً قبل فتح نافذة تعديل البيانات",
-  "notesEn": "Fix iOS screen freeze when tapping Edit from the long-press action sheet by waiting for modal dismissal before presenting TrackEditorModal",
-  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=83",
-  "sha256": "d6b6cc18df4cff3e134c6913c2b1fcf800879067aa96e2fb7098f06c33764b7c",
+  "notesAr": "دمج قائمة الخيارات ونافذة «تعديل» في نافذة واحدة لمنع تجمّد الشاشة مع فتح لوحة المفاتيح تلقائياً على الاسم، واستبدال الضغط المطوّل بزر الثلاث نقاط (⋯) على جميع الأغاني",
+  "notesEn": "Unify track options and Edit into a single modal with auto-focused keyboard (fixing iOS freeze) and replace long-press with a three-dots (⋯) menu button on all songs",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=84",
+  "sha256": "b4718f98ca200bb67e4034c28c439094d0ba8931289dae3d6a194c5d3ad54edb",
   "mandatory": false
 }
