@@ -1,10 +1,10 @@
 {
-  "otaVersion": 66,
-  "label": "v2.5.34",
+  "otaVersion": 67,
+  "label": "v2.5.35",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "منع كلمات lyrics.ovh الخاطئة مع الإبقاء على محرك LRCLIB المتزامن، وإضافة خيار البحث في LRCLIB داخل محرر الكلمات",
-  "notesEn": "Tighten lyrics.ovh fallback against placeholder/mismatched artists while preserving LRCLIB synced lyrics, and add optional Search LRCLIB inside the Edit Lyrics modal",
+  "notesAr": "إضافة ميزة الاستماع للأغنية واستخراج الكلمات (اسمع الأغنية وجيب الكلمات) عبر التعرف الصوتي ونسخ الذكاء الاصطناعي، مع الحفاظ على محرك LRCLIB المتزامن",
+  "notesEn": "Add Listen & Get Lyrics audio fingerprinting (Stage 1 -> LRCLIB) and AI Whisper transcription (Stage 2) integration while preserving synced LRCLIB lyrics",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c521ecafdbbd98962b83f32532a9e924942a94b4a0d13c375187c551a09cd4c9",
+  "sha256": "15251bfbe24c7737cbf1c1a93222ecb5f52a16f41ce777b4cff7ff99893fb153",
   "mandatory": false
 }
