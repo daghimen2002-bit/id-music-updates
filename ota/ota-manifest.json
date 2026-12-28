@@ -1,10 +1,10 @@
 {
-  "otaVersion": 69,
-  "label": "v2.5.37",
+  "otaVersion": 70,
+  "label": "v2.5.38",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحويل شارة التحميل إلى علامة صح خضراء صغيرة بدون دائرة في أسفل اليمين، مطابقة ذكية بين الأونلاين والأوفلاين مع تفضيل التشغيل المحلي، وتعرّف Shazam مجاني بدون مفاتيح API",
-  "notesEn": "Bare small green checkmark at visual bottom-right (no circle), smart online-to-offline matching with prefer-offline playback, and keyless Shazam audio recognition via shazamio",
+  "notesAr": "إضافة أيقونة البحث في أعلى الشاشة الرئيسية، وتصميم شاشة البحث على نمط YouTube Music مع سجل عمليات البحث الأخيرة (أغاني مصغرة وقائمة استعلامات قابلة للتعديل والمسح)",
+  "notesEn": "Add Search icon to Home header and YouTube Music-style Search screen with persistent Recent searches (opened track thumbnails + query list with autofill and clear)",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "767907429e9058b068be8d33e2fb4795a85f3208b4f3db434ecd35f7e752ba96",
+  "sha256": "c85a3630881ffcdd0cc3373b50d7014ac0b44d70329dc2aecd02dedee1dc104b",
   "mandatory": false
 }
