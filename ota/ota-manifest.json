@@ -1,10 +1,10 @@
 {
-  "otaVersion": 72,
-  "label": "v2.5.40",
+  "otaVersion": 73,
+  "label": "v2.5.41",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "فتح متصفح التحميل مباشرة من زر التحميل في الرئيسية بعد نسخ الرابط (بدون خطوة إضافية) مع ربط الملف المحمّل بالأغنية الأصلية تلقائياً",
-  "notesEn": "Open YTSave WebView directly from Home long-press Download after copying source URL, and automatically link saved file to source track ID",
+  "notesAr": "إصلاح إغلاق متصفح التحميل الفوري عند الفتح من قائمة الضغط المطول في الرئيسية عبر انتظار اكتمال إغلاق النافذة المنبثقة (onDismiss)",
+  "notesEn": "Fix YTSave WebView immediately dismissing when opened from Home long-press Download by waiting for Modal onDismiss completion",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "da992f75fee7b375a9a1f12dad1a158d78e3aef975f23e31d3188e8689d7fd2e",
+  "sha256": "c44345717d632c491bbbfa9bcbf207d4a1ed742f735e6871b3ff8a1865bc98c5",
   "mandatory": false
 }
