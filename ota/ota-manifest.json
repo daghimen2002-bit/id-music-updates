@@ -1,10 +1,10 @@
 {
-  "otaVersion": 59,
-  "label": "v2.5.27",
+  "otaVersion": 60,
+  "label": "v2.5.28",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تبسيط شاشة المكتبة (إزالة قوائم التشغيل وأزرار الاستيراد/الرابط وقسم أُضيفت مؤخراً وتسمية «تنزيل الموسيقى»)، وإعادة التبويب للجذر عند النقر أو التبديل، وخفض شريط التبويبات السفلي",
-  "notesEn": "Simplify Library screen (remove Playlists, bottom import/URL buttons, Recently Added; rename to Download Music), reset tabs to root on tap/switch, and lower floating bottom tab bar",
+  "notesAr": "شريط تبويبات عائم بأيقونات متجهة فقط على نمط إنستغرام، إزالة دوائر الخلفية واستبدالها بخلفية صافية، وإضافة نظام الوضع الفاتح والداكن الكامل مع محوّل في الإعدادات وتباين كامل لجميع الشاشات",
+  "notesEn": "Instagram-style icon-only floating acrylic tab bar, spotless solid Light/Dark backgrounds (blobs removed), and full Light & Dark Mode system with Settings toggle and full contrast audit",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "ccf6ec6ebcc2ab8a760fc3f237a61b1a6b7716887d6dd8dac59673ce1eecd97d",
+  "sha256": "5f4347806d5ff0c49afea966451f07977750d1731e6ce827607ed9575c3d16fa",
   "mandatory": false
 }
