@@ -1,10 +1,10 @@
 {
-  "otaVersion": 58,
-  "label": "v2.5.26",
+  "otaVersion": 59,
+  "label": "v2.5.27",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إزالة زري التعديل (✎) والحذف (×) الجانبيين من صفوف قائمة «ملفاتي بدون إنترنت» لإعطاء عناوين الأغاني مساحة كاملة مع إبقاء تعديل البيانات والحذف عبر الضغط المطوّل",
-  "notesEn": "Remove inline Edit Pencil (✎) and Red Delete (×) buttons from Offline/Downloaded track rows for full title width while keeping Edit Metadata and Delete in the long-press menu",
+  "notesAr": "تبسيط شاشة المكتبة (إزالة قوائم التشغيل وأزرار الاستيراد/الرابط وقسم أُضيفت مؤخراً وتسمية «تنزيل الموسيقى»)، وإعادة التبويب للجذر عند النقر أو التبديل، وخفض شريط التبويبات السفلي",
+  "notesEn": "Simplify Library screen (remove Playlists, bottom import/URL buttons, Recently Added; rename to Download Music), reset tabs to root on tap/switch, and lower floating bottom tab bar",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b70f0a24692ca8d023b29fc69d39fdc743333b02454381cca6188a752676c93d",
+  "sha256": "ccf6ec6ebcc2ab8a760fc3f237a61b1a6b7716887d6dd8dac59673ce1eecd97d",
   "mandatory": false
 }
