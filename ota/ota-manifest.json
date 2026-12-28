@@ -1,10 +1,10 @@
 {
-  "otaVersion": 60,
-  "label": "v2.5.28",
+  "otaVersion": 61,
+  "label": "v2.5.29",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "شريط تبويبات عائم بأيقونات متجهة فقط على نمط إنستغرام، إزالة دوائر الخلفية واستبدالها بخلفية صافية، وإضافة نظام الوضع الفاتح والداكن الكامل مع محوّل في الإعدادات وتباين كامل لجميع الشاشات",
-  "notesEn": "Instagram-style icon-only floating acrylic tab bar, spotless solid Light/Dark backgrounds (blobs removed), and full Light & Dark Mode system with Settings toggle and full contrast audit",
+  "notesAr": "شريط تبويبات ومشغّل مصغّر عائمان حقيقيان بشفافية أكريليك واضحة (يمتد المحتوى خلفهما)، تخطيط متجاوب أصيل للآيباد (4-6 أعمدة)، واستبدال زر التحديث بالسحب للتحديث",
+  "notesEn": "True floating edge-to-edge acrylic tab bar & mini-player with visible translucency, native iPad responsive layout (4-6 cols & centered pills), and native Pull-to-Refresh",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "5f4347806d5ff0c49afea966451f07977750d1731e6ce827607ed9575c3d16fa",
+  "sha256": "c646c8e88e6a7bfcde23cd34d52d394638f233c8116c131669ed4a3404ff8ce6",
   "mandatory": false
 }
