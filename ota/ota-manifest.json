@@ -1,10 +1,10 @@
 {
-  "otaVersion": 77,
-  "label": "v2.5.45",
+  "otaVersion": 78,
+  "label": "v2.5.46",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تحديد متعدد في ملفاتي مع مشاركة الملفات الصوتية والمفضلة والحذف الجماعي، تشغيل المصدر الأصلي من الرئيسية، توحيد الكلمات المتزامنة، وأزرار والنقر المزدوج ±10 ثوانٍ",
-  "notesEn": "My Files Multi-Select (audio Share/Favorite/Delete), Play Original in Home menu, unified YouTube/offline synced lyrics, and ±10s transport & Cover double-tap seek",
+  "notesAr": "جلب الغلاف والكلمات المتزامنة تلقائياً بعد استيراد الملفات الصوتية مع YouTube كمصدر أساسي، أسماء ملفات مقروءة للتنزيلات الجديدة، وتنظيف ذكي لأسماء الملفات المستوردة",
+  "notesEn": "Auto-fetch YouTube cover art and synced lyrics after importing audio files, readable filenames for new downloads, and smart imported filename cleanup",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "b1dc967339540cfcd2567970b4d29e5e14ae2139386273c6f03bdd42590fffb4",
+  "sha256": "3ffd0187ef5e2921f66f0074dda10b60d1b7f5d3257a9cd1e5c4116d69c96ef2",
   "mandatory": false
 }
