@@ -1,10 +1,10 @@
 {
-  "otaVersion": 76,
-  "label": "v2.5.44",
+  "otaVersion": 77,
+  "label": "v2.5.45",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "فتح مشغل يوتيوب مباشرة للأغاني غير المحملة مع عرض الغلاف المخزن بدلاً من الشاشة السوداء، وإضافة بطاقة تواصل معنا عبر واتساب في الإعدادات",
-  "notesEn": "Open YouTube Player directly on frame 1 for non-downloaded tracks with cached artwork placeholder, plus Contact Us WhatsApp card in Settings",
+  "notesAr": "تحديد متعدد في ملفاتي مع مشاركة الملفات الصوتية والمفضلة والحذف الجماعي، تشغيل المصدر الأصلي من الرئيسية، توحيد الكلمات المتزامنة، وأزرار والنقر المزدوج ±10 ثوانٍ",
+  "notesEn": "My Files Multi-Select (audio Share/Favorite/Delete), Play Original in Home menu, unified YouTube/offline synced lyrics, and ±10s transport & Cover double-tap seek",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "a91ab95ac522eb107049c4e825db5ed43fad2751558e5be1db637387fe0c5647",
+  "sha256": "b1dc967339540cfcd2567970b4d29e5e14ae2139386273c6f03bdd42590fffb4",
   "mandatory": false
 }
