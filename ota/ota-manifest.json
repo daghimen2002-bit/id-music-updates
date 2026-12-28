@@ -1,10 +1,10 @@
 {
-  "otaVersion": 71,
-  "label": "v2.5.39",
+  "otaVersion": 72,
+  "label": "v2.5.40",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "توحيد قائمة الضغط المطول في بطاقة مدمجة من صفحة واحدة (5 مربعات: تثبيت، مشاركة، المفضلة، تحميل، تعديل) مع نسخ الرابط والانتقال لصفحة التحميل تلقائياً وأيقونات فيكتور عالية التباين",
-  "notesEn": "Unified 1-page 5-tile long-press action sheet (Pin, Share, Favorite, Download, Edit) with auto-copy Download redirect and high-contrast Light/Dark vector icons",
+  "notesAr": "فتح متصفح التحميل مباشرة من زر التحميل في الرئيسية بعد نسخ الرابط (بدون خطوة إضافية) مع ربط الملف المحمّل بالأغنية الأصلية تلقائياً",
+  "notesEn": "Open YTSave WebView directly from Home long-press Download after copying source URL, and automatically link saved file to source track ID",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "19cd9903513594767e6b18ba0d514649b6fcce0ef017ce3c313815d7da3b83ff",
+  "sha256": "da992f75fee7b375a9a1f12dad1a158d78e3aef975f23e31d3188e8689d7fd2e",
   "mandatory": false
 }
