@@ -1,10 +1,10 @@
 {
-  "otaVersion": 73,
-  "label": "v2.5.41",
+  "otaVersion": 74,
+  "label": "v2.5.42",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إصلاح إغلاق متصفح التحميل الفوري عند الفتح من قائمة الضغط المطول في الرئيسية عبر انتظار اكتمال إغلاق النافذة المنبثقة (onDismiss)",
-  "notesEn": "Fix YTSave WebView immediately dismissing when opened from Home long-press Download by waiting for Modal onDismiss completion",
+  "notesAr": "تحديث قائمة الضغط المطول: نسخ الرابط فقط للأغاني الأونلاين مع إشعار توجيه، وإضافة زر حذف باللون الأحمر للأغاني المحملة مع تأكيد الحذف الفعلي من الجهاز",
+  "notesEn": "Update unified long-press menu: Copy Link only for online tracks (no browser auto-open), and destructive red Delete action with confirmation for downloaded tracks",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "c44345717d632c491bbbfa9bcbf207d4a1ed742f735e6871b3ff8a1865bc98c5",
+  "sha256": "e3f60c7d0590809c889ce3a79a1d68c3481cfc858244b1d7e343f20f8a4dfa1e",
   "mandatory": false
 }
