@@ -1,10 +1,10 @@
 {
-  "otaVersion": 68,
-  "label": "v2.5.36",
+  "otaVersion": 69,
+  "label": "v2.5.37",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "إضافة شارة الصح الخضراء المميزة للأغاني المحملة في جميع أقسام الشاشة الرئيسية (الاختيار السريع، المشغلة مؤخراً، القوائم، والصفوف) بدون تداخل مع أيقونة التثبيت",
-  "notesEn": "Add crisp emerald-green downloaded checkmark badge across all Home screen sections (Speed Dial, Recently Played, shelves, Top Picks, and ranked rows) with non-overlapping Pin alignment",
+  "notesAr": "تحويل شارة التحميل إلى علامة صح خضراء صغيرة بدون دائرة في أسفل اليمين، مطابقة ذكية بين الأونلاين والأوفلاين مع تفضيل التشغيل المحلي، وتعرّف Shazam مجاني بدون مفاتيح API",
+  "notesEn": "Bare small green checkmark at visual bottom-right (no circle), smart online-to-offline matching with prefer-offline playback, and keyless Shazam audio recognition via shazamio",
   "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle",
-  "sha256": "e304971a2114f1b0f82782df71ca919ec9808d9c955e607b3472cb1309ebc4fa",
+  "sha256": "767907429e9058b068be8d33e2fb4795a85f3208b4f3db434ecd35f7e752ba96",
   "mandatory": false
 }
