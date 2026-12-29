@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 122,
+  "otaVersion": 123,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.122",
-  "notesAr": "نقل الإعدادات إلى التبويب الخامس والأخير في شريط التبويبات العائم (بتوزيع متساوٍ وأيقونة TabSettingsIcon وإزالة الترس المكرر من الهيدر العلوي)، وإضافة خيار تسجيل دخول متوافق مع iPad / Google عبر IDBrowserModule لتجاوز رسالة 'not optimized for your browser' ومشاركة الكوكيز تلقائياً مع YouTube Music.",
-  "notesEn": "Moved Settings to the 5th/last tab in the floating Liquid Glass tab bar (evenly spaced with TabSettingsIcon, maxWidth 520 on iPad, removed duplicate header gear icon) and added Compatible Sign-In (iPad / Google) via IDBrowserModule sharing WKWebsiteDataStore cookies to bypass 'not optimized for your browser'.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/faeccaccf96ba17d70c46df82b74873750451445/ota/v3/main.jsbundle",
-  "sha256": "0b6208ed9cf505ad3213d205dc4452652b3158e2e65ef1d2f275eb37f7244dce",
+  "label": "3.0.0-beta.123",
+  "notesAr": "إصلاح خطأ 'Session expired' الوهمي في YouTube Music عندما يكون الحساب متصلاً فعلياً (loggedOut=false، HTTP 200 OK) لكن السجل فارغ أو متوقف؛ الآن يعتمد الحساب المتصل ولا يمسح الكاش ويجرّب FEmusic_liked_videos كاحتياط، مع تحسين المسافة بجانب زر Open.",
+  "notesEn": "Fixed false 'Session expired' error on YouTube Music when account is genuinely signed in (loggedOut=false, 200 OK) with 0 tracks in FEmusic_history: keep cache, fall back to FEmusic_liked_videos, return accurate status, and add spacing before the Open button.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bdf82d7ebd37672ceac561b3f3d410d8b7f3e45e/ota/v3/main.jsbundle",
+  "sha256": "f7cf6b18fd5b6bf141ea6971d33dbce35b95f8c2a431c551b53c6b5c9c204610",
   "mandatory": false,
-  "publishedAt": "2026-12-29T14:09:15Z"
+  "publishedAt": "2026-12-29T14:12:25Z"
 }
