@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 109,
+  "otaVersion": 110,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.109",
-  "notesAr": "إصلاح خطأ HTTP 400 Precondition check failed في التنزيل المباشر عبر ترقية عملاء InnerTube إلى ANDROID_VR 1.60.19 وANDROID 20.10.38 وIOS 20.10.4 وVISIONOS 0.1، مع قراءة سبب الخطأ الحقيقي وزر نسخ الخطأ.",
-  "notesEn": "Fixed HTTP 400 Precondition check failed in direct downloads by upgrading InnerTube clients to live-verified ANDROID_VR 1.60.19, ANDROID 20.10.38, IOS 20.10.4, and VISIONOS 0.1, plus strict videoId normalization, actual short error bodies, and Copy Error button.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/dd180513c47e3bc66fef756e2f35c569864f78a7/ota/v3/main.jsbundle",
-  "sha256": "4d1fe7f19c087d278366fd8f433e0a7332c41b9bbbed85aa133b6510ede02eee",
+  "label": "3.0.0-beta.110",
+  "notesAr": "إصلاح مشكلة توقف التنزيل عند 0% عبر استبدال جلسة الخلفية بمحرك تنزيل مقطّع سريع (&range=1.5MB) مع فحص ftyp وحساب السرعة الحقيقية (MB/s)، وجلب الصيغ بالتوازي بسرعة، ومراقبة توقف 4.5 ثوانٍ، وحفظ الأغنية فورياً مع جلب الغلاف والكلمات بالخلفية.",
+  "notesEn": "Fixed 0% download hang by replacing nsurlsessiond background session with a fast chunked &range=1.5MB engine writing via IDFileSystemModule.writeFileBase64, adding parallel format racing (4.5s timeout), 10-min cache, 4.5s stall watchdog, ftyp check, live MB/s progress, instant My Files save, and non-blocking background artwork/metadata/lyrics.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0072e3cc750abb3b6c9a5962f34d460a3d9947ca/ota/v3/main.jsbundle",
+  "sha256": "3e57c68c3983890c2f243720fead5c39bbb9763af9c10b3cdfdce13b745f5941",
   "mandatory": false,
-  "publishedAt": "2026-12-29T09:46:25Z"
+  "publishedAt": "2026-12-29T10:12:50Z"
 }
