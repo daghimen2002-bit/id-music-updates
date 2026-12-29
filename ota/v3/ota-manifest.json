@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 113,
+  "otaVersion": 114,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.113",
-  "notesAr": "محرك كلمات متوازي فائق السرعة (Tier 1: LRCLIB + Kugou + YouTube Music MPLYt_ + NetEase مع حارس لغة/أبجدية + lyrics.ovh بالتوازي بمهلة 4 ثوانٍ، Tier 2: YouTube Captions/TimedText)، تطبيع الأحرف التركية وكلمات الضوضاء العربية، مع الإبقاء على تسريع التعرّف والمدقق الخلفي الصامت وشريط التبويبات المنخفض وإعادة تصميم مشغّل YouTube وشريط الكلمات النظيف.",
-  "notesEn": "Ultra-fast parallel Tier 1 lyrics race (LRCLIB, Kugou, YouTube Music MPLYt_, script-guarded NetEase, lyrics.ovh with 4s timeouts) plus Tier 2 YouTube Captions/TimedText fallback, Turkish diacritic folding & Arabic noise stripping; includes all v112 recognition, auditor, tab bar, YouTube Player, and lyrics toolbar improvements.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/30c7baf45209a81383620b5d4805df37811dcdf4/ota/v3/main.jsbundle",
-  "sha256": "63c37164d4ae206e7722a8668293bec0887880de3af33c5104ce6bce2917486f",
+  "label": "3.0.0-beta.114",
+  "notesAr": "إعادة تصميم شريط التبويبات السفلي والـ Mini-Player بأسلوب iOS Liquid Glass مطابق لواتساب (ضبابية حقيقية بتصحيح خاصية IDBlurView blurType، حواف كبسولية ناعمة بدون خطوط جانبية، ظل عائم ناعم، وأيقونات ونصوص عالية التباين في الوضعين الفاتح والداكن).",
+  "notesEn": "Redesigned floating Bottom Tab Bar and matching Mini-Player with WhatsApp-style adaptive iOS Liquid Glass (fixed IDBlurView blurType prop from broken blurStyle, continuous capsule geometry with zero side ticks, soft ambient shadow, specular LinearGradient sheen, and crisp high-contrast Light/Dark icons).",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bebdbfdbe3c3ef999247ce6e013d14ea46d47369/ota/v3/main.jsbundle",
+  "sha256": "af074e9a752d018c19798108aad3d77d484508db36fd80603ae435dc3d2839e2",
   "mandatory": false,
-  "publishedAt": "2026-12-29T10:42:58Z"
+  "publishedAt": "2026-12-29T10:56:51Z"
 }
