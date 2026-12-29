@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 120,
+  "otaVersion": 121,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.120",
-  "notesAr": "إقلاع فوري وسلس بدون وميض RTL أو أحمر أو شاشة فارغة: قراءة متزامنة من FastKV/MMKV في أول إطار (اللغة + اللون + المكتبة + Speed Dial)، شاشة إقلاع داكنة مطابقة (#08080D)، تحميل مسبق للأغلفة عبر FastImage.preload، وإصلاح ترتيب Mini-Player ليظل فوق شريط التبويبات دائماً (zIndex: 35 مقابل 30).",
-  "notesEn": "Instant seamless cold launch: synchronous FastKV/MMKV hydration on frame 1 (language, theme, library, Speed Dial), matching #08080D dark boot overlay with 1.2s safety timeout, immediate confirmBundleHealthy(), FastImage.preload for top covers, and explicit Mini-Player zIndex (35 over Tab Bar 30).",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0527033d54143485dbe9f84b579c33d61080d7f9/ota/v3/main.jsbundle",
-  "sha256": "77f07365cf1cacc73b95d490be7980c4b93a9593ab7a5703debaf880a1650e06",
+  "label": "3.0.0-beta.121",
+  "notesAr": "إصلاح 3 مشاكل بصرية في الإقلاع والواجهة: (1) قراءة إعدادات اللون/السمة متزامناً من FastKV في ThemeContext لإلغاء قفزة شعار Music من الأحمر إلى الأخضر. (2) عرض صور الأغلفة المحلية (file://) عبر Image بدون fadeDuration ورفع أولوية FastImage للصور البعيدة وتضمين file:// في التحميل المسبق لمنع تأخر 4 أغلفة في Speed Dial. (3) زيادة paddingBottom لصفحات الرئيسية/المكتبة/البحث (176/104) وإضافة flexShrink: 0 لـ miniOuter وtabBarOuter وminiDock لمنع التداخل السفلي.",
+  "notesEn": "Fixed 3 cold-launch visual bugs: (1) synchronous FastKV hydration in ThemeContext to eliminate red-to-green Music logo snap. (2) Instant native Image (fadeDuration=0) for local file:// artworks, high-priority FastImage for remote covers, and file:// preloading in Speed Dial. (3) Increased Home/Library/Search scroll paddingBottom (176/104) and added flexShrink: 0 to miniOuter, tabBarOuter, and miniDock to eliminate bottom overlap.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6500887a48985c0a9cda13b71a92a6fa67eda91f/ota/v3/main.jsbundle",
+  "sha256": "95a489799600425cf8d979d9601504bdce03aee129bffc043e91baa10bdfdf8f",
   "mandatory": false,
-  "publishedAt": "2026-12-29T13:10:22Z"
+  "publishedAt": "2026-12-29T13:17:30Z"
 }
