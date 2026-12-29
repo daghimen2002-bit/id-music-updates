@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 134,
+  "otaVersion": 135,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.134",
-  "notesAr": "إضافة ميزة قفل التطبيق ببصمة الوجه (Face ID / Touch ID / Passcode) من الإعدادات ← الأدوات المتقدمة، مع شاشة قفل زجاجية Liquid Glass تفتح تلقائياً عند التشغيل وتعيد القفل بعد البقاء في الخلفية أكثر من 25 ثانية.",
-  "notesEn": "Adds Face ID Lock (Face ID / Touch ID / Passcode) under Settings → Power Tools, featuring a Liquid Glass lock overlay that auto-prompts on launch and re-locks after 25s in the background.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5e202a980c4ac9a15446dab075679db4cd9b0eb4/ota/v3/main.jsbundle",
-  "sha256": "0dae9ebfe405d1b35e3142301aa9f4a5eb5491575f6b33ebefc59c87fa4c4b02",
+  "label": "3.0.0-beta.135",
+  "notesAr": "إضافة السحب على الـ Mini-Player (Swipe to Skip) للتنقل السلس بين الأغنية التالية والسابقة مع حركة انزلاق ناعمة واهتزاز خفيف (Haptics) وبقاء الكبسولة الزجاجية ثابتة مثل Apple Music.",
+  "notesEn": "Adds smooth Swipe-to-Skip gestures on the Mini-Player (swipe left for next, right for previous) with haptic feedback while keeping the Liquid Glass capsule anchored like Apple Music.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ccca5972aaa30f4fb87d08d9154c8c22bc8c6bd2/ota/v3/main.jsbundle",
+  "sha256": "5578985ca1d0fc6e2e410e4e9c83e38302f9a905e391f2da0bd02152c5071494",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:08:00Z"
+  "publishedAt": "2026-12-29T18:22:50Z"
 }
