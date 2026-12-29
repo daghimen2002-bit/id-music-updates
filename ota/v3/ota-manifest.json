@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 127,
+  "otaVersion": 128,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.127",
-  "notesAr": "إعادة تصميم صفحة المكتبة (Library): عرض الأغاني المحمّلة (Downloaded) مباشرة في الصفحة الرئيسية للمكتبة، مع شريط علوي عصري من أزرار دائرية/كبسولات زجاجية ببلور (Liquid Glass) للأقسام: المحمّلة، المفضلة، الأغاني، تنزيل، وإحصائياتي.",
-  "notesEn": "Redesigned Library tab: displays Downloaded songs directly by default with a sleek top horizontal bar of frosted Liquid Glass pill buttons for Downloaded, Favorites, Songs, Download, and Stats.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b3728712e3f2a001ce413a0cb5e1759089357804/ota/v3/main.jsbundle",
-  "sha256": "667493c4ae2666ec5e9ea7ed48977e4768bf9f061c926434c1c5614b9e3efdce",
+  "label": "3.0.0-beta.128",
+  "notesAr": "تطبيق تأثير الزجاج المثلج ببلور (Liquid Glass) الموحّد على كل نوافذ وبطاقات التطبيق عبر مكوّن LiquidGlassLayer: الإشعارات، قائمة الخيارات (⋯)، تعديل الأغنية، اختيار قائمة التشغيل، منتقي الألوان، بطاقات الإعدادات، نافذة التنزيل (FormatDownloadModal)، مشغل YouTube المصغّر والكامل، بطاقات الإحصائيات (StatsModal)، وإشعار Toast.",
+  "notesEn": "Unified frosted Liquid Glass blur across all app modals, sheets, cards, and overlays via reusable LiquidGlassLayer: Notifications, Context Menu & Track Edit sheet, Playlist Picker, Accent Color Picker, Settings cards, FormatDownloadModal, YouTube mini/full player, StatsModal cards, and Toast pill.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/fa06741837b01e5abdb0ab0324dc8ce3dd255253/ota/v3/main.jsbundle",
+  "sha256": "25b62c819c0dacff341912364fc51d047a45ac4a5c2dd856f9a4fb8ddde4016f",
   "mandatory": false,
-  "publishedAt": "2026-12-29T15:33:12Z"
+  "publishedAt": "2026-12-29T15:38:20Z"
 }
