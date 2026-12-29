@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 115,
+  "otaVersion": 116,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.115",
-  "notesAr": "إعادة معايرة محرك الاهتزاز الموسيقي CoreHaptics (تخفيف التضخيم الافتراضي إلى 0.65 لإبراز الفرق بين المقاطع الهادئة والإيقاع القوي، استبدال Vibration.vibrate بمعاينة Taptic نظيفة، وعرض حالة التزامن وتأخير البلوتوث داخل قائمة الشدة دون ازدحام المشغّل).",
-  "notesEn": "Overhauled Music Haptics calibration for native IDAudioModule CoreHaptics (recalibrated curve 0.42/0.65/0.90 with Balanced default to prevent muddy saturation, replaced legacy Vibration.vibrate with crisp Taptic impact previews, and surfaced honest CoreHaptics/Bluetooth-latency status inside the intensity popover while keeping the player clean).",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b92218c90bcb71865134cc55805429d1b186a4c3/ota/v3/main.jsbundle",
-  "sha256": "332f1f4587f1313de24136e2be263085d1c48b46dcaac7e9f57ad123cbe22603",
+  "label": "3.0.0-beta.116",
+  "notesAr": "التراجع عن تعديلات الاهتزاز الأخيرة (v115) فقط وإرجاع سلوك CoreHaptics السابق تماماً (مطابق بايت-ببايت لنسخة v114)، مع الإبقاء على جميع التحديثات الأخرى كما هي.",
+  "notesEn": "Reverted only the v115 haptics overhaul (commit 2bf6c58) back to the exact previous v114 behavior (byte-for-byte identical bundle SHA-256). All other UI and feature updates remain intact.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/af458dd4b8f288f27d04c0dd94a9f2a617c85c49/ota/v3/main.jsbundle",
+  "sha256": "af074e9a752d018c19798108aad3d77d484508db36fd80603ae435dc3d2839e2",
   "mandatory": false,
-  "publishedAt": "2026-12-29T11:06:35Z"
+  "publishedAt": "2026-12-29T11:15:03Z"
 }
