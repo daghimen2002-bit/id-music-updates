@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 110,
+  "otaVersion": 111,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.110",
-  "notesAr": "إصلاح مشكلة توقف التنزيل عند 0% عبر استبدال جلسة الخلفية بمحرك تنزيل مقطّع سريع (&range=1.5MB) مع فحص ftyp وحساب السرعة الحقيقية (MB/s)، وجلب الصيغ بالتوازي بسرعة، ومراقبة توقف 4.5 ثوانٍ، وحفظ الأغنية فورياً مع جلب الغلاف والكلمات بالخلفية.",
-  "notesEn": "Fixed 0% download hang by replacing nsurlsessiond background session with a fast chunked &range=1.5MB engine writing via IDFileSystemModule.writeFileBase64, adding parallel format racing (4.5s timeout), 10-min cache, 4.5s stall watchdog, ftyp check, live MB/s progress, instant My Files save, and non-blocking background artwork/metadata/lyrics.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0072e3cc750abb3b6c9a5962f34d460a3d9947ca/ota/v3/main.jsbundle",
-  "sha256": "3e57c68c3983890c2f243720fead5c39bbb9763af9c10b3cdfdce13b745f5941",
+  "label": "3.0.0-beta.111",
+  "notesAr": "إزالة خيار التنزيل من قائمة الثلاث نقاط (⋯) بناءً على طلبك.",
+  "notesEn": "Removed the Download option from the 3-dots context menu.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/822c838f776ba33dee8c646ff311ad2736f0ec1a/ota/v3/main.jsbundle",
+  "sha256": "e62f8284f8490a34d532d0a1ede391bd10e46d32a6b1663e37355b441b701112",
   "mandatory": false,
-  "publishedAt": "2026-12-29T10:12:50Z"
+  "publishedAt": "2026-12-29T10:22:44Z"
 }
