@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 101,
+  "otaVersion": 102,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.101",
-  "notesAr": "تفعيل جميع وحدات v3 الأصلية: MMKV وFastImage وNetInfo وShazam/قص الصوت وIDIncomingMedia وIDShare وIDMediaPicker (فيديو→M4A) وIDAudioEngine (EQ/Bass Boost/مؤقت نوم) وIDBlurView وIDVolumeSlider وIDRoutePicker وCoreSpotlight وWi-Fi Transfer وYouTube Music Auth وKeychain.",
-  "notesEn": "Wired all v3 native modules: MMKV, FastImage, NetInfo, Shazam/audio trimmer, IDIncomingMedia, IDShare (single & multi-file + lyrics card + Photos), IDMediaPicker (video-to-M4A), IDAudioEngine (EQ/Bass Boost/background sleep fade), IDBlurView, IDVolumeSlider, IDRoutePicker, CoreSpotlight, Wi-Fi Transfer, YouTube Music Auth, and Keychain.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6d7444af8ee90485e50b7e984fb72d9824d7d5cc/ota/v3/main.jsbundle",
-  "sha256": "9672ad82e99041adc820a15ec9060bd912edc53ad0ea03d70fa1cdec2f05ca00",
+  "label": "3.0.0-beta.102",
+  "notesAr": "إصلاح 4 أخطاء: عرض حفظ الاسم والفنان والغلاف بعد التعرّف على الأغنية، إصلاح فتح الملفات عبر Open With إلى ملفاتي + معالجة روابط file://، تمرير توجيه idmusic://pair لتسجيل الدخول بـ Google، وربط كوكيز YouTube Music الحقيقية بـ Speed Dial وآخر ما تم تشغيله.",
+  "notesEn": "Fixed 4 bugs: prompt to save identified title/artist/cover art to offline files, fixed Files -> Open With import & Linking file:// handling (with retry & My Files redirect), added idmusic://pair redirect param for Google Sign-In, and wired real YouTube Music cookies (SAPISIDHASH) to Speed Dial & Recently Played.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/524d1ca2328470b2febfd7c34301ab0517bc8eca/ota/v3/main.jsbundle",
+  "sha256": "73a4b9132b9302fdafccfc233cb87b1f2958bdff0aab6022f2084b84a73408e3",
   "mandatory": false,
-  "publishedAt": "2026-12-29T07:35:25Z"
+  "publishedAt": "2026-12-29T07:52:20Z"
 }
