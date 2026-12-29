@@ -1,10 +1,10 @@
 {
-  "otaVersion": 84,
-  "label": "v2.5.52",
+  "otaVersion": 85,
+  "label": "v2.5.53",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "دمج قائمة الخيارات ونافذة «تعديل» في نافذة واحدة لمنع تجمّد الشاشة مع فتح لوحة المفاتيح تلقائياً على الاسم، واستبدال الضغط المطوّل بزر الثلاث نقاط (⋯) على جميع الأغاني",
-  "notesEn": "Unify track options and Edit into a single modal with auto-focused keyboard (fixing iOS freeze) and replace long-press with a three-dots (⋯) menu button on all songs",
-  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=84",
-  "sha256": "b4718f98ca200bb67e4034c28c439094d0ba8931289dae3d6a194c5d3ad54edb",
+  "notesAr": "إقلاع فوري من الذاكرة المحلية لجميع الصفحات الثلاث في الاختيار السريع وملفاتك والمفضلة، تأجيل المهام الخلفية، وتفعيل كاش iOS الفوري لأغلفة الألبومات",
+  "notesEn": "Instant cache-first startup for 3-page Speed Dial, Library, Recently Played & Favorites, deferred background refresh, and iOS force-cache artwork",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=85",
+  "sha256": "506b8a28af42f3095469e6fdfd34405796b7bf5dfc6535dc1b2cb1e058ca53a5",
   "mandatory": false
 }
