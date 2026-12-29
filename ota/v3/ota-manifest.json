@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 107,
+  "otaVersion": 108,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.107",
-  "notesAr": "إضافة تنزيل مباشر موحّد مع نافذة اختيار الصيغ (M4A / MP3 حقيقي فقط / MP4 فيديو مع صوت) في جميع قوائم ⋯ والمشغل، مع حفظ الغلاف والوسوم والكلمات المتزامنة تلقائياً عبر IDBackgroundDownloadModule وتشغيل MP4 بملء الشاشة وحفظه في الصور.",
-  "notesEn": "Added unified direct download with format picker sheet (M4A / genuine MP3 only / muxed MP4) across all ⋯ menus and NowPlayingModal, using IDBackgroundDownloadModule with auto cover caching, metadata embedding, synced lyrics via known videoId, full-screen MP4 playback, and Save to Photos.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/62fb8b5f6df9d986684eec88392d148edd749138/ota/v3/main.jsbundle",
-  "sha256": "27066cd16636a226ce20b34f4523f4bd39d85e59eea4348cb0b0ef480a467f5f",
+  "label": "3.0.0-beta.108",
+  "notesAr": "إصلاح تجميد أعلى الشاشة عند الضغط على تنزيل (تحويل FormatDownloadModal إلى طبقة overlay داخلية بدون <Modal> لمنع تداخل نوافذ iOS UIKit، إزالة setTimeout 180ms، إضافة مهلة 10s وحماية try/catch وإغلاق فوري).",
+  "notesEn": "Fixed upper-screen touch freeze on ⋯ -> Download by converting FormatDownloadModal into a pure non-Modal overlay View (zero iOS UIKit stacked Modal transitions), removing the racy 180ms setTimeout, and adding a 10s timeout + immediate close + try/catch fallback.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4af607cd0891241847ab94a04f96236cdeeb7591/ota/v3/main.jsbundle",
+  "sha256": "9d3548761fb3b47e04974bd79fbb483f22b259b33a0540e2288f42414333ad1d",
   "mandatory": false,
-  "publishedAt": "2026-12-29T09:35:35Z"
+  "publishedAt": "2026-12-29T09:40:15Z"
 }
