@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 117,
+  "otaVersion": 118,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.117",
-  "notesAr": "إصلاح محرر الكلمات والملاحظات مع الكيبورد: زر حفظ واضح دائماً في الشريط العلوي بجانب إلغاء، شريط أدوات iOS فوق الكيبورد (إخفاء الكيبورد + حفظ)، وتعديل ارتفاع حقل الكلمات تلقائياً فوق الكيبورد مع إمكانية التمرير حتى آخر سطر ووسم التعديل اليدوي.",
-  "notesEn": "Fixed Lyrics & Notes editor with iOS keyboard: always-visible Save button in the top header next to Cancel, iOS InputAccessoryView toolbar (Done + Save), dynamic keyboard-aware TextInput height with bottom controls tucked while typing, and manuallyEdited flag on manual lyrics saves.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2f8ca53118b1558393509b4c132d8c201e04981b/ota/v3/main.jsbundle",
-  "sha256": "b1bafde2f5b5f41a957c07ee105a523cd3a7eae072c19136358781782f160fc7",
+  "label": "3.0.0-beta.118",
+  "notesAr": "استبدال التبويب الثاني بتبويب فيديوهات مخصص (Videos) يعرض فيديوهات معرض الصور في الآيفون عبر منتقي Apple الرسمي PHPickerViewController مع تشغيل بملء الشاشة، استخراج الصوت إلى ملفاتي، مشاركة، فرز، وحذف آمن، مع الإبقاء على باقي التبويبات كما هي.",
+  "notesEn": "Replaced the 2nd tab with a dedicated Videos tab powered by Apple PHPickerViewController (multi-select from Photos), full-screen AVPlayerViewController playback, audio extraction to My Files, sharing, sorting, and safe removal. Tabs 1, 3, and 4 remain untouched.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/49b19d54ced4552c13ffb37a8b55eef074924e96/ota/v3/main.jsbundle",
+  "sha256": "d7ef87dcd3e0a7be4274ffe84f337a8eb47e86e6639218ef06ab953acebac82a",
   "mandatory": false,
-  "publishedAt": "2026-12-29T11:23:20Z"
+  "publishedAt": "2026-12-29T11:41:58Z"
 }
