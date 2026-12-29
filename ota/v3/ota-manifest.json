@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 105,
+  "otaVersion": 106,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.105",
-  "notesAr": "حفظ كوكيز YouTube Music في MMKV وAsyncStorage وKeychain، تمرير credentials: omit وترويسة 3-hash (SAPISIDHASH/1P/3P) ومنع عرض بيانات الضيف عند loggedOut=true، إضافة جلب كلمات YouTube Music عبر InnerTube (عربي/تركي/عالمي)، وإضافة إشعار مرئي وفحص Inbox لـ Open With.",
-  "notesEn": "Persisted YouTube Music cookies across MMKV + AsyncStorage + Keychain, added credentials: omit + 3-hash Authorization + loggedOut rejection (never displays guest data), added YouTube Music InnerTube lyrics fallback (search -> next MPLYt_ -> browse), and added visible Open With diagnostic toast + Documents/Inbox scan.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2637919d193f709b152f2e40a0ff2acfa3e01fba/ota/v3/main.jsbundle",
-  "sha256": "fce45c60ac4752d6aa114cb9c7e22802959e14767f8aff854d0295598cc8faf7",
+  "label": "3.0.0-beta.106",
+  "notesAr": "إزالة نافذة Track Missing Name نهائياً وربط زر ↓ Import بالتعرّف التلقائي والغلاف والكلمات، إضافة التحقق المزدوج (30% و55%) وحاجز الثقة لمنع المطابقات الخاطئة في Shazam، والاستماع لحدث onIncomingMediaError لـ Open With.",
+  "notesEn": "Removed automatic Track Missing Name alert and wired ↓ Import straight into zero-touch auto-enrich (identify + cover + lyrics), added dual-offset (30% & 55%) Shazam verification + low-confidence save prompt to prevent wrong matches, and subscribed to native onIncomingMediaError.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/dc46a0b5245bced94bbfbb3d4cfaab70d2ccaded/ota/v3/main.jsbundle",
+  "sha256": "fcd207518aaabbc2d4fd57189955f12f3227b8f2f98ea77cde50e0b75e493ec3",
   "mandatory": false,
-  "publishedAt": "2026-12-29T08:24:25Z"
+  "publishedAt": "2026-12-29T08:37:42Z"
 }
