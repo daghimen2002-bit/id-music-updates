@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 118,
+  "otaVersion": 119,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.118",
-  "notesAr": "استبدال التبويب الثاني بتبويب فيديوهات مخصص (Videos) يعرض فيديوهات معرض الصور في الآيفون عبر منتقي Apple الرسمي PHPickerViewController مع تشغيل بملء الشاشة، استخراج الصوت إلى ملفاتي، مشاركة، فرز، وحذف آمن، مع الإبقاء على باقي التبويبات كما هي.",
-  "notesEn": "Replaced the 2nd tab with a dedicated Videos tab powered by Apple PHPickerViewController (multi-select from Photos), full-screen AVPlayerViewController playback, audio extraction to My Files, sharing, sorting, and safe removal. Tabs 1, 3, and 4 remain untouched.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/49b19d54ced4552c13ffb37a8b55eef074924e96/ota/v3/main.jsbundle",
-  "sha256": "d7ef87dcd3e0a7be4274ffe84f337a8eb47e86e6639218ef06ab953acebac82a",
+  "label": "3.0.0-beta.119",
+  "notesAr": "إصلاح تبويب الفيديوهات: عرض معاينة الإطار الأول الفعلية عبر IDVideoCoverView (متوقفة ومكتومة حتى 12 بطاقة عبر FlatList بدون قطع الموسيقى)، إزالة عنوان New القديم وتحديثه إلى Videos / الفيديوهات، وإصلاح مثلث التشغيل المفرّغ داخل أيقونة التبويب الثاني النشطة في الوضعين الفاتح والداكن.",
+  "notesEn": "Fixed Videos tab: real paused/muted first-frame previews via IDVideoCoverView (capped to 12 cards inside FlatList, zero audio-focus interruption), removed leftover 'New' header in favor of 'Videos', and fixed active TabVideosIcon play triangle cutout contrast in both Dark and Light Mode.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/76e6f71722158f027fb2cf9cf2cb99e4744d39a2/ota/v3/main.jsbundle",
+  "sha256": "e452cc29d9321c9353ac5fc87ac3471b4f5fcf8d435778d5d5e4a19893edf52b",
   "mandatory": false,
-  "publishedAt": "2026-12-29T11:41:58Z"
+  "publishedAt": "2026-12-29T11:47:35Z"
 }
