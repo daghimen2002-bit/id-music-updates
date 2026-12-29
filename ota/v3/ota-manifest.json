@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 102,
+  "otaVersion": 103,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.102",
-  "notesAr": "إصلاح 4 أخطاء: عرض حفظ الاسم والفنان والغلاف بعد التعرّف على الأغنية، إصلاح فتح الملفات عبر Open With إلى ملفاتي + معالجة روابط file://، تمرير توجيه idmusic://pair لتسجيل الدخول بـ Google، وربط كوكيز YouTube Music الحقيقية بـ Speed Dial وآخر ما تم تشغيله.",
-  "notesEn": "Fixed 4 bugs: prompt to save identified title/artist/cover art to offline files, fixed Files -> Open With import & Linking file:// handling (with retry & My Files redirect), added idmusic://pair redirect param for Google Sign-In, and wired real YouTube Music cookies (SAPISIDHASH) to Speed Dial & Recently Played.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/524d1ca2328470b2febfd7c34301ab0517bc8eca/ota/v3/main.jsbundle",
-  "sha256": "73a4b9132b9302fdafccfc233cb87b1f2958bdff0aab6022f2084b84a73408e3",
+  "label": "3.0.0-beta.103",
+  "notesAr": "تنظيف أسفل المشغّل بزر أدوات عائم واحد، إصلاح استيراد Open With لجميع الصيغ وقراءة المدة الحقيقية ومنع تعليق Shazam، وإصلاح سجل YouTube Music (X-Goog-AuthUser: 0 + تخزين MMKV + تنبيه انتهاء الجلسة).",
+  "notesEn": "Decluttered NowPlayingModal bottom UI into one expandable floating tools pill bar, fixed Open With pipeline for all audio/video formats (statFile, Inbox copy, real duration metadata, auto-play, Shazam guard), and fixed YouTube Music InnerTube auth (X-Goog-AuthUser: 0, MMKV cache, expired session reconnect hint).",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/957e52d6fd999da9185b9a19ebf5c0a257a028e6/ota/v3/main.jsbundle",
+  "sha256": "5562fb7180016055b5bd9c296cf5ad36ac70ceb92d9d6f24ccc54b4de4c391c2",
   "mandatory": false,
-  "publishedAt": "2026-12-29T07:52:20Z"
+  "publishedAt": "2026-12-29T08:05:10Z"
 }
