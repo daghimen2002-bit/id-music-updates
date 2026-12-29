@@ -1,10 +1,10 @@
 {
-  "otaVersion": 86,
-  "label": "v2.5.54",
+  "otaVersion": 87,
+  "label": "v2.5.55",
   "minBinaryVersion": "2.1.0",
-  "notesAr": "تعتيم شريط التبويب والمشغّل المصغّر لمنع تداخل النصوص، شريط تقدم رفيع، أزرار ⋯ و✓ تحديد وتشغيل الكل في قوائم المكتبة، تصحيح ترتيب المدة والفنان، توحيد علامة ✓، وحماية الأسماء الرقمية",
-  "notesEn": "Opaque mini-player & tab bar, thin progress strip, Library sub-screen ⋯/Select/Sort/Play All toolbar, fixed RTL metadata & LTR mini-player controls, unified ✓ badge, and numeric filename guard",
-  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=86",
-  "sha256": "60a9da4e1e7ffceaac72ff9ff4d42fc53bbe45747dce86e89303d8863bec7bb9",
+  "notesAr": "تحسين ميزة الاستماع وجلب الكلمات: رفع مقطع MP3 متزامن الإطار (~900 KB) من منتصف الأغنية (32% ثم 55%) لتفادي حد الخادم، مع رسالة واضحة لملفات M4A الكبيرة وحفظ الكلمات محلياً",
+  "notesEn": "Smart ~900KB frame-aligned MP3 clip upload (at ~32% / ~55%) for Listen & Get Lyrics under the server upload limit, clear M4A >3.8MB message, and local lyrics caching",
+  "bundleURL": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/main/ota/main.jsbundle?v=87",
+  "sha256": "644e691671aee5b2544612823e3c8fa3e7e732595851500516d07f2c45e1eb34",
   "mandatory": false
 }
