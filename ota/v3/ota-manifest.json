@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 116,
+  "otaVersion": 117,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.116",
-  "notesAr": "التراجع عن تعديلات الاهتزاز الأخيرة (v115) فقط وإرجاع سلوك CoreHaptics السابق تماماً (مطابق بايت-ببايت لنسخة v114)، مع الإبقاء على جميع التحديثات الأخرى كما هي.",
-  "notesEn": "Reverted only the v115 haptics overhaul (commit 2bf6c58) back to the exact previous v114 behavior (byte-for-byte identical bundle SHA-256). All other UI and feature updates remain intact.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/af458dd4b8f288f27d04c0dd94a9f2a617c85c49/ota/v3/main.jsbundle",
-  "sha256": "af074e9a752d018c19798108aad3d77d484508db36fd80603ae435dc3d2839e2",
+  "label": "3.0.0-beta.117",
+  "notesAr": "إصلاح محرر الكلمات والملاحظات مع الكيبورد: زر حفظ واضح دائماً في الشريط العلوي بجانب إلغاء، شريط أدوات iOS فوق الكيبورد (إخفاء الكيبورد + حفظ)، وتعديل ارتفاع حقل الكلمات تلقائياً فوق الكيبورد مع إمكانية التمرير حتى آخر سطر ووسم التعديل اليدوي.",
+  "notesEn": "Fixed Lyrics & Notes editor with iOS keyboard: always-visible Save button in the top header next to Cancel, iOS InputAccessoryView toolbar (Done + Save), dynamic keyboard-aware TextInput height with bottom controls tucked while typing, and manuallyEdited flag on manual lyrics saves.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2f8ca53118b1558393509b4c132d8c201e04981b/ota/v3/main.jsbundle",
+  "sha256": "b1bafde2f5b5f41a957c07ee105a523cd3a7eae072c19136358781782f160fc7",
   "mandatory": false,
-  "publishedAt": "2026-12-29T11:15:03Z"
+  "publishedAt": "2026-12-29T11:23:20Z"
 }
