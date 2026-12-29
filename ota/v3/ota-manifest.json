@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 126,
+  "otaVersion": 127,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.126",
-  "notesAr": "مزامنة قائمة أغاني YouTube Music من الآيفون إلى الآيباد تلقائياً عبر حسابك السحابي (iD Music Account) بدون الحاجة لتسجيل دخول YouTube Music على الآيباد وبدون رفع أي كوكيز حساسة — تظهر نفس الأغاني في الرئيسية (Speed Dial وRecently Played) على الجهازين.",
-  "notesEn": "Automatic cross-device sync of YouTube Music personal tracks from iPhone to iPad via your iD Music Cloud account (metadata only, zero cookies uploaded) so iPad Home (Speed Dial & Recently Played) matches iPhone without signing into YouTube Music on iPad.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/092f1f8fdf81613a2cf402d9255422307c732461/ota/v3/main.jsbundle",
-  "sha256": "8657b3d0cbe4347408ed9ac2734da3848f35fd7a4fcd7849dd4ec389e3e4e0ce",
+  "label": "3.0.0-beta.127",
+  "notesAr": "إعادة تصميم صفحة المكتبة (Library): عرض الأغاني المحمّلة (Downloaded) مباشرة في الصفحة الرئيسية للمكتبة، مع شريط علوي عصري من أزرار دائرية/كبسولات زجاجية ببلور (Liquid Glass) للأقسام: المحمّلة، المفضلة، الأغاني، تنزيل، وإحصائياتي.",
+  "notesEn": "Redesigned Library tab: displays Downloaded songs directly by default with a sleek top horizontal bar of frosted Liquid Glass pill buttons for Downloaded, Favorites, Songs, Download, and Stats.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b3728712e3f2a001ce413a0cb5e1759089357804/ota/v3/main.jsbundle",
+  "sha256": "667493c4ae2666ec5e9ea7ed48977e4768bf9f061c926434c1c5614b9e3efdce",
   "mandatory": false,
-  "publishedAt": "2026-12-29T14:44:25Z"
+  "publishedAt": "2026-12-29T15:33:12Z"
 }
