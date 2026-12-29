@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 108,
+  "otaVersion": 109,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.108",
-  "notesAr": "إصلاح تجميد أعلى الشاشة عند الضغط على تنزيل (تحويل FormatDownloadModal إلى طبقة overlay داخلية بدون <Modal> لمنع تداخل نوافذ iOS UIKit، إزالة setTimeout 180ms، إضافة مهلة 10s وحماية try/catch وإغلاق فوري).",
-  "notesEn": "Fixed upper-screen touch freeze on ⋯ -> Download by converting FormatDownloadModal into a pure non-Modal overlay View (zero iOS UIKit stacked Modal transitions), removing the racy 180ms setTimeout, and adding a 10s timeout + immediate close + try/catch fallback.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4af607cd0891241847ab94a04f96236cdeeb7591/ota/v3/main.jsbundle",
-  "sha256": "9d3548761fb3b47e04974bd79fbb483f22b259b33a0540e2288f42414333ad1d",
+  "label": "3.0.0-beta.109",
+  "notesAr": "إصلاح خطأ HTTP 400 Precondition check failed في التنزيل المباشر عبر ترقية عملاء InnerTube إلى ANDROID_VR 1.60.19 وANDROID 20.10.38 وIOS 20.10.4 وVISIONOS 0.1، مع قراءة سبب الخطأ الحقيقي وزر نسخ الخطأ.",
+  "notesEn": "Fixed HTTP 400 Precondition check failed in direct downloads by upgrading InnerTube clients to live-verified ANDROID_VR 1.60.19, ANDROID 20.10.38, IOS 20.10.4, and VISIONOS 0.1, plus strict videoId normalization, actual short error bodies, and Copy Error button.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/dd180513c47e3bc66fef756e2f35c569864f78a7/ota/v3/main.jsbundle",
+  "sha256": "4d1fe7f19c087d278366fd8f433e0a7332c41b9bbbed85aa133b6510ede02eee",
   "mandatory": false,
-  "publishedAt": "2026-12-29T09:40:15Z"
+  "publishedAt": "2026-12-29T09:46:25Z"
 }
