@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 131,
+  "otaVersion": 132,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.131",
-  "notesAr": "إعادة تصميم الأيقونات الخمس في الشريط السفلي برسومات فيكتور SVG عصرية وناعمة (ستايل SF Symbols) بدلاً من الأشكال الهندسية القديمة: أكبر (25–26px)، أغمق وأوضح بكثير في الوضعين الفاتح والداكن، مع الحفاظ على نفس ارتفاع الشريط (60pt).",
-  "notesEn": "Redesigned all 5 bottom tab bar icons using crisp, rounded SF Symbols–style SVG vectors (react-native-svg): larger (25–26px), darker, and sharper in both Light and Dark Mode while keeping the exact 60pt bar height.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4c6a447b6979498eab166094e42ca806aa765d1d/ota/v3/main.jsbundle",
-  "sha256": "d6d68619804a27eb581399d37f05bf5b3f84e0cd34b610cb017006d1519acb41",
+  "label": "3.0.0-beta.132",
+  "notesAr": "إعادة تصميم شاشة الإعدادات بالكامل بستايل Apple iOS 26 الفخم: كرت حساب شخصي بأفاتار الأحرف الأولى وشارة Synced، مفتاح Light/Dark بشكل Segmented Pill بأيقونات SVG، أيقونات SVG ملوّنة داخل مربعات مدوّرة لكل صف مع فواصل hairline، وتنظيف حالة YouTube Music من الأكواد التقنية.",
+  "notesEn": "Redesigned Settings screen with luxury iOS 26 grouped styling: profile avatar hero card with Synced pill, segmented Light/Dark SVG toggle, tinted rounded SVG icon badges with hairline dividers on every row, and clean YouTube Music status text.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/aad9e44b2e484049f2786381f3ce46852d86697a/ota/v3/main.jsbundle",
+  "sha256": "5b5c76c3cdc8e3af5c09aea4ed3e790c57f758c07b2f2ae5b749c5b89bf49f5e",
   "mandatory": false,
-  "publishedAt": "2026-12-29T16:15:54Z"
+  "publishedAt": "2026-12-29T17:31:25Z"
 }
