@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 138,
+  "otaVersion": 139,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.138",
-  "notesAr": "تحسين استجابة السحب على صفوف الأغاني ليعمل فوراً من أي مكان داخل مستطيل الأغنية (بدون تعارض مع التمرير العمودي)، وإغلاق الأغنية السابقة تلقائياً عند سحب أو لمس أغنية أخرى.",
-  "notesEn": "Fixes TrackRow swipe responsiveness so horizontal swipes capture immediately from anywhere on the row without ScrollView interference, and auto-closes any previously opened row when swiping or tapping another track.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/73e8bc70660ef4babb01d663071d7440eb5fc423/ota/v3/main.jsbundle",
-  "sha256": "278836420a7e16ed40fc45c54588f4ee1f28828389eb788ccd2f61d928fb155c",
+  "label": "3.0.0-beta.139",
+  "notesAr": "تفعيل المزامنة السحابية التلقائية بالاتجاهين (رفع وسحب) عند فتح التطبيق أو العودة إليه، وتنظيف كرت الحساب بإزالة شارة Synced وزر Sync Now ليظهر الاسم كاملاً وتصميم أكثر ترتيباً.",
+  "notesEn": "Enables two-way automatic cloud sync on launch and foreground resume, and cleans up the Account card by removing the Synced pill and Sync Now button for full name display and a cleaner layout.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/87d26d469f85d545beba86371450c4baa94e0772/ota/v3/main.jsbundle",
+  "sha256": "93b83a446f48d3fb81ef65b2cd7a0f2dd87a714436c0b07b10804f4027fb2e49",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:36:35Z"
+  "publishedAt": "2026-12-29T18:39:15Z"
 }
