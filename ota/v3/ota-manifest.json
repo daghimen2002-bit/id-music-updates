@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 111,
+  "otaVersion": 112,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.111",
-  "notesAr": "إزالة خيار التنزيل من قائمة الثلاث نقاط (⋯) بناءً على طلبك.",
-  "notesEn": "Removed the Download option from the 3-dots context menu.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/822c838f776ba33dee8c646ff311ad2736f0ec1a/ota/v3/main.jsbundle",
-  "sha256": "e62f8284f8490a34d532d0a1ede391bd10e46d32a6b1663e37355b441b701112",
+  "label": "3.0.0-beta.112",
+  "notesAr": "تسريع التعرّف على الأغاني (مع mutex آمن لـ Shazam ومهلة قصيرة وتحديث فوري للبطاقة) مع مدقّق خلفي صامت مستمر، خفض وتصغير شريط التبويبات السفلي مع خلفية مانعة لتسرّب المحتوى، إعادة تصميم مشغّل YouTube بالكامل (فيديو 16:9 كامل العرض، شريط تقديم، التالي/السابق، تبويب الكلمات/التالي)، وتنظيف شريط الكلمات في المشغّل الكامل.",
+  "notesEn": "Faster recognition with serialized Shazam mutex, 10s clips, bounded 3-worker pool, progressive card updates, and silent continuous background auditor; lowered compact bottom tab bar with opaque/frosted skirt; full YouTube Player redesign (16:9 full-width video, scrubber, transport row, Lyrics/Up Next tabs); clean collapsed-by-default NowPlayingModal lyrics toolbar.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f69f686f63da6a9c57303f5cf0937061cb3144f1/ota/v3/main.jsbundle",
+  "sha256": "f567c0b0e9597783e70795c69a0a8fac63abbc071921a0745a49b71a57433db1",
   "mandatory": false,
-  "publishedAt": "2026-12-29T10:22:44Z"
+  "publishedAt": "2026-12-29T10:37:32Z"
 }
