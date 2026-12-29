@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 129,
+  "otaVersion": 130,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.129",
-  "notesAr": "إصلاح ظهور التأثير الزجاجي (Liquid Glass) بوضوح في الوضع الفاتح والداكن معاً: خلفية متدرجة ناعمة في AcrylicBackdrop ليكون للزجاج عمق يعكسه، معايرة LiquidGlassLayer ببلور regular/systemMaterial وحواف 3D مشطوفة واضحة، إزالة الإطارات المزدوجة من بطاقات الإعدادات، وإصلاح وضوح زر التبديل (Switch) في الوضع الفاتح.",
-  "notesEn": "Fixed Liquid Glass visibility in both Light and Dark Mode: subtle ambient gradient canvas in AcrylicBackdrop, calibrated systemMaterial/regular blur with beveled 3D glass rim in LiquidGlassLayer, removed double borders on Settings cards, and improved Switch contrast in Light Mode.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a2a2fae0fcea6b2e140e127643bc3c2177b2f70e/ota/v3/main.jsbundle",
-  "sha256": "58b69cfe2fee1e1ed977de79785ff867e5a53714a3fef49fb9541be91f432376",
+  "label": "3.0.0-beta.130",
+  "notesAr": "إزالة القائمة الرقمية المكررة أسفل شريط Recently Played في الصفحة الرئيسية، وزيادة شفافية التأثير الزجاجي (Liquid Glass) في البطاقات والنوافذ والشريط السفلي والمشغل المصغر لتظهر الأغلفة والألوان بوضوح أكبر خلف الزجاج.",
+  "notesEn": "Removed the duplicate numbered vertical list below the Recently Played shelf on Home, and increased Liquid Glass transparency across pills, cards, sheets, Mini-Player, and Tab Bar for clearer refraction.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2bf99046d4c1c4b67025cc7ba3a0567f80228db6/ota/v3/main.jsbundle",
+  "sha256": "5a509d86e9757816ce22f8d59109df4a21e2b59a159cc8cf4400e03e0841a2c1",
   "mandatory": false,
-  "publishedAt": "2026-12-29T15:43:54Z"
+  "publishedAt": "2026-12-29T15:48:48Z"
 }
