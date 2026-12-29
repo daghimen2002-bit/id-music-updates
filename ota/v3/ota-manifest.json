@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 124,
+  "otaVersion": 125,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.124",
-  "notesAr": "إصلاح جذري لمزامنة سجل YouTube Music: قراءة حالة تسجيل الدخول الحقيقية من WEB_REMIX (serviceTrackingParams: logged_in/yt_li)، تعميق استخراج videoId من جميع عناصر YouTube Music، إضافة احتياط تلقائي من سجل YouTube الرئيسي (FEhistory) وFEmusic_liked_videos، وتحديث إصدار عميل InnerTube مع الحفاظ على الكاش بعد إغلاق التطبيق.",
-  "notesEn": "Root-cause YouTube Music sync fix: read real WEB_REMIX logged_in/yt_li flags from serviceTrackingParams, deepen videoId extraction across all renderers (plus videoRenderer/compactVideoRenderer), add automatic FEhistory and FEmusic_liked_videos fallback, bump InnerTube clientVersion, and preserve cached tracks across restarts.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f0cf8ca3d3e28f3e65049de39f922c3bce6ba4d5/ota/v3/main.jsbundle",
-  "sha256": "9f76036e0eb2fec521919216411242a9e78a2bafba8a5af8d063e867dfeb8dbd",
+  "label": "3.0.0-beta.125",
+  "notesAr": "إصلاح فصل جلسة YouTube Music المتقطع: حفظ الكوكيز الموثوقة فقط في MMKV (دون الكتابة فوقها بكوكيز قديمة من WKWebView)، إضافة cache: 'no-store' لمنع NSURLCache من إرجاع yt_li=0 قديم، تجربة جميع مصادر الكوكيز تلقائياً (MMKV → native → Keychain → Storage)، وعدم إسقاط الأغاني الصحيحة إذا تعثر أحد الطلبين.",
+  "notesEn": "Fixed intermittent YouTube Music session drop: only persist verified working cookies to MMKV, add cache: 'no-store' to avoid stale NSURLCache yt_li=0 responses, try all cookie candidates automatically (MMKV → native → Keychain → Storage), and never discard valid li=1 tracks when the parallel call fails.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b8d3f9186503789416783fe5402bc404e3cf667d/ota/v3/main.jsbundle",
+  "sha256": "0524ffdf415d7ba646e4e700b3f82968ed8a09518564bbe815beddf36aa62530",
   "mandatory": false,
-  "publishedAt": "2026-12-29T14:21:40Z"
+  "publishedAt": "2026-12-29T14:27:08Z"
 }
