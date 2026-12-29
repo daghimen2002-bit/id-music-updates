@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 103,
+  "otaVersion": 104,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.103",
-  "notesAr": "تنظيف أسفل المشغّل بزر أدوات عائم واحد، إصلاح استيراد Open With لجميع الصيغ وقراءة المدة الحقيقية ومنع تعليق Shazam، وإصلاح سجل YouTube Music (X-Goog-AuthUser: 0 + تخزين MMKV + تنبيه انتهاء الجلسة).",
-  "notesEn": "Decluttered NowPlayingModal bottom UI into one expandable floating tools pill bar, fixed Open With pipeline for all audio/video formats (statFile, Inbox copy, real duration metadata, auto-play, Shazam guard), and fixed YouTube Music InnerTube auth (X-Goog-AuthUser: 0, MMKV cache, expired session reconnect hint).",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/957e52d6fd999da9185b9a19ebf5c0a257a028e6/ota/v3/main.jsbundle",
-  "sha256": "5562fb7180016055b5bd9c296cf5ad36ac70ceb92d9d6f24ccc54b4de4c391c2",
+  "label": "3.0.0-beta.104",
+  "notesAr": "إصلاح الحذف الذاتي لمسار /private/var وطابور FIFO لـ Open With، تنظيف كوكيز YouTube Music المكررة وإظهار التشخيص الحي + زر تحديث السجل، تضمين الوسوم والغلاف عند AirDrop، تعرّف تلقائي بالخلفية على الأغاني والكلمات، وضبط مزامنة الكلمات ±50ms / ±500ms.",
+  "notesEn": "Fixed /private/var self-delete bug and added FIFO queue for Open With, deduplicated YT Music cookies with live diagnostic status & Refresh YT History button, embedded metadata on AirDrop/Share, added automatic background identification & lyrics queue, and added ±50ms / ±500ms lyrics sync offset controls.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3690fa3db6bd682a2c0999f1bbd8838f4776629d/ota/v3/main.jsbundle",
+  "sha256": "d13e2f9910d5e91ed51074e5d302b7f01e77ee9628f44337af2c4f7ddb7e5a2e",
   "mandatory": false,
-  "publishedAt": "2026-12-29T08:05:10Z"
+  "publishedAt": "2026-12-29T08:14:32Z"
 }
