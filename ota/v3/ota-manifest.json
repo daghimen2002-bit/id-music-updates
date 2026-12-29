@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 136,
+  "otaVersion": 137,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.136",
-  "notesAr": "إضافة 4 ميزات جديدة: (9) الألوان الديناميكية المطابقة لغلاف الأغنية، (10) الانتقال السلس (Fade Out / In: إيقاف/3ث/5ث)، (11) السحب على صفوف الأغاني لإظهار أزرار (تشغيل التالي / المفضلة / حذف)، (12) نتائج بحث فورية من مكتبتك وأغانيك المحفوظة مع دعم تطبيع العربية.",
-  "notesEn": "Adds 4 new features: (9) Dynamic Accent color matching current artwork, (10) Smart Fade (Off/3s/5s) smooth volume ramp between tracks, (11) TrackRow Swipe Actions (Play Next / Favorite / Delete), and (12) Instant Library Search matches while typing with Arabic normalization.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2a623af8c936e964df8b293c6bca1fb2d0dcb8f5/ota/v3/main.jsbundle",
-  "sha256": "937f5a8d3f5bdcc8bea751941dcdb78791da115496f5c69d4a48bd305a1c73af",
+  "label": "3.0.0-beta.137",
+  "notesAr": "تقليل شفافية خلفية الـ Mini-Player لمنع تداخل النصوص التي خلفها، وتغميق اسم الأغنية والمغني ليكون أوضح وأكثر تبايناً في الوضع الفاتح والداكن.",
+  "notesEn": "Reduces Mini-Player glass transparency to prevent underlying list text from bleeding through, and darkens the track title and artist text for crisp legibility.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6e221adcd8fc9e2fe91098d8adfa04d0c9784903/ota/v3/main.jsbundle",
+  "sha256": "99cff37dda619c2fb8add8811ab3ed7a8620742a9de80093abea9d2381e86372",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:30:00Z"
+  "publishedAt": "2026-12-29T18:33:30Z"
 }
