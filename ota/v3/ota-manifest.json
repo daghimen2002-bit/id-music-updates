@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 104,
+  "otaVersion": 105,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.104",
-  "notesAr": "إصلاح الحذف الذاتي لمسار /private/var وطابور FIFO لـ Open With، تنظيف كوكيز YouTube Music المكررة وإظهار التشخيص الحي + زر تحديث السجل، تضمين الوسوم والغلاف عند AirDrop، تعرّف تلقائي بالخلفية على الأغاني والكلمات، وضبط مزامنة الكلمات ±50ms / ±500ms.",
-  "notesEn": "Fixed /private/var self-delete bug and added FIFO queue for Open With, deduplicated YT Music cookies with live diagnostic status & Refresh YT History button, embedded metadata on AirDrop/Share, added automatic background identification & lyrics queue, and added ±50ms / ±500ms lyrics sync offset controls.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3690fa3db6bd682a2c0999f1bbd8838f4776629d/ota/v3/main.jsbundle",
-  "sha256": "d13e2f9910d5e91ed51074e5d302b7f01e77ee9628f44337af2c4f7ddb7e5a2e",
+  "label": "3.0.0-beta.105",
+  "notesAr": "حفظ كوكيز YouTube Music في MMKV وAsyncStorage وKeychain، تمرير credentials: omit وترويسة 3-hash (SAPISIDHASH/1P/3P) ومنع عرض بيانات الضيف عند loggedOut=true، إضافة جلب كلمات YouTube Music عبر InnerTube (عربي/تركي/عالمي)، وإضافة إشعار مرئي وفحص Inbox لـ Open With.",
+  "notesEn": "Persisted YouTube Music cookies across MMKV + AsyncStorage + Keychain, added credentials: omit + 3-hash Authorization + loggedOut rejection (never displays guest data), added YouTube Music InnerTube lyrics fallback (search -> next MPLYt_ -> browse), and added visible Open With diagnostic toast + Documents/Inbox scan.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2637919d193f709b152f2e40a0ff2acfa3e01fba/ota/v3/main.jsbundle",
+  "sha256": "fce45c60ac4752d6aa114cb9c7e22802959e14767f8aff854d0295598cc8faf7",
   "mandatory": false,
-  "publishedAt": "2026-12-29T08:14:32Z"
+  "publishedAt": "2026-12-29T08:24:25Z"
 }
