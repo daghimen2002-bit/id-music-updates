@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 133,
+  "otaVersion": 134,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.133",
-  "notesAr": "إظهار صورة حساب Google الحقيقية (photoURL) في كرت الحساب، استبدال أيقونة WhatsApp بأيقونة الشعار الرسمية SVG داخل مربع أخضر #25D366، ترقية أيقونات الإعدادات إلى رموز SVG عالمية نظيفة (Wi-Fi، قرص YouTube Music الأحمر الرسمي، إلخ)، وإصلاح قصّ النصوص في الإعدادات.",
-  "notesEn": "Displays real Google profile photo (photoURL) in the Account card, replaces WhatsApp icon with the official SVG logo inside a solid #25D366 badge, upgrades Settings icons to crisp universal SVG symbols (Wi-Fi, official YouTube Music disc, etc.), and removes truncated subtitles.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ec88520cd8ffd719e5a7472c56bf352b8a19c493/ota/v3/main.jsbundle",
-  "sha256": "0e07d60793c28c5a1b4588ecb80acc9c418624ad771e34fabc5e25e9b0d4235c",
+  "label": "3.0.0-beta.134",
+  "notesAr": "إضافة ميزة قفل التطبيق ببصمة الوجه (Face ID / Touch ID / Passcode) من الإعدادات ← الأدوات المتقدمة، مع شاشة قفل زجاجية Liquid Glass تفتح تلقائياً عند التشغيل وتعيد القفل بعد البقاء في الخلفية أكثر من 25 ثانية.",
+  "notesEn": "Adds Face ID Lock (Face ID / Touch ID / Passcode) under Settings → Power Tools, featuring a Liquid Glass lock overlay that auto-prompts on launch and re-locks after 25s in the background.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5e202a980c4ac9a15446dab075679db4cd9b0eb4/ota/v3/main.jsbundle",
+  "sha256": "0dae9ebfe405d1b35e3142301aa9f4a5eb5491575f6b33ebefc59c87fa4c4b02",
   "mandatory": false,
-  "publishedAt": "2026-12-29T17:44:33Z"
+  "publishedAt": "2026-12-29T18:08:00Z"
 }
