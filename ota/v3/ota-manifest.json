@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 130,
+  "otaVersion": 131,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.130",
-  "notesAr": "إزالة القائمة الرقمية المكررة أسفل شريط Recently Played في الصفحة الرئيسية، وزيادة شفافية التأثير الزجاجي (Liquid Glass) في البطاقات والنوافذ والشريط السفلي والمشغل المصغر لتظهر الأغلفة والألوان بوضوح أكبر خلف الزجاج.",
-  "notesEn": "Removed the duplicate numbered vertical list below the Recently Played shelf on Home, and increased Liquid Glass transparency across pills, cards, sheets, Mini-Player, and Tab Bar for clearer refraction.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2bf99046d4c1c4b67025cc7ba3a0567f80228db6/ota/v3/main.jsbundle",
-  "sha256": "5a509d86e9757816ce22f8d59109df4a21e2b59a159cc8cf4400e03e0841a2c1",
+  "label": "3.0.0-beta.131",
+  "notesAr": "إعادة تصميم الأيقونات الخمس في الشريط السفلي برسومات فيكتور SVG عصرية وناعمة (ستايل SF Symbols) بدلاً من الأشكال الهندسية القديمة: أكبر (25–26px)، أغمق وأوضح بكثير في الوضعين الفاتح والداكن، مع الحفاظ على نفس ارتفاع الشريط (60pt).",
+  "notesEn": "Redesigned all 5 bottom tab bar icons using crisp, rounded SF Symbols–style SVG vectors (react-native-svg): larger (25–26px), darker, and sharper in both Light and Dark Mode while keeping the exact 60pt bar height.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4c6a447b6979498eab166094e42ca806aa765d1d/ota/v3/main.jsbundle",
+  "sha256": "d6d68619804a27eb581399d37f05bf5b3f84e0cd34b610cb017006d1519acb41",
   "mandatory": false,
-  "publishedAt": "2026-12-29T15:48:48Z"
+  "publishedAt": "2026-12-29T16:15:54Z"
 }
