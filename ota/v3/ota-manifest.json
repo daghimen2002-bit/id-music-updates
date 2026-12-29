@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 128,
+  "otaVersion": 129,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.128",
-  "notesAr": "تطبيق تأثير الزجاج المثلج ببلور (Liquid Glass) الموحّد على كل نوافذ وبطاقات التطبيق عبر مكوّن LiquidGlassLayer: الإشعارات، قائمة الخيارات (⋯)، تعديل الأغنية، اختيار قائمة التشغيل، منتقي الألوان، بطاقات الإعدادات، نافذة التنزيل (FormatDownloadModal)، مشغل YouTube المصغّر والكامل، بطاقات الإحصائيات (StatsModal)، وإشعار Toast.",
-  "notesEn": "Unified frosted Liquid Glass blur across all app modals, sheets, cards, and overlays via reusable LiquidGlassLayer: Notifications, Context Menu & Track Edit sheet, Playlist Picker, Accent Color Picker, Settings cards, FormatDownloadModal, YouTube mini/full player, StatsModal cards, and Toast pill.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/fa06741837b01e5abdb0ab0324dc8ce3dd255253/ota/v3/main.jsbundle",
-  "sha256": "25b62c819c0dacff341912364fc51d047a45ac4a5c2dd856f9a4fb8ddde4016f",
+  "label": "3.0.0-beta.129",
+  "notesAr": "إصلاح ظهور التأثير الزجاجي (Liquid Glass) بوضوح في الوضع الفاتح والداكن معاً: خلفية متدرجة ناعمة في AcrylicBackdrop ليكون للزجاج عمق يعكسه، معايرة LiquidGlassLayer ببلور regular/systemMaterial وحواف 3D مشطوفة واضحة، إزالة الإطارات المزدوجة من بطاقات الإعدادات، وإصلاح وضوح زر التبديل (Switch) في الوضع الفاتح.",
+  "notesEn": "Fixed Liquid Glass visibility in both Light and Dark Mode: subtle ambient gradient canvas in AcrylicBackdrop, calibrated systemMaterial/regular blur with beveled 3D glass rim in LiquidGlassLayer, removed double borders on Settings cards, and improved Switch contrast in Light Mode.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a2a2fae0fcea6b2e140e127643bc3c2177b2f70e/ota/v3/main.jsbundle",
+  "sha256": "58b69cfe2fee1e1ed977de79785ff867e5a53714a3fef49fb9541be91f432376",
   "mandatory": false,
-  "publishedAt": "2026-12-29T15:38:20Z"
+  "publishedAt": "2026-12-29T15:43:54Z"
 }
