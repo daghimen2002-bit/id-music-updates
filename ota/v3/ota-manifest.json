@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 123,
+  "otaVersion": 124,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.123",
-  "notesAr": "إصلاح خطأ 'Session expired' الوهمي في YouTube Music عندما يكون الحساب متصلاً فعلياً (loggedOut=false، HTTP 200 OK) لكن السجل فارغ أو متوقف؛ الآن يعتمد الحساب المتصل ولا يمسح الكاش ويجرّب FEmusic_liked_videos كاحتياط، مع تحسين المسافة بجانب زر Open.",
-  "notesEn": "Fixed false 'Session expired' error on YouTube Music when account is genuinely signed in (loggedOut=false, 200 OK) with 0 tracks in FEmusic_history: keep cache, fall back to FEmusic_liked_videos, return accurate status, and add spacing before the Open button.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bdf82d7ebd37672ceac561b3f3d410d8b7f3e45e/ota/v3/main.jsbundle",
-  "sha256": "f7cf6b18fd5b6bf141ea6971d33dbce35b95f8c2a431c551b53c6b5c9c204610",
+  "label": "3.0.0-beta.124",
+  "notesAr": "إصلاح جذري لمزامنة سجل YouTube Music: قراءة حالة تسجيل الدخول الحقيقية من WEB_REMIX (serviceTrackingParams: logged_in/yt_li)، تعميق استخراج videoId من جميع عناصر YouTube Music، إضافة احتياط تلقائي من سجل YouTube الرئيسي (FEhistory) وFEmusic_liked_videos، وتحديث إصدار عميل InnerTube مع الحفاظ على الكاش بعد إغلاق التطبيق.",
+  "notesEn": "Root-cause YouTube Music sync fix: read real WEB_REMIX logged_in/yt_li flags from serviceTrackingParams, deepen videoId extraction across all renderers (plus videoRenderer/compactVideoRenderer), add automatic FEhistory and FEmusic_liked_videos fallback, bump InnerTube clientVersion, and preserve cached tracks across restarts.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f0cf8ca3d3e28f3e65049de39f922c3bce6ba4d5/ota/v3/main.jsbundle",
+  "sha256": "9f76036e0eb2fec521919216411242a9e78a2bafba8a5af8d063e867dfeb8dbd",
   "mandatory": false,
-  "publishedAt": "2026-12-29T14:12:25Z"
+  "publishedAt": "2026-12-29T14:21:40Z"
 }
