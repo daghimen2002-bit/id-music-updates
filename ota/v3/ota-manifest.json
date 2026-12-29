@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 106,
+  "otaVersion": 107,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.106",
-  "notesAr": "إزالة نافذة Track Missing Name نهائياً وربط زر ↓ Import بالتعرّف التلقائي والغلاف والكلمات، إضافة التحقق المزدوج (30% و55%) وحاجز الثقة لمنع المطابقات الخاطئة في Shazam، والاستماع لحدث onIncomingMediaError لـ Open With.",
-  "notesEn": "Removed automatic Track Missing Name alert and wired ↓ Import straight into zero-touch auto-enrich (identify + cover + lyrics), added dual-offset (30% & 55%) Shazam verification + low-confidence save prompt to prevent wrong matches, and subscribed to native onIncomingMediaError.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/dc46a0b5245bced94bbfbb3d4cfaab70d2ccaded/ota/v3/main.jsbundle",
-  "sha256": "fcd207518aaabbc2d4fd57189955f12f3227b8f2f98ea77cde50e0b75e493ec3",
+  "label": "3.0.0-beta.107",
+  "notesAr": "إضافة تنزيل مباشر موحّد مع نافذة اختيار الصيغ (M4A / MP3 حقيقي فقط / MP4 فيديو مع صوت) في جميع قوائم ⋯ والمشغل، مع حفظ الغلاف والوسوم والكلمات المتزامنة تلقائياً عبر IDBackgroundDownloadModule وتشغيل MP4 بملء الشاشة وحفظه في الصور.",
+  "notesEn": "Added unified direct download with format picker sheet (M4A / genuine MP3 only / muxed MP4) across all ⋯ menus and NowPlayingModal, using IDBackgroundDownloadModule with auto cover caching, metadata embedding, synced lyrics via known videoId, full-screen MP4 playback, and Save to Photos.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/62fb8b5f6df9d986684eec88392d148edd749138/ota/v3/main.jsbundle",
+  "sha256": "27066cd16636a226ce20b34f4523f4bd39d85e59eea4348cb0b0ef480a467f5f",
   "mandatory": false,
-  "publishedAt": "2026-12-29T08:37:42Z"
+  "publishedAt": "2026-12-29T09:35:35Z"
 }
