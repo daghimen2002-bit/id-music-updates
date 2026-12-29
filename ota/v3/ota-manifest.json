@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 140,
+  "otaVersion": 141,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.140",
-  "notesAr": "توحيد نفس شفافية الزجاج عالية الوضوح وتباين الخطوط الغامقة والواضحة من الـ Mini-Player على جميع نوافذ وكروت وشرائط وأزرار التطبيق (الوضع الفاتح والداكن).",
-  "notesEn": "Applies the same crisp Mini-Player frosted glass opacity and deeper high-contrast typography uniformly across all app sheets, cards, modals, Library pills, and bottom tab bar in Light and Dark modes.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4edc182c01d1a23ec9c7cf67a8b998af1a3749fe/ota/v3/main.jsbundle",
-  "sha256": "63920355c21b110478a8d3111c605be2bec38f432a39bfd4bbaa3393062449b4",
+  "label": "3.0.0-beta.141",
+  "notesAr": "إعادة تصميم نافذة الثلاث نقاط (⋯) بتصميم iOS 26 / Apple Music عصري: 3 كبسولات سريعة دائرية ملوّنة (المفضلة، تثبيت، مشاركة)، قائمة مجمّعة حديثة بشارات أيقونات ملوّنة، صف حذف منفصل أنيق، وزر إلغاء عصري.",
+  "notesEn": "Redesigned the three-dots track menu into a modern iOS 26 / Apple Music action sheet with 3 tinted quick-action pills (Favorite, Pin, Share), a grouped action list with tinted icon badges, a separate soft-red Delete row, and a sleek Cancel capsule.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/85b33843b51a9390437118e02421ec113a80598d/ota/v3/main.jsbundle",
+  "sha256": "f0b82e8998d55ee95d7816b93b12692ff7a34e1b10a7cd6661fcb8627214e098",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:41:20Z"
+  "publishedAt": "2026-12-29T18:45:55Z"
 }
