@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 125,
+  "otaVersion": 126,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.125",
-  "notesAr": "إصلاح فصل جلسة YouTube Music المتقطع: حفظ الكوكيز الموثوقة فقط في MMKV (دون الكتابة فوقها بكوكيز قديمة من WKWebView)، إضافة cache: 'no-store' لمنع NSURLCache من إرجاع yt_li=0 قديم، تجربة جميع مصادر الكوكيز تلقائياً (MMKV → native → Keychain → Storage)، وعدم إسقاط الأغاني الصحيحة إذا تعثر أحد الطلبين.",
-  "notesEn": "Fixed intermittent YouTube Music session drop: only persist verified working cookies to MMKV, add cache: 'no-store' to avoid stale NSURLCache yt_li=0 responses, try all cookie candidates automatically (MMKV → native → Keychain → Storage), and never discard valid li=1 tracks when the parallel call fails.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b8d3f9186503789416783fe5402bc404e3cf667d/ota/v3/main.jsbundle",
-  "sha256": "0524ffdf415d7ba646e4e700b3f82968ed8a09518564bbe815beddf36aa62530",
+  "label": "3.0.0-beta.126",
+  "notesAr": "مزامنة قائمة أغاني YouTube Music من الآيفون إلى الآيباد تلقائياً عبر حسابك السحابي (iD Music Account) بدون الحاجة لتسجيل دخول YouTube Music على الآيباد وبدون رفع أي كوكيز حساسة — تظهر نفس الأغاني في الرئيسية (Speed Dial وRecently Played) على الجهازين.",
+  "notesEn": "Automatic cross-device sync of YouTube Music personal tracks from iPhone to iPad via your iD Music Cloud account (metadata only, zero cookies uploaded) so iPad Home (Speed Dial & Recently Played) matches iPhone without signing into YouTube Music on iPad.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/092f1f8fdf81613a2cf402d9255422307c732461/ota/v3/main.jsbundle",
+  "sha256": "8657b3d0cbe4347408ed9ac2734da3848f35fd7a4fcd7849dd4ec389e3e4e0ce",
   "mandatory": false,
-  "publishedAt": "2026-12-29T14:27:08Z"
+  "publishedAt": "2026-12-29T14:44:25Z"
 }
