@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 135,
+  "otaVersion": 136,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.135",
-  "notesAr": "إضافة السحب على الـ Mini-Player (Swipe to Skip) للتنقل السلس بين الأغنية التالية والسابقة مع حركة انزلاق ناعمة واهتزاز خفيف (Haptics) وبقاء الكبسولة الزجاجية ثابتة مثل Apple Music.",
-  "notesEn": "Adds smooth Swipe-to-Skip gestures on the Mini-Player (swipe left for next, right for previous) with haptic feedback while keeping the Liquid Glass capsule anchored like Apple Music.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ccca5972aaa30f4fb87d08d9154c8c22bc8c6bd2/ota/v3/main.jsbundle",
-  "sha256": "5578985ca1d0fc6e2e410e4e9c83e38302f9a905e391f2da0bd02152c5071494",
+  "label": "3.0.0-beta.136",
+  "notesAr": "إضافة 4 ميزات جديدة: (9) الألوان الديناميكية المطابقة لغلاف الأغنية، (10) الانتقال السلس (Fade Out / In: إيقاف/3ث/5ث)، (11) السحب على صفوف الأغاني لإظهار أزرار (تشغيل التالي / المفضلة / حذف)، (12) نتائج بحث فورية من مكتبتك وأغانيك المحفوظة مع دعم تطبيع العربية.",
+  "notesEn": "Adds 4 new features: (9) Dynamic Accent color matching current artwork, (10) Smart Fade (Off/3s/5s) smooth volume ramp between tracks, (11) TrackRow Swipe Actions (Play Next / Favorite / Delete), and (12) Instant Library Search matches while typing with Arabic normalization.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2a623af8c936e964df8b293c6bca1fb2d0dcb8f5/ota/v3/main.jsbundle",
+  "sha256": "937f5a8d3f5bdcc8bea751941dcdb78791da115496f5c69d4a48bd305a1c73af",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:22:50Z"
+  "publishedAt": "2026-12-29T18:30:00Z"
 }
