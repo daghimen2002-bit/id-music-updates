@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 119,
+  "otaVersion": 120,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.119",
-  "notesAr": "إصلاح تبويب الفيديوهات: عرض معاينة الإطار الأول الفعلية عبر IDVideoCoverView (متوقفة ومكتومة حتى 12 بطاقة عبر FlatList بدون قطع الموسيقى)، إزالة عنوان New القديم وتحديثه إلى Videos / الفيديوهات، وإصلاح مثلث التشغيل المفرّغ داخل أيقونة التبويب الثاني النشطة في الوضعين الفاتح والداكن.",
-  "notesEn": "Fixed Videos tab: real paused/muted first-frame previews via IDVideoCoverView (capped to 12 cards inside FlatList, zero audio-focus interruption), removed leftover 'New' header in favor of 'Videos', and fixed active TabVideosIcon play triangle cutout contrast in both Dark and Light Mode.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/76e6f71722158f027fb2cf9cf2cb99e4744d39a2/ota/v3/main.jsbundle",
-  "sha256": "e452cc29d9321c9353ac5fc87ac3471b4f5fcf8d435778d5d5e4a19893edf52b",
+  "label": "3.0.0-beta.120",
+  "notesAr": "إقلاع فوري وسلس بدون وميض RTL أو أحمر أو شاشة فارغة: قراءة متزامنة من FastKV/MMKV في أول إطار (اللغة + اللون + المكتبة + Speed Dial)، شاشة إقلاع داكنة مطابقة (#08080D)، تحميل مسبق للأغلفة عبر FastImage.preload، وإصلاح ترتيب Mini-Player ليظل فوق شريط التبويبات دائماً (zIndex: 35 مقابل 30).",
+  "notesEn": "Instant seamless cold launch: synchronous FastKV/MMKV hydration on frame 1 (language, theme, library, Speed Dial), matching #08080D dark boot overlay with 1.2s safety timeout, immediate confirmBundleHealthy(), FastImage.preload for top covers, and explicit Mini-Player zIndex (35 over Tab Bar 30).",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0527033d54143485dbe9f84b579c33d61080d7f9/ota/v3/main.jsbundle",
+  "sha256": "77f07365cf1cacc73b95d490be7980c4b93a9593ab7a5703debaf880a1650e06",
   "mandatory": false,
-  "publishedAt": "2026-12-29T11:47:35Z"
+  "publishedAt": "2026-12-29T13:10:22Z"
 }
