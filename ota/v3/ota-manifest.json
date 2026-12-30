@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 163,
+  "otaVersion": 164,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.163",
-  "notesAr": "إصلاح صورة الفيديوهات في التنزيلات/المكتبة بعرض إطار حقيقي من داخل الفيديو ومنع المدقّق الخلفي من جلب صور iTunes عشوائية (SAVE VIDEO GALLERY)، وتسريع تصغير الفيديو وYouTube بإزالة طبقة blur الثقيلة وضبط نابض iOS السلس.",
-  "notesEn": "Displays real in-video frame thumbnails in TrackRow, stops libraryAuditor from fetching random iTunes covers for video files, strips bogus remote video artwork, and removes heavy full-screen blur behind opaque video/YouTube players for silky smooth minimize.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/59c347be7492a412e727b9f272b3d4bd09036af1/ota/v3/main.jsbundle",
-  "sha256": "47adff74ec4575ab325295a97b81f601a76ef56319388628bfa1dcdc3c74e012",
+  "label": "3.0.0-beta.164",
+  "notesAr": "إصلاح تقطيع وتوقف تصغير مشغّل الفيديو المحلي وYouTube وإزالة الشبح الشبه-شفاف عبر انزلاق GPU نقي (translateY فقط بدون opacity/scale/borderRadius على AVPlayerLayer)، مع حركة دخول وخروج ناعمة للمشغّل المصغّر وتأجيل إيقاف الصوت إلى ما بعد انتهاء الحركة.",
+  "notesEn": "Fixes choppy/ghost minimize and abrupt close on LocalVideoPlayerOverlay and YouTubePlayerModal using pure GPU translateY-only slide (zero opacity/scale/borderRadius on live AVPlayerLayer), smooth mini-player open/close animation, and deferred teardown via InteractionManager.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a4780a0c6e1467b4d962c2a3f99cc15655d4ad93/ota/v3/main.jsbundle",
+  "sha256": "8a2e9693ce9cf80b9a7d96d127a09b38766c94a962ef1f75992194c2eb768ad9",
   "mandatory": false,
-  "publishedAt": "2026-12-30T07:36:55Z"
+  "publishedAt": "2026-12-30T07:47:45Z"
 }
