@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 159,
+  "otaVersion": 160,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.159",
-  "notesAr": "لمسة واحدة على الفيديو لإخفاء الأزرار والعنوان إذا كانت ظاهرة أو إظهارها إذا كانت مخفية، مع الإبقاء على الإخفاء التلقائي بعد ثانيتين أثناء التشغيل بدون لمس.",
-  "notesEn": "Single tap on the expanded video toggles controls & title visibility immediately while keeping the 2-second auto-hide timer during playback.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1130f88f818a0ba922f622cbaaa09d724a36f323/ota/v3/main.jsbundle",
-  "sha256": "14dc62bd197987aad3309da395d62a0c9d64d49c1d1e694cfc1417f4468bade3",
+  "label": "3.0.0-beta.160",
+  "notesAr": "إضافة خيار (إضافة إلى التنزيلات) مباشرة داخل قائمة الثلاث نقاط لكل فيديو في تبويب Videos لإضافته فوراً إلى قسم التنزيلات بدون تكرار.",
+  "notesEn": "Adds an 'Add to Downloads' option directly in the Videos tab action menu to save any selected video into Downloads/My Files with deduplication.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5b2876578f8be4795f5b8a8c7b3dc522b9011959/ota/v3/main.jsbundle",
+  "sha256": "76a2f4f779dc50a732bb98e4483b70c50192c3deb5636a12c26a62cc59ab3151",
   "mandatory": false,
-  "publishedAt": "2026-12-30T06:44:15Z"
+  "publishedAt": "2026-12-30T07:02:35Z"
 }
