@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 155,
+  "otaVersion": 156,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.155",
-  "notesAr": "إخفاء تلقائي لجميع أزرار وعناوين مشغّل الفيديو المكبّر بعد ثانيتين من عدم اللمس أثناء التشغيل (يبقى الفيديو فقط)، وتظهر فوراً عند لمس الشاشة.",
-  "notesEn": "Auto-hides all buttons and title overlays in the expanded video player after 2 seconds of inactivity while playing; tapping the screen brings them back immediately.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/92cc11b712a349e84b75b9a17ac207aa1fc6626d/ota/v3/main.jsbundle",
-  "sha256": "2e4bccd2b08a6ebf8b49547e4430b74bd9bfc6809964148a4d8b799359e8a149",
+  "label": "3.0.0-beta.156",
+  "notesAr": "إصلاح مشكلة هبوط المشغّل المصغّر واختفاء شريط التبويبات السفلي لمدة ~0.3 ثانية عند تصغير الأغاني أو الفيديوهات عبر تثبيت الشريط والمشغّلات المصغّرة على موضع سفلي ثابت مشترك.",
+  "notesEn": "Fixes the ~300ms missing Tab Bar and Mini-Player drop/snap glitch when minimizing audio or video players by locking the Tab Bar and all Mini-Players to shared absolute bottom offsets.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7ad31ca9c416b37c14fdeab140463b80d774e33e/ota/v3/main.jsbundle",
+  "sha256": "5baffac90ff397a12e94b565f9a9b81ff63b1b265a5594b5e8870537c774936b",
   "mandatory": false,
-  "publishedAt": "2026-12-30T05:34:35Z"
+  "publishedAt": "2026-12-30T06:28:10Z"
 }
