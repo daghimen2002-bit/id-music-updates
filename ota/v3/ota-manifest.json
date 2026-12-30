@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 164,
+  "otaVersion": 165,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.164",
-  "notesAr": "إصلاح تقطيع وتوقف تصغير مشغّل الفيديو المحلي وYouTube وإزالة الشبح الشبه-شفاف عبر انزلاق GPU نقي (translateY فقط بدون opacity/scale/borderRadius على AVPlayerLayer)، مع حركة دخول وخروج ناعمة للمشغّل المصغّر وتأجيل إيقاف الصوت إلى ما بعد انتهاء الحركة.",
-  "notesEn": "Fixes choppy/ghost minimize and abrupt close on LocalVideoPlayerOverlay and YouTubePlayerModal using pure GPU translateY-only slide (zero opacity/scale/borderRadius on live AVPlayerLayer), smooth mini-player open/close animation, and deferred teardown via InteractionManager.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a4780a0c6e1467b4d962c2a3f99cc15655d4ad93/ota/v3/main.jsbundle",
-  "sha256": "8a2e9693ce9cf80b9a7d96d127a09b38766c94a962ef1f75992194c2eb768ad9",
+  "label": "3.0.0-beta.165",
+  "notesAr": "إضافة شريط الوقت والتقدّم المباشر للفيديو في المشغّل المكبّر (فوق أزرار التشغيل) وعرض الوقت الحالي/المدة الكاملة في المشغّل المصغّر.",
+  "notesEn": "Adds a live video timeline progress bar (elapsed/total duration) above the expanded video player controls and displays live elapsed/total time in the mini-player.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a99952350f51d8f88e8bb3fb83d0275fb3ed9da0/ota/v3/main.jsbundle",
+  "sha256": "1326c712c2aa36abe931db21a3dc713f653e02627289992ca2874414cfbb45b9",
   "mandatory": false,
-  "publishedAt": "2026-12-30T07:47:45Z"
+  "publishedAt": "2026-12-30T11:46:45Z"
 }
