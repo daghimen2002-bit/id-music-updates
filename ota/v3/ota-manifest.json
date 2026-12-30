@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 168,
+  "otaVersion": 169,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.168",
-  "notesAr": "تحديث شامل بتصميم Liquid Glass (iOS 26 / Apple Music): كبسولات زجاجية ضبابية شفافة، عدسة قطرة الماء التفاعلية بالسحب في شريط التبويبات مع اهتزاز خفيف، تحسين الخطوط والمسافات لمنع التداخل، وانتقالات سلسة 60fps.",
-  "notesEn": "Apple Music / iOS 26 Liquid Glass polish pass: airy frosted-glass capsules across bars & mini-players, draggable water-droplet liquid lens tab bar with haptics, refined SF Pro typography & spacing (fixes Trending Now overlap), and 60fps fluid transitions.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/445e6f2f55d7502bd0ce014502b13df6a83addb2/ota/v3/main.jsbundle",
-  "sha256": "de787c4098aff3d08c51ff902f68c8acaabc8caae985de9615e1697bbe669e6c",
+  "label": "3.0.0-beta.169",
+  "notesAr": "تنظيف وتوحيد واجهة Apple Music: اتباع مظهر النظام تلقائياً (إزالة التبديل اليدوي و iD Colour) بلون Apple Music الموحد، استبدال أيقونات الإعدادات بأيقونات SF أحادية الخط دقيقة، وإعادة تصميم قائمة خيارات الأغنية (⋯) والإشعارات بأسلوب Apple Music الأصلي.",
+  "notesEn": "Apple Music UI cleanup: automatic iOS system Light/Dark appearance with fixed Apple Music accent (#FA2D48 / #FF375F), crisp SF-style monoline Settings icons, and redesigned Apple Music track context menu (...) & Notifications popup.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d8c49c1c4fce59a1513ad0f157dff8e42221f4b7/ota/v3/main.jsbundle",
+  "sha256": "265fea959ec24ea7478366e15bc988f6423e401a5c09c237a18c65e497dffba0",
   "mandatory": false,
-  "publishedAt": "2026-12-30T16:45:35Z"
+  "publishedAt": "2026-12-30T17:01:48Z"
 }
