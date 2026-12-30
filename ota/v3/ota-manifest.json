@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 141,
+  "otaVersion": 142,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.141",
-  "notesAr": "إعادة تصميم نافذة الثلاث نقاط (⋯) بتصميم iOS 26 / Apple Music عصري: 3 كبسولات سريعة دائرية ملوّنة (المفضلة، تثبيت، مشاركة)، قائمة مجمّعة حديثة بشارات أيقونات ملوّنة، صف حذف منفصل أنيق، وزر إلغاء عصري.",
-  "notesEn": "Redesigned the three-dots track menu into a modern iOS 26 / Apple Music action sheet with 3 tinted quick-action pills (Favorite, Pin, Share), a grouped action list with tinted icon badges, a separate soft-red Delete row, and a sleek Cancel capsule.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/85b33843b51a9390437118e02421ec113a80598d/ota/v3/main.jsbundle",
-  "sha256": "f0b82e8998d55ee95d7816b93b12692ff7a34e1b10a7cd6661fcb8627214e098",
+  "label": "3.0.0-beta.142",
+  "notesAr": "ترقية شاملة لهوية التطبيق لتطابق أسلوب iOS 26 / Shazam Liquid Glass: بطاقات أغاني دائرية بيضاء/داكنة عائمة في المكتبة مع شارة كبسولة أنيقة، خلفية #F2F2F7 ناعمة تبرز البطاقات، 3 بانرات اكتشف متدرجة في البحث، وعناوين مصغّرة واضحة تحت أيقونات الشريط السفلي.",
+  "notesEn": "Major iOS 26 / Shazam Liquid Glass polish: floating continuous-rounded song cards in Library with sleek capsule badges, airy #F2F2F7 Light Mode canvas, 3 rich-gradient Discover banners in Search, and crisp micro-labels beneath Bottom Tab Bar icons.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2c823aef67442e11c681fa2b3760bbbd20d49eb5/ota/v3/main.jsbundle",
+  "sha256": "77316fabdb4d3ae92f391a230ed2fee7da6300ed3dc36d40c26162b91419ad34",
   "mandatory": false,
-  "publishedAt": "2026-12-29T18:45:55Z"
+  "publishedAt": "2026-12-30T03:05:35Z"
 }
