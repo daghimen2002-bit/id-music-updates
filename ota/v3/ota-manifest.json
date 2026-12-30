@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 149,
+  "otaVersion": 150,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.149",
-  "notesAr": "مزامنة أعمدة شازام المتحركة مع طاقة الصوت الحقيقية (PCM 512 عبر AVAssetReader) وضربات الإيقاع ودخول سطور الكلمات المتزامنة للأغاني المحمّلة على الجهاز، مع إضافة اهتزاز نجاح واضح فور اكتمال حفظ أي أغنية في التحميلات.",
-  "notesEn": "Syncs Shazam equalizer bars with real PCM audio energy (512-bin AVAssetReader waveform), beat transients, and synced lyric-line entries for offline tracks, plus a crisp success haptic when a browser download finishes saving.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e5efa7c8f622d169cff458a7f701b3e4f064cc67/ota/v3/main.jsbundle",
-  "sha256": "91b45fd829643e72d5eeec947c54205a2b1e37c65c815a656e5e6bb30ee045b1",
+  "label": "3.0.0-beta.150",
+  "notesAr": "إعادة حركة أعمدة شازام السريعة والسلسة (60fps بإيقاعات 175–235ms متناغمة) وإلغاء التقطيع الناتج عن تأخير عدّاد الوقت.",
+  "notesEn": "Restores snappy, smooth 60fps Shazam equalizer bar animations (175–235ms organic loops) eliminating the stutter caused by the 1.2s playback progress throttle.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/091c868d2c34c49b7c3c4ed6f63d6707c0fa5c96/ota/v3/main.jsbundle",
+  "sha256": "6c1f2e726be033dc12f72364d61ec5abaca75233633d1202f5b307bf5f10f4cb",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:33:25Z"
+  "publishedAt": "2026-12-30T04:37:20Z"
 }
