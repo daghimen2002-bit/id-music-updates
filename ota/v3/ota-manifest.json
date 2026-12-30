@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 143,
+  "otaVersion": 144,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.143",
-  "notesAr": "إضافة إيقاعات شازام المتحركة (4 أعمدة عمودية ناعمة الحواف ترتفع وتنزل بتناغم وسلاسة 60fps وتهدأ عند الإيقاف المؤقت) داخل الشريط المصغر (Mini-Player) بين اسم الأغنية وأزرار التحكم.",
-  "notesEn": "Adds Shazam-style 4-bar animated equalizer waveform inside the Mini-Player between the track info and playback controls, running smoothly at 60fps on the native UI thread and resting gracefully when paused.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1f7e9e725a3cea71b7f898568d7b106ed5ca24cf/ota/v3/main.jsbundle",
-  "sha256": "616abc51f468cd241901942e77ea4bda1967e05fa8ff9b64f9d5368d4618e1be",
+  "label": "3.0.0-beta.144",
+  "notesAr": "إعادة تصميم صفحة الإعدادات لتطابق أسلوب Shazam iOS 26: بطاقات بيضاء/داكنة نقية بحواف دائرية 24pt وظل خفيف مريح، وعناوين أقسام واضحة وكبيرة (Title Case) مع مسافات أنظف بين الصفوف.",
+  "notesEn": "Redesigned Settings to match Shazam iOS 26: pure white/dark continuous-rounded 24pt floating cards with soft shadow, clean Title Case 15.5pt section headers, and comfortable row spacing.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6efca8d4a7fbb8ec1ac7ce64950b6b4c94cec567/ota/v3/main.jsbundle",
+  "sha256": "0b2baefe8302c7f752d79c221a394d80b5f87940d8dbd9216c79d0da76a8b40f",
   "mandatory": false,
-  "publishedAt": "2026-12-30T03:12:10Z"
+  "publishedAt": "2026-12-30T03:18:05Z"
 }
