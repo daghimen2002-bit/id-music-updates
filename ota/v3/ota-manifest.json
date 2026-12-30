@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 150,
+  "otaVersion": 151,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.150",
-  "notesAr": "إعادة حركة أعمدة شازام السريعة والسلسة (60fps بإيقاعات 175–235ms متناغمة) وإلغاء التقطيع الناتج عن تأخير عدّاد الوقت.",
-  "notesEn": "Restores snappy, smooth 60fps Shazam equalizer bar animations (175–235ms organic loops) eliminating the stutter caused by the 1.2s playback progress throttle.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/091c868d2c34c49b7c3c4ed6f63d6707c0fa5c96/ota/v3/main.jsbundle",
-  "sha256": "6c1f2e726be033dc12f72364d61ec5abaca75233633d1202f5b307bf5f10f4cb",
+  "label": "3.0.0-beta.151",
+  "notesAr": "تحويل اهتزاز الضغط على الأزرار إلى نبضة سريعة وخفيفة جداً مثل لمسة الكيبورد على iPhone (UISelectionFeedbackGenerator بتأخير 28ms فقط).",
+  "notesEn": "Switches button tap haptics to a crisp, feather-light UISelectionFeedbackGenerator tick with a 28ms throttle matching the iOS keyboard tap feel.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5244bf42e4a660d94191a1dd6aa102ecfb0355ae/ota/v3/main.jsbundle",
+  "sha256": "a8bd2dee206110f862376acac4db336bc95825535848f527c52e358e4daee01f",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:37:20Z"
+  "publishedAt": "2026-12-30T04:52:40Z"
 }
