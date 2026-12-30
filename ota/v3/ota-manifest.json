@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 172,
+  "otaVersion": 173,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.172",
-  "notesAr": "إضافة بحث Google المجاني (بدون حصة أو مفتاح API) داخل تبويب الكلمات، وزر «لصق وحفظ» الفوري، وتوضيح أخطاء حصة Gemini Grounding مع خيار المحاولة من الذاكرة، وإصلاح التفاف حقل البحث ليبقى في سطر واحد، والبحث المجاني التلقائي بالبيانات عند فشل Shazam.",
-  "notesEn": "Adds zero-quota Search on Google (Free) in-app WebView fallback, Arabic/English query chip, one-tap Paste & Save, Gemini quota/grounding diagnostics with optional no-search retry, single-line search input fix, and automatic metadata lyrics fallback when Shazam misses.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8f95ca115a6b4d216207ed466bc97112771b0a69/ota/v3/main.jsbundle",
-  "sha256": "e5db4cbebacfd4f9110e69970ffe7009a7027037e8b241e92ffcb727a2d99853",
+  "label": "3.0.0-beta.173",
+  "notesAr": "تبسيط نافذة البحث عن الكلمات (حقل في سطر واحد + «بحث في Google» + «لصق وحفظ» وإزالة أزرار Gemini المكررة)، وبناء استعلام بحث ذكي حسب لغة الأغنية تلقائياً، وإصلاح بقاء لوحة المفاتيح عالقة في الرئيسية مع إخفائها عند اللمس خارج الحقل.",
+  "notesEn": "Simplifies the Search Lyrics modal (single-line input, Search on Google, Paste & Save, renamed outer button to Search Google), adds smart language-aware Google query formatting, and fixes the stuck keyboard on Home/Speed Dial with global tap-outside dismissal.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/563366b418e42679f5642cf95f51718c822aab9f/ota/v3/main.jsbundle",
+  "sha256": "8373ffa2cf2bfcec7214971ef80a53096b85cf0375ea55392b1446e348a53d0f",
   "mandatory": false,
-  "publishedAt": "2026-12-30T20:01:44Z"
+  "publishedAt": "2026-12-30T20:15:50Z"
 }
