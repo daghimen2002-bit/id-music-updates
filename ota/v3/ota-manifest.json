@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 151,
+  "otaVersion": 152,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.151",
-  "notesAr": "تحويل اهتزاز الضغط على الأزرار إلى نبضة سريعة وخفيفة جداً مثل لمسة الكيبورد على iPhone (UISelectionFeedbackGenerator بتأخير 28ms فقط).",
-  "notesEn": "Switches button tap haptics to a crisp, feather-light UISelectionFeedbackGenerator tick with a 28ms throttle matching the iOS keyboard tap feel.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5244bf42e4a660d94191a1dd6aa102ecfb0355ae/ota/v3/main.jsbundle",
-  "sha256": "a8bd2dee206110f862376acac4db336bc95825535848f527c52e358e4daee01f",
+  "label": "3.0.0-beta.152",
+  "notesAr": "تشغيل اهتزاز الضغط فوراً لحظة ملامسة الشاشة (onPressIn) بدل الانتظار حتى رفع الإصبع (onPress) على التبويبات الخمسة وصفوف الأغاني والمشغّل المصغّر وشريط YouTube.",
+  "notesEn": "Fires subtle keyboard-like tap haptics immediately onPressIn (finger down) instead of onPress (finger up) across the 5 tabs, track rows, Mini-Player, and YouTube mini-dock.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/59e5777a5b56a4d04cec768fce7bc5efba4400d2/ota/v3/main.jsbundle",
+  "sha256": "231fea4e4a8db5f3bc06fba4c735f223f90d37bac3b11377ecda2267f4257b54",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:52:40Z"
+  "publishedAt": "2026-12-30T04:57:50Z"
 }
