@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 171,
+  "otaVersion": 172,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.171",
-  "notesAr": "إضافة إعداد مفتاح Gemini API (محفوظ بأمان في Keychain على جهازك فقط) والبحث الذكي عن الكلمات عبر Gemini + بحث Google مباشرة داخل تبويب الكلمات مع التحقق من المطابقة، نسخ الكلمات، حفظها، وروابط المصادر الموثّقة.",
-  "notesEn": "Adds user-supplied Gemini API Key (stored locally in iOS Keychain) and Search with Gemini (Google Search Grounding) inside the Lyrics tab with match verification, Copy Lyrics, Use/Save Lyrics, and verified source links.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/235a7d07bcbba816376b0c530135530eb256d594/ota/v3/main.jsbundle",
-  "sha256": "690cbd6196e3795de27139cc054518e30b1cb235c02f4662fb2b321385426aa7",
+  "label": "3.0.0-beta.172",
+  "notesAr": "إضافة بحث Google المجاني (بدون حصة أو مفتاح API) داخل تبويب الكلمات، وزر «لصق وحفظ» الفوري، وتوضيح أخطاء حصة Gemini Grounding مع خيار المحاولة من الذاكرة، وإصلاح التفاف حقل البحث ليبقى في سطر واحد، والبحث المجاني التلقائي بالبيانات عند فشل Shazam.",
+  "notesEn": "Adds zero-quota Search on Google (Free) in-app WebView fallback, Arabic/English query chip, one-tap Paste & Save, Gemini quota/grounding diagnostics with optional no-search retry, single-line search input fix, and automatic metadata lyrics fallback when Shazam misses.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8f95ca115a6b4d216207ed466bc97112771b0a69/ota/v3/main.jsbundle",
+  "sha256": "e5db4cbebacfd4f9110e69970ffe7009a7027037e8b241e92ffcb727a2d99853",
   "mandatory": false,
-  "publishedAt": "2026-12-30T19:53:42Z"
+  "publishedAt": "2026-12-30T20:01:44Z"
 }
