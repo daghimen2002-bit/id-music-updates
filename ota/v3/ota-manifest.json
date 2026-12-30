@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 144,
+  "otaVersion": 145,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.144",
-  "notesAr": "إعادة تصميم صفحة الإعدادات لتطابق أسلوب Shazam iOS 26: بطاقات بيضاء/داكنة نقية بحواف دائرية 24pt وظل خفيف مريح، وعناوين أقسام واضحة وكبيرة (Title Case) مع مسافات أنظف بين الصفوف.",
-  "notesEn": "Redesigned Settings to match Shazam iOS 26: pure white/dark continuous-rounded 24pt floating cards with soft shadow, clean Title Case 15.5pt section headers, and comfortable row spacing.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6efca8d4a7fbb8ec1ac7ce64950b6b4c94cec567/ota/v3/main.jsbundle",
-  "sha256": "0b2baefe8302c7f752d79c221a394d80b5f87940d8dbd9216c79d0da76a8b40f",
+  "label": "3.0.0-beta.145",
+  "notesAr": "إضافة خيار تحميل (Download) في قائمة الثلاث نقاط ينسخ رابط الأغنية تلقائياً ويفتح موقع التحميل مباشرة داخل التطبيق، وتحويل زر التحميل إلى كبسولة شازام عصرية أنيقة مكتوب فيها Download فقط دون نص توضيحي طويل.",
+  "notesEn": "Adds a Download action in the three-dots track menu that copies the song URL and opens the same external download site in-app, and restyles the Download button into a sleek Shazam-style capsule labeled Download with no extra paragraph below.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a6255da847e3bbf6c5f3c345ae5c2f6f30ba40cb/ota/v3/main.jsbundle",
+  "sha256": "2ecabe406a860b9c991412e480adf96ef6363b2dc2a896295d695bd7427fb34f",
   "mandatory": false,
-  "publishedAt": "2026-12-30T03:18:05Z"
+  "publishedAt": "2026-12-30T03:59:15Z"
 }
