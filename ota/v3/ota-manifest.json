@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 176,
+  "otaVersion": 177,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.176",
-  "notesAr": "تبسيط شاشة الكلمات الفارغة (زر بحث جوجل فقط) مع مفهرس خلفي مجاني للأغاني المحمّلة، تبسيط قسم AI Lyrics (Gemini) وإزالة زر فهرسة Spotlight اليدوي مع إبقاء الفهرسة التلقائية، مزامنة نقاط Speed Dial لحظياً مع التمرير، فتح المشغل افتراضياً على الغلاف، وإزالة شارة الحالة الصفراء عند الإيقاف.",
-  "notesEn": "Simplified Lyrics empty state (Search Google only) + free background lyrics indexer for offline tracks, streamlined Gemini Settings + removed manual Spotlight row (background indexing stays active), frame-by-frame Speed Dial pagination pill, Cover tab default on open/play, and removed yellow pause/stop status pill.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7e02509fb94f3a11f0ef2de7f2f145208a8d64d5/ota/v3/main.jsbundle",
-  "sha256": "c699e7d9539b43df47cccfa31fabaca0203ee594ddc9c9f74b59009679d0e4d5",
+  "label": "3.0.0-beta.177",
+  "notesAr": "إصلاحات التدقيق الشامل: تفعيل Shuffle الفعلي، منع القفز المزدوج 20 ثانية في شاشة القفل، منع تداخل مشغل الصوت والفيديو المصغّر، إخفاء زر EQ غير الفعال، حفظ الأغلفة المحلية والبيانات المدمجة عند الاستيراد والتعديل، إزالة الأغاني المحذوفة من جميع القوائم، تأكيد حذف التنزيلات، حفظ المزامنة السحابية وتصفير الإحصائيات في FastKV، صور وروابط Spotlight، وإزالة النقرة المزدوجة مع الكيبورد.",
+  "notesEn": "Full audit fixes: working Shuffle cycling, fixed Lock Screen ±10s double-jump, prevented Audio/LocalVideo mini-player overlap, hid non-functional EQ button, preserved local artwork & embedded metadata on edit/import, cleaned ghost deleted tracks across all lists, Clear Downloads confirmation, FastKV persistence for Cloud Sync & Stats Reset, Spotlight artworkPath & tap-to-play, and fixed button double-tap with keyboard open.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/518a692f07b54ca7ca17dee4f7793fa4d973625a/ota/v3/main.jsbundle",
+  "sha256": "4aeb3a98ccad2e71792c99be2c74f2bc43b7c292551b37c61421140cbdefaa5e",
   "mandatory": false,
-  "publishedAt": "2026-12-30T21:54:40Z"
+  "publishedAt": "2026-12-30T22:38:35Z"
 }
