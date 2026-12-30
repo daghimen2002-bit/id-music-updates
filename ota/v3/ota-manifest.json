@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 152,
+  "otaVersion": 153,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.152",
-  "notesAr": "تشغيل اهتزاز الضغط فوراً لحظة ملامسة الشاشة (onPressIn) بدل الانتظار حتى رفع الإصبع (onPress) على التبويبات الخمسة وصفوف الأغاني والمشغّل المصغّر وشريط YouTube.",
-  "notesEn": "Fires subtle keyboard-like tap haptics immediately onPressIn (finger down) instead of onPress (finger up) across the 5 tabs, track rows, Mini-Player, and YouTube mini-dock.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/59e5777a5b56a4d04cec768fce7bc5efba4400d2/ota/v3/main.jsbundle",
-  "sha256": "231fea4e4a8db5f3bc06fba4c735f223f90d37bac3b11377ecda2267f4257b54",
+  "label": "3.0.0-beta.153",
+  "notesAr": "سحب الفيديو للأسفل ينقله للمشغّل المصغّر بدل الإغلاق (مع إضافة السحب للأسفل من شريط رأس فيديو YouTube)، وإزالة الشريط الأسود خلف أسماء الأغاني في الاختيار السريع، مع إبقاء اهتزاز اللمس كما هو في v152.",
+  "notesEn": "Swipe down on local videos to minimize into a persistent mini-player (instead of closing), swipe-down header minimize for YouTube videos, removed dark bar behind Speed Dial titles, and kept v152 tap haptics unchanged.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6a0d5c5fb0b3064d2b37bc04ef76196ae07c2600/ota/v3/main.jsbundle",
+  "sha256": "5ccfff688b324cb81a8f93822d84cdd2e9075545308070877fa97cde0580653c",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:57:50Z"
+  "publishedAt": "2026-12-30T05:16:50Z"
 }
