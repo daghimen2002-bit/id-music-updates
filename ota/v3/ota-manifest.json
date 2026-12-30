@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 177,
+  "otaVersion": 178,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.177",
-  "notesAr": "إصلاحات التدقيق الشامل: تفعيل Shuffle الفعلي، منع القفز المزدوج 20 ثانية في شاشة القفل، منع تداخل مشغل الصوت والفيديو المصغّر، إخفاء زر EQ غير الفعال، حفظ الأغلفة المحلية والبيانات المدمجة عند الاستيراد والتعديل، إزالة الأغاني المحذوفة من جميع القوائم، تأكيد حذف التنزيلات، حفظ المزامنة السحابية وتصفير الإحصائيات في FastKV، صور وروابط Spotlight، وإزالة النقرة المزدوجة مع الكيبورد.",
-  "notesEn": "Full audit fixes: working Shuffle cycling, fixed Lock Screen ±10s double-jump, prevented Audio/LocalVideo mini-player overlap, hid non-functional EQ button, preserved local artwork & embedded metadata on edit/import, cleaned ghost deleted tracks across all lists, Clear Downloads confirmation, FastKV persistence for Cloud Sync & Stats Reset, Spotlight artworkPath & tap-to-play, and fixed button double-tap with keyboard open.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/518a692f07b54ca7ca17dee4f7793fa4d973625a/ota/v3/main.jsbundle",
-  "sha256": "4aeb3a98ccad2e71792c99be2c74f2bc43b7c292551b37c61421140cbdefaa5e",
+  "label": "3.0.0-beta.178",
+  "notesAr": "إظهار مفتاح Gemini المحفوظ كنقاط مخفية (••••••••) في الإعدادات مع كشفه بزر العين، بدء المزامنة التلقائية للكلمات النصية المحفوظة فور فتح الأغنية المحلية (مع منع التكرار اللانهائي)، وقصر شريط «جاري مزامنة الصوت» على الأغنية قيد المزامنة فقط دون تعطيل إكمالها في الخلفية.",
+  "notesEn": "Shows saved Gemini API key as masked dots in Settings (revealable via eye icon), automatically triggers audio auto-sync for existing saved plain lyrics on downloaded tracks with retry loop guard, and scopes the 'Syncing vocals...' banner strictly to the syncing track while letting background sync finish.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ee2dc611d468fc7f34882060be5ed8ad57c99e11/ota/v3/main.jsbundle",
+  "sha256": "e8892136b45dd597f0bfec940eb3cac2f83ab9c99afb5b5b88aa28d78ba10da9",
   "mandatory": false,
-  "publishedAt": "2026-12-30T22:38:35Z"
+  "publishedAt": "2026-12-30T23:46:30Z"
 }
