@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 142,
+  "otaVersion": 143,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.142",
-  "notesAr": "ترقية شاملة لهوية التطبيق لتطابق أسلوب iOS 26 / Shazam Liquid Glass: بطاقات أغاني دائرية بيضاء/داكنة عائمة في المكتبة مع شارة كبسولة أنيقة، خلفية #F2F2F7 ناعمة تبرز البطاقات، 3 بانرات اكتشف متدرجة في البحث، وعناوين مصغّرة واضحة تحت أيقونات الشريط السفلي.",
-  "notesEn": "Major iOS 26 / Shazam Liquid Glass polish: floating continuous-rounded song cards in Library with sleek capsule badges, airy #F2F2F7 Light Mode canvas, 3 rich-gradient Discover banners in Search, and crisp micro-labels beneath Bottom Tab Bar icons.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2c823aef67442e11c681fa2b3760bbbd20d49eb5/ota/v3/main.jsbundle",
-  "sha256": "77316fabdb4d3ae92f391a230ed2fee7da6300ed3dc36d40c26162b91419ad34",
+  "label": "3.0.0-beta.143",
+  "notesAr": "إضافة إيقاعات شازام المتحركة (4 أعمدة عمودية ناعمة الحواف ترتفع وتنزل بتناغم وسلاسة 60fps وتهدأ عند الإيقاف المؤقت) داخل الشريط المصغر (Mini-Player) بين اسم الأغنية وأزرار التحكم.",
+  "notesEn": "Adds Shazam-style 4-bar animated equalizer waveform inside the Mini-Player between the track info and playback controls, running smoothly at 60fps on the native UI thread and resting gracefully when paused.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1f7e9e725a3cea71b7f898568d7b106ed5ca24cf/ota/v3/main.jsbundle",
+  "sha256": "616abc51f468cd241901942e77ea4bda1967e05fa8ff9b64f9d5368d4618e1be",
   "mandatory": false,
-  "publishedAt": "2026-12-30T03:05:35Z"
+  "publishedAt": "2026-12-30T03:12:10Z"
 }
