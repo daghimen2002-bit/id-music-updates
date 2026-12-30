@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 156,
+  "otaVersion": 157,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.156",
-  "notesAr": "إصلاح مشكلة هبوط المشغّل المصغّر واختفاء شريط التبويبات السفلي لمدة ~0.3 ثانية عند تصغير الأغاني أو الفيديوهات عبر تثبيت الشريط والمشغّلات المصغّرة على موضع سفلي ثابت مشترك.",
-  "notesEn": "Fixes the ~300ms missing Tab Bar and Mini-Player drop/snap glitch when minimizing audio or video players by locking the Tab Bar and all Mini-Players to shared absolute bottom offsets.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7ad31ca9c416b37c14fdeab140463b80d774e33e/ota/v3/main.jsbundle",
-  "sha256": "5baffac90ff397a12e94b565f9a9b81ff63b1b265a5594b5e8870537c774936b",
+  "label": "3.0.0-beta.157",
+  "notesAr": "استبدال نافذة iOS الأصلية (Modal) في NowPlayingModal بانتقال Animated.View مدمج داخل نفس الواجهة لنزول فوري وسلس للغاية إلى المشغّل المصغّر بدون أي تعليق أو اختفاء لشريط التبويبات.",
+  "notesEn": "Replaces NowPlayingModal's native fullScreen Modal with an in-app native-driver Animated.View overlay for instant, silky-smooth minimize directly onto the locked Mini-Player and Tab Bar.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ae8bfc02cde61f8a64ff0dda2cc220c243e3bf60/ota/v3/main.jsbundle",
+  "sha256": "4ac441ec6882431151d88fbeadc39196b26927d0e3c1f805872a086a12614c7b",
   "mandatory": false,
-  "publishedAt": "2026-12-30T06:28:10Z"
+  "publishedAt": "2026-12-30T06:33:25Z"
 }
