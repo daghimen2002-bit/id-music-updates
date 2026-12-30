@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 167,
+  "otaVersion": 168,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.167",
-  "notesAr": "إصلاح قسم المشغّلة مؤخراً ليعرض فقط المقاطع التي شغّلتها فعلياً (بدون خلط سجل يوتيوب ميوزك معها)، وعرض لقطة حقيقية من داخل الفيديو كغلاف للفيديوهات المستوردة والصوت المستخرج منها في كل أقسام التطبيق.",
-  "notesEn": "Fixes Recently Played to show only actually-played tracks (stops YouTube Music sync/cloud dumps from overwriting it) and renders real in-video frames as covers for imported videos and extracted video audio across every section of the app.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/af4ce6b46f47ea1a7db2e74a3630029c68277cf3/ota/v3/main.jsbundle",
-  "sha256": "ffa31e56df2254a16e0a0c35ba3e8319402768019252428588bdd2a7c9d12e69",
+  "label": "3.0.0-beta.168",
+  "notesAr": "تحديث شامل بتصميم Liquid Glass (iOS 26 / Apple Music): كبسولات زجاجية ضبابية شفافة، عدسة قطرة الماء التفاعلية بالسحب في شريط التبويبات مع اهتزاز خفيف، تحسين الخطوط والمسافات لمنع التداخل، وانتقالات سلسة 60fps.",
+  "notesEn": "Apple Music / iOS 26 Liquid Glass polish pass: airy frosted-glass capsules across bars & mini-players, draggable water-droplet liquid lens tab bar with haptics, refined SF Pro typography & spacing (fixes Trending Now overlap), and 60fps fluid transitions.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/445e6f2f55d7502bd0ce014502b13df6a83addb2/ota/v3/main.jsbundle",
+  "sha256": "de787c4098aff3d08c51ff902f68c8acaabc8caae985de9615e1697bbe669e6c",
   "mandatory": false,
-  "publishedAt": "2026-12-30T12:27:56Z"
+  "publishedAt": "2026-12-30T16:45:35Z"
 }
