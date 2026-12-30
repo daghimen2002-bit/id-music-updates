@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 154,
+  "otaVersion": 155,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.154",
-  "notesAr": "تحويل جميع مسارات تشغيل الفيديو في التطبيق (التنزيلات/ملفاتي + NowPlayingModal + تبويب Videos) إلى المشغّل الدائم القابل للسحب للأسفل إلى المشغّل المصغّر بدل الإغلاق.",
-  "notesEn": "Routes all video playback paths (Downloads/My Files via playTrack, NowPlayingModal, and Videos tab) through the persistent swipe-down-to-mini-player overlay instead of closing.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d36eea495d909bf5ded407cb9890f67ce5e401fb/ota/v3/main.jsbundle",
-  "sha256": "ec15a217ceebb3f4774f82566a8620f1b7ec02d074f2c384635fe1ed1502eebb",
+  "label": "3.0.0-beta.155",
+  "notesAr": "إخفاء تلقائي لجميع أزرار وعناوين مشغّل الفيديو المكبّر بعد ثانيتين من عدم اللمس أثناء التشغيل (يبقى الفيديو فقط)، وتظهر فوراً عند لمس الشاشة.",
+  "notesEn": "Auto-hides all buttons and title overlays in the expanded video player after 2 seconds of inactivity while playing; tapping the screen brings them back immediately.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/92cc11b712a349e84b75b9a17ac207aa1fc6626d/ota/v3/main.jsbundle",
+  "sha256": "2e4bccd2b08a6ebf8b49547e4430b74bd9bfc6809964148a4d8b799359e8a149",
   "mandatory": false,
-  "publishedAt": "2026-12-30T05:25:55Z"
+  "publishedAt": "2026-12-30T05:34:35Z"
 }
