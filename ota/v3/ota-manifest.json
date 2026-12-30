@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 158,
+  "otaVersion": 159,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.158",
-  "notesAr": "توحيد حركة تصغير الأغاني والفيديوهات المحلية وفيديوهات YouTube بفيزياء نابض iOS الانسيابي (مثل الخروج من تطبيق على الآيفون) مع حواف دائرية وتتبّع إصبع ونقل سرعة السحب بدون أي تعليق.",
-  "notesEn": "Unified fluid iOS app-exit spring minimize animation (scale, continuous rounded corners, velocity handoff, native-driver 60/120fps) across Songs, Local Video, and YouTube players.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4cc90ad04a8e7cfa31ac214f47839be78244ed74/ota/v3/main.jsbundle",
-  "sha256": "88c07f173d10286272f1165907f0f6bf82dcbbbdfa6f5f02b6eec544843b761f",
+  "label": "3.0.0-beta.159",
+  "notesAr": "لمسة واحدة على الفيديو لإخفاء الأزرار والعنوان إذا كانت ظاهرة أو إظهارها إذا كانت مخفية، مع الإبقاء على الإخفاء التلقائي بعد ثانيتين أثناء التشغيل بدون لمس.",
+  "notesEn": "Single tap on the expanded video toggles controls & title visibility immediately while keeping the 2-second auto-hide timer during playback.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1130f88f818a0ba922f622cbaaa09d724a36f323/ota/v3/main.jsbundle",
+  "sha256": "14dc62bd197987aad3309da395d62a0c9d64d49c1d1e694cfc1417f4468bade3",
   "mandatory": false,
-  "publishedAt": "2026-12-30T06:38:55Z"
+  "publishedAt": "2026-12-30T06:44:15Z"
 }
