@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 148,
+  "otaVersion": 149,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.148",
-  "notesAr": "3 تحسينات معاً: (1) أعمدة شازام المتحركة في هيدر المشغّل الكامل (الكلمات/الغلاف/الانتظار)، (2) اهتزاز لطيف وخفيف (Soft Haptic) عند الضغط على الأزرار الأساسية، (3) شريط تبويبات سفلي بحركة قطرة ماء زجاجية (Liquid Glass Droplet) يدعم الضغط والسحب المباشر بين الأزرار الخمسة.",
-  "notesEn": "3 upgrades together: (1) Shazam animated equalizer bars in NowPlayingModal headers (Lyrics/Cover/Queue), (2) subtle soft haptic feedback across buttons, and (3) Liquid Glass water-droplet bottom tab bar with interactive hold-and-drag scrubbing across all 5 tabs.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/addf7d77dcdf0ccb2991d70d56c11b97b437785a/ota/v3/main.jsbundle",
-  "sha256": "ed8e9c298ea696eb73832fd76915c1067c1cbf4af299498a2a3d88677a87c57d",
+  "label": "3.0.0-beta.149",
+  "notesAr": "مزامنة أعمدة شازام المتحركة مع طاقة الصوت الحقيقية (PCM 512 عبر AVAssetReader) وضربات الإيقاع ودخول سطور الكلمات المتزامنة للأغاني المحمّلة على الجهاز، مع إضافة اهتزاز نجاح واضح فور اكتمال حفظ أي أغنية في التحميلات.",
+  "notesEn": "Syncs Shazam equalizer bars with real PCM audio energy (512-bin AVAssetReader waveform), beat transients, and synced lyric-line entries for offline tracks, plus a crisp success haptic when a browser download finishes saving.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e5efa7c8f622d169cff458a7f701b3e4f064cc67/ota/v3/main.jsbundle",
+  "sha256": "91b45fd829643e72d5eeec947c54205a2b1e37c65c815a656e5e6bb30ee045b1",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:20:55Z"
+  "publishedAt": "2026-12-30T04:33:25Z"
 }
