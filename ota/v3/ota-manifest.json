@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 160,
+  "otaVersion": 161,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.160",
-  "notesAr": "إضافة خيار (إضافة إلى التنزيلات) مباشرة داخل قائمة الثلاث نقاط لكل فيديو في تبويب Videos لإضافته فوراً إلى قسم التنزيلات بدون تكرار.",
-  "notesEn": "Adds an 'Add to Downloads' option directly in the Videos tab action menu to save any selected video into Downloads/My Files with deduplication.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5b2876578f8be4795f5b8a8c7b3dc522b9011959/ota/v3/main.jsbundle",
-  "sha256": "76a2f4f779dc50a732bb98e4483b70c50192c3deb5636a12c26a62cc59ab3151",
+  "label": "3.0.0-beta.161",
+  "notesAr": "تشغيل صوت وبيانات الفيديوهات المحفوظة/التنزيلات عبر محرك IDAudioModule نفسه لإظهار اسم الفيديو والمدة والصورة المدمجة وأزرار التحكم على شاشة القفل وفي الكونترول سنتر مثل الأغاني تماماً.",
+  "notesEn": "Routes local/downloaded video audio & NowPlaying metadata through IDAudioModule (while muting visual VideoView) so video title, duration, embedded artwork, and remote controls appear on the Lock Screen and Control Center.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5d390afcac57d1bb92d66e9de14c32047365012f/ota/v3/main.jsbundle",
+  "sha256": "3e589532cb29f79d241d47295434e82c64ed568fd548e37bd13cbc25bc64f8b9",
   "mandatory": false,
-  "publishedAt": "2026-12-30T07:02:35Z"
+  "publishedAt": "2026-12-30T07:12:40Z"
 }
