@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 162,
+  "otaVersion": 163,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.162",
-  "notesAr": "منع تداخل أحداث الصوت (onTrackEnded/onPlaybackState) مع تشغيل الفيديو المحلي، إغلاق مؤقّت دخول YouTube Music عند unmount/إعادة الضغط، وتشديد مهلات سيرفري الكلمات البطيئين (Kugou/NetEase) مع ضمان تنظيف المؤقّتات.",
-  "notesEn": "Guards global audio events while local video player owns IDAudioModule, cleans up the YouTube Music auth polling interval on unmount/re-tap, and tightens slow Kugou/NetEase lyrics timeouts with finally cleanup.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ba8d0ca645ba392f6e5ee047354ed56c5302f7d9/ota/v3/main.jsbundle",
-  "sha256": "792b22c1743156223595b04a329fc186a335ce816de1eeb6d9bac0360a76a0fa",
+  "label": "3.0.0-beta.163",
+  "notesAr": "إصلاح صورة الفيديوهات في التنزيلات/المكتبة بعرض إطار حقيقي من داخل الفيديو ومنع المدقّق الخلفي من جلب صور iTunes عشوائية (SAVE VIDEO GALLERY)، وتسريع تصغير الفيديو وYouTube بإزالة طبقة blur الثقيلة وضبط نابض iOS السلس.",
+  "notesEn": "Displays real in-video frame thumbnails in TrackRow, stops libraryAuditor from fetching random iTunes covers for video files, strips bogus remote video artwork, and removes heavy full-screen blur behind opaque video/YouTube players for silky smooth minimize.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/59c347be7492a412e727b9f272b3d4bd09036af1/ota/v3/main.jsbundle",
+  "sha256": "47adff74ec4575ab325295a97b81f601a76ef56319388628bfa1dcdc3c74e012",
   "mandatory": false,
-  "publishedAt": "2026-12-30T07:27:00Z"
+  "publishedAt": "2026-12-30T07:36:55Z"
 }
