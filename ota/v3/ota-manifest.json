@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 170,
+  "otaVersion": 171,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.170",
-  "notesAr": "استعادة خيار «الألوان الديناميكية» (Dynamic Accent) داخل الأدوات المتقدمة في الإعدادات لتلوين زر التشغيل والتبويب النشط وعناصر التمييز تلقائياً حسب لون غلاف الأغنية الحالية، مع استمرار اتباع مظهر النظام تلقائياً.",
-  "notesEn": "Restores the Dynamic Accent toggle in Power Tools to tint the header Music play triangle, active bottom tab, and accent controls from the currently playing track's artwork while keeping automatic system Light/Dark appearance.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f252c954de2abec36b7ebb21ed21f5b471aea7cb/ota/v3/main.jsbundle",
-  "sha256": "49d59b73c42521969042e2479a2c30daf2705fe2abd9c04d46b3430e838f63bb",
+  "label": "3.0.0-beta.171",
+  "notesAr": "إضافة إعداد مفتاح Gemini API (محفوظ بأمان في Keychain على جهازك فقط) والبحث الذكي عن الكلمات عبر Gemini + بحث Google مباشرة داخل تبويب الكلمات مع التحقق من المطابقة، نسخ الكلمات، حفظها، وروابط المصادر الموثّقة.",
+  "notesEn": "Adds user-supplied Gemini API Key (stored locally in iOS Keychain) and Search with Gemini (Google Search Grounding) inside the Lyrics tab with match verification, Copy Lyrics, Use/Save Lyrics, and verified source links.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/235a7d07bcbba816376b0c530135530eb256d594/ota/v3/main.jsbundle",
+  "sha256": "690cbd6196e3795de27139cc054518e30b1cb235c02f4662fb2b321385426aa7",
   "mandatory": false,
-  "publishedAt": "2026-12-30T17:09:30Z"
+  "publishedAt": "2026-12-30T19:53:42Z"
 }
