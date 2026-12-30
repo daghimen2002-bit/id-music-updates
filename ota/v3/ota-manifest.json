@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 145,
+  "otaVersion": 146,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.145",
-  "notesAr": "إضافة خيار تحميل (Download) في قائمة الثلاث نقاط ينسخ رابط الأغنية تلقائياً ويفتح موقع التحميل مباشرة داخل التطبيق، وتحويل زر التحميل إلى كبسولة شازام عصرية أنيقة مكتوب فيها Download فقط دون نص توضيحي طويل.",
-  "notesEn": "Adds a Download action in the three-dots track menu that copies the song URL and opens the same external download site in-app, and restyles the Download button into a sleek Shazam-style capsule labeled Download with no extra paragraph below.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a6255da847e3bbf6c5f3c345ae5c2f6f30ba40cb/ota/v3/main.jsbundle",
-  "sha256": "2ecabe406a860b9c991412e480adf96ef6363b2dc2a896295d695bd7427fb34f",
+  "label": "3.0.0-beta.146",
+  "notesAr": "إصلاح فتح موقع التحميل من قائمة الثلاث نقاط (الانتظار حتى اكتمال إغلاق القائمة قبل عرض المتصفح على iOS)، وإضافة إيقاعات شازام المتحركة داخل شريط تشغيل أغاني YouTube المصغّر أيضاً.",
+  "notesEn": "Fixes opening the external download site from the three-dots menu by waiting for iOS modal dismissal before presenting the browser, and adds Shazam-style animated equalizer bars to the YouTube mini-dock as well.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/09915572b83f610aa303ad5c625a0a7a6b8f5306/ota/v3/main.jsbundle",
+  "sha256": "ad4e9f546b023a8d694c12c7d0c8792be414eafd0ac56fd078078f4f87f90866",
   "mandatory": false,
-  "publishedAt": "2026-12-30T03:59:15Z"
+  "publishedAt": "2026-12-30T04:06:30Z"
 }
