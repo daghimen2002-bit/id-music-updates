@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 147,
+  "otaVersion": 148,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.147",
-  "notesAr": "إصلاح جذري لفتح موقع التحميل من قائمة الثلاث نقاط باستخدام حدث onDismiss الخاص بالـ Modal (بنفس طريقة زر Delete المضمونة) مع مهلة احتياطية لضمان عرض المتصفح المدمج فوراً.",
-  "notesEn": "Fixes launching the external download site from the three-dots menu using the Modal onDismiss flush pattern (same proven mechanism as Delete) with a safety fallback timer so the in-app browser opens reliably.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/67b926f5af6eabdd87c6b5664d1c5e81684bde7e/ota/v3/main.jsbundle",
-  "sha256": "19c7b4ebda2ff201683d5338acc92df83ee50ee52ce3177ccef58b82fbfe3382",
+  "label": "3.0.0-beta.148",
+  "notesAr": "3 تحسينات معاً: (1) أعمدة شازام المتحركة في هيدر المشغّل الكامل (الكلمات/الغلاف/الانتظار)، (2) اهتزاز لطيف وخفيف (Soft Haptic) عند الضغط على الأزرار الأساسية، (3) شريط تبويبات سفلي بحركة قطرة ماء زجاجية (Liquid Glass Droplet) يدعم الضغط والسحب المباشر بين الأزرار الخمسة.",
+  "notesEn": "3 upgrades together: (1) Shazam animated equalizer bars in NowPlayingModal headers (Lyrics/Cover/Queue), (2) subtle soft haptic feedback across buttons, and (3) Liquid Glass water-droplet bottom tab bar with interactive hold-and-drag scrubbing across all 5 tabs.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/addf7d77dcdf0ccb2991d70d56c11b97b437785a/ota/v3/main.jsbundle",
+  "sha256": "ed8e9c298ea696eb73832fd76915c1067c1cbf4af299498a2a3d88677a87c57d",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:13:10Z"
+  "publishedAt": "2026-12-30T04:20:55Z"
 }
