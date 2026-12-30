@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 165,
+  "otaVersion": 166,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.165",
-  "notesAr": "إضافة شريط الوقت والتقدّم المباشر للفيديو في المشغّل المكبّر (فوق أزرار التشغيل) وعرض الوقت الحالي/المدة الكاملة في المشغّل المصغّر.",
-  "notesEn": "Adds a live video timeline progress bar (elapsed/total duration) above the expanded video player controls and displays live elapsed/total time in the mini-player.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a99952350f51d8f88e8bb3fb83d0275fb3ed9da0/ota/v3/main.jsbundle",
-  "sha256": "1326c712c2aa36abe931db21a3dc713f653e02627289992ca2874414cfbb45b9",
+  "label": "3.0.0-beta.166",
+  "notesAr": "إضافة زرّي السابق والتالي بجانب زر التشغيل/الإيقاف في مشغّل الفيديو المكبّر، مع ربطهما للتنقّل المباشر بين ملفات التنزيلات أو فيديوهات تبويب Videos.",
+  "notesEn": "Adds working Previous & Next buttons flanking Play/Pause in LocalVideoPlayerOverlay, wired to step through Downloads/My Files tracks or saved Videos gallery items.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/47fa16859987356b0adca2a4038e6f604fd44165/ota/v3/main.jsbundle",
+  "sha256": "233d3a5d4c410858efaa40594f25588dc1233a892e5a0ec3bd2d59503c956937",
   "mandatory": false,
-  "publishedAt": "2026-12-30T11:46:45Z"
+  "publishedAt": "2026-12-30T11:51:25Z"
 }
