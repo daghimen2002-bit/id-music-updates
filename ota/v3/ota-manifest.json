@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 146,
+  "otaVersion": 147,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.146",
-  "notesAr": "إصلاح فتح موقع التحميل من قائمة الثلاث نقاط (الانتظار حتى اكتمال إغلاق القائمة قبل عرض المتصفح على iOS)، وإضافة إيقاعات شازام المتحركة داخل شريط تشغيل أغاني YouTube المصغّر أيضاً.",
-  "notesEn": "Fixes opening the external download site from the three-dots menu by waiting for iOS modal dismissal before presenting the browser, and adds Shazam-style animated equalizer bars to the YouTube mini-dock as well.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/09915572b83f610aa303ad5c625a0a7a6b8f5306/ota/v3/main.jsbundle",
-  "sha256": "ad4e9f546b023a8d694c12c7d0c8792be414eafd0ac56fd078078f4f87f90866",
+  "label": "3.0.0-beta.147",
+  "notesAr": "إصلاح جذري لفتح موقع التحميل من قائمة الثلاث نقاط باستخدام حدث onDismiss الخاص بالـ Modal (بنفس طريقة زر Delete المضمونة) مع مهلة احتياطية لضمان عرض المتصفح المدمج فوراً.",
+  "notesEn": "Fixes launching the external download site from the three-dots menu using the Modal onDismiss flush pattern (same proven mechanism as Delete) with a safety fallback timer so the in-app browser opens reliably.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/67b926f5af6eabdd87c6b5664d1c5e81684bde7e/ota/v3/main.jsbundle",
+  "sha256": "19c7b4ebda2ff201683d5338acc92df83ee50ee52ce3177ccef58b82fbfe3382",
   "mandatory": false,
-  "publishedAt": "2026-12-30T04:06:30Z"
+  "publishedAt": "2026-12-30T04:13:10Z"
 }
