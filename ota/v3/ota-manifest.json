@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 161,
+  "otaVersion": 162,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.161",
-  "notesAr": "تشغيل صوت وبيانات الفيديوهات المحفوظة/التنزيلات عبر محرك IDAudioModule نفسه لإظهار اسم الفيديو والمدة والصورة المدمجة وأزرار التحكم على شاشة القفل وفي الكونترول سنتر مثل الأغاني تماماً.",
-  "notesEn": "Routes local/downloaded video audio & NowPlaying metadata through IDAudioModule (while muting visual VideoView) so video title, duration, embedded artwork, and remote controls appear on the Lock Screen and Control Center.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5d390afcac57d1bb92d66e9de14c32047365012f/ota/v3/main.jsbundle",
-  "sha256": "3e589532cb29f79d241d47295434e82c64ed568fd548e37bd13cbc25bc64f8b9",
+  "label": "3.0.0-beta.162",
+  "notesAr": "منع تداخل أحداث الصوت (onTrackEnded/onPlaybackState) مع تشغيل الفيديو المحلي، إغلاق مؤقّت دخول YouTube Music عند unmount/إعادة الضغط، وتشديد مهلات سيرفري الكلمات البطيئين (Kugou/NetEase) مع ضمان تنظيف المؤقّتات.",
+  "notesEn": "Guards global audio events while local video player owns IDAudioModule, cleans up the YouTube Music auth polling interval on unmount/re-tap, and tightens slow Kugou/NetEase lyrics timeouts with finally cleanup.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ba8d0ca645ba392f6e5ee047354ed56c5302f7d9/ota/v3/main.jsbundle",
+  "sha256": "792b22c1743156223595b04a329fc186a335ce816de1eeb6d9bac0360a76a0fa",
   "mandatory": false,
-  "publishedAt": "2026-12-30T07:12:40Z"
+  "publishedAt": "2026-12-30T07:27:00Z"
 }
