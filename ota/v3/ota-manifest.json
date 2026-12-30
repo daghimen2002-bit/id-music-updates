@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 157,
+  "otaVersion": 158,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.157",
-  "notesAr": "استبدال نافذة iOS الأصلية (Modal) في NowPlayingModal بانتقال Animated.View مدمج داخل نفس الواجهة لنزول فوري وسلس للغاية إلى المشغّل المصغّر بدون أي تعليق أو اختفاء لشريط التبويبات.",
-  "notesEn": "Replaces NowPlayingModal's native fullScreen Modal with an in-app native-driver Animated.View overlay for instant, silky-smooth minimize directly onto the locked Mini-Player and Tab Bar.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ae8bfc02cde61f8a64ff0dda2cc220c243e3bf60/ota/v3/main.jsbundle",
-  "sha256": "4ac441ec6882431151d88fbeadc39196b26927d0e3c1f805872a086a12614c7b",
+  "label": "3.0.0-beta.158",
+  "notesAr": "توحيد حركة تصغير الأغاني والفيديوهات المحلية وفيديوهات YouTube بفيزياء نابض iOS الانسيابي (مثل الخروج من تطبيق على الآيفون) مع حواف دائرية وتتبّع إصبع ونقل سرعة السحب بدون أي تعليق.",
+  "notesEn": "Unified fluid iOS app-exit spring minimize animation (scale, continuous rounded corners, velocity handoff, native-driver 60/120fps) across Songs, Local Video, and YouTube players.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4cc90ad04a8e7cfa31ac214f47839be78244ed74/ota/v3/main.jsbundle",
+  "sha256": "88c07f173d10286272f1165907f0f6bf82dcbbbdfa6f5f02b6eec544843b761f",
   "mandatory": false,
-  "publishedAt": "2026-12-30T06:33:25Z"
+  "publishedAt": "2026-12-30T06:38:55Z"
 }
