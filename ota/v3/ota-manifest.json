@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 153,
+  "otaVersion": 154,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.153",
-  "notesAr": "سحب الفيديو للأسفل ينقله للمشغّل المصغّر بدل الإغلاق (مع إضافة السحب للأسفل من شريط رأس فيديو YouTube)، وإزالة الشريط الأسود خلف أسماء الأغاني في الاختيار السريع، مع إبقاء اهتزاز اللمس كما هو في v152.",
-  "notesEn": "Swipe down on local videos to minimize into a persistent mini-player (instead of closing), swipe-down header minimize for YouTube videos, removed dark bar behind Speed Dial titles, and kept v152 tap haptics unchanged.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6a0d5c5fb0b3064d2b37bc04ef76196ae07c2600/ota/v3/main.jsbundle",
-  "sha256": "5ccfff688b324cb81a8f93822d84cdd2e9075545308070877fa97cde0580653c",
+  "label": "3.0.0-beta.154",
+  "notesAr": "تحويل جميع مسارات تشغيل الفيديو في التطبيق (التنزيلات/ملفاتي + NowPlayingModal + تبويب Videos) إلى المشغّل الدائم القابل للسحب للأسفل إلى المشغّل المصغّر بدل الإغلاق.",
+  "notesEn": "Routes all video playback paths (Downloads/My Files via playTrack, NowPlayingModal, and Videos tab) through the persistent swipe-down-to-mini-player overlay instead of closing.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d36eea495d909bf5ded407cb9890f67ce5e401fb/ota/v3/main.jsbundle",
+  "sha256": "ec15a217ceebb3f4774f82566a8620f1b7ec02d074f2c384635fe1ed1502eebb",
   "mandatory": false,
-  "publishedAt": "2026-12-30T05:16:50Z"
+  "publishedAt": "2026-12-30T05:25:55Z"
 }
