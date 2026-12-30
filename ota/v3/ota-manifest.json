@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 174,
+  "otaVersion": 175,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.174",
-  "notesAr": "مزامنة تلقائية 100% للكلمات بالصوت فور اللصق أو الحفظ عبر Gemini (تقسيم المقطع إلى أجزاء متداخلة مع إعادة توقيت المقاطع واللازمة المكررة تلقائياً، وزر «مزامنة تلقائية» في شريط الكلمات، وإعداد التفعيل التلقائي تحت AI Lyrics).",
-  "notesEn": "100% automatic zero-tap vocal-to-lyrics syncing on paste/save via Gemini audio alignment (overlapping chunks, automatic repeated-chorus timestamps, Auto-Sync toolbar button, and Settings toggle under AI Lyrics).",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/13e39d4dfc8811f0dbbad036091aa6382fa513b7/ota/v3/main.jsbundle",
-  "sha256": "034938fdbf6a2db566cde9cbaf11198c451d4d8b62f5451149204f7e4938e039",
+  "label": "3.0.0-beta.175",
+  "notesAr": "مسار تلقائي متكامل للكلمات: بحث خلفي متعدد المصادر (LRCLIB وKugou وNetEase وYouTube Music وlyrics.ovh) مع إعادة محاولة محدودة، مزامنة Gemini الفورية عند اللصق في المحرر أو الحفظ أو الجلب التلقائي، وتنظيف تلقائي للنصوص + معاينة فورية للكلمات المنسوخة عند العودة من متصفح Google.",
+  "notesEn": "Complete zero-tap lyrics pipeline: persistent multi-source background cascade (LRCLIB, Kugou, NetEase, YouTube Music, lyrics.ovh) with bounded retry, immediate Gemini auto-sync on direct editor paste, Paste & Save, and plain background hits, plus cleanLyricsText and automatic clipboard-return preview after Google search.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ca2e7f030d8c04282935718adc75fc2d4f45aa0a/ota/v3/main.jsbundle",
+  "sha256": "3843f8fc541573123cf484bb50ddba0d705891161d2e9f4309a4f127e65a6044",
   "mandatory": false,
-  "publishedAt": "2026-12-30T20:52:45Z"
+  "publishedAt": "2026-12-30T21:08:15Z"
 }
