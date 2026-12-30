@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 169,
+  "otaVersion": 170,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.169",
-  "notesAr": "تنظيف وتوحيد واجهة Apple Music: اتباع مظهر النظام تلقائياً (إزالة التبديل اليدوي و iD Colour) بلون Apple Music الموحد، استبدال أيقونات الإعدادات بأيقونات SF أحادية الخط دقيقة، وإعادة تصميم قائمة خيارات الأغنية (⋯) والإشعارات بأسلوب Apple Music الأصلي.",
-  "notesEn": "Apple Music UI cleanup: automatic iOS system Light/Dark appearance with fixed Apple Music accent (#FA2D48 / #FF375F), crisp SF-style monoline Settings icons, and redesigned Apple Music track context menu (...) & Notifications popup.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d8c49c1c4fce59a1513ad0f157dff8e42221f4b7/ota/v3/main.jsbundle",
-  "sha256": "265fea959ec24ea7478366e15bc988f6423e401a5c09c237a18c65e497dffba0",
+  "label": "3.0.0-beta.170",
+  "notesAr": "استعادة خيار «الألوان الديناميكية» (Dynamic Accent) داخل الأدوات المتقدمة في الإعدادات لتلوين زر التشغيل والتبويب النشط وعناصر التمييز تلقائياً حسب لون غلاف الأغنية الحالية، مع استمرار اتباع مظهر النظام تلقائياً.",
+  "notesEn": "Restores the Dynamic Accent toggle in Power Tools to tint the header Music play triangle, active bottom tab, and accent controls from the currently playing track's artwork while keeping automatic system Light/Dark appearance.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f252c954de2abec36b7ebb21ed21f5b471aea7cb/ota/v3/main.jsbundle",
+  "sha256": "49d59b73c42521969042e2479a2c30daf2705fe2abd9c04d46b3430e838f63bb",
   "mandatory": false,
-  "publishedAt": "2026-12-30T17:01:48Z"
+  "publishedAt": "2026-12-30T17:09:30Z"
 }
