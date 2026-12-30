@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 166,
+  "otaVersion": 167,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.166",
-  "notesAr": "إضافة زرّي السابق والتالي بجانب زر التشغيل/الإيقاف في مشغّل الفيديو المكبّر، مع ربطهما للتنقّل المباشر بين ملفات التنزيلات أو فيديوهات تبويب Videos.",
-  "notesEn": "Adds working Previous & Next buttons flanking Play/Pause in LocalVideoPlayerOverlay, wired to step through Downloads/My Files tracks or saved Videos gallery items.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/47fa16859987356b0adca2a4038e6f604fd44165/ota/v3/main.jsbundle",
-  "sha256": "233d3a5d4c410858efaa40594f25588dc1233a892e5a0ec3bd2d59503c956937",
+  "label": "3.0.0-beta.167",
+  "notesAr": "إصلاح قسم المشغّلة مؤخراً ليعرض فقط المقاطع التي شغّلتها فعلياً (بدون خلط سجل يوتيوب ميوزك معها)، وعرض لقطة حقيقية من داخل الفيديو كغلاف للفيديوهات المستوردة والصوت المستخرج منها في كل أقسام التطبيق.",
+  "notesEn": "Fixes Recently Played to show only actually-played tracks (stops YouTube Music sync/cloud dumps from overwriting it) and renders real in-video frames as covers for imported videos and extracted video audio across every section of the app.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/af4ce6b46f47ea1a7db2e74a3630029c68277cf3/ota/v3/main.jsbundle",
+  "sha256": "ffa31e56df2254a16e0a0c35ba3e8319402768019252428588bdd2a7c9d12e69",
   "mandatory": false,
-  "publishedAt": "2026-12-30T11:51:25Z"
+  "publishedAt": "2026-12-30T12:27:56Z"
 }
