@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 193,
+  "otaVersion": 194,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.193",
-  "notesAr": "بحث فوري حصري من YouTube Music مع عدد المشاهدات، وواجهة مشغّل أغنية | فيديو.",
-  "notesEn": "Instant YouTube Music-only search with view counts, plus Song | Video player UI.",
+  "label": "3.0.0-beta.194",
+  "notesAr": "نتائج البحث من المكتبة المحمّلة (Library) وYouTube Music (YT) مع عدد الاستماع فقط.",
+  "notesEn": "Search now shows only downloaded Library (Library badge) and YouTube Music (red YT + play counts).",
   "releaseNotesAr": [
-    "البحث الآن حصرياً من YouTube Music بسرعة فورية مع إظهار عدد الاستماع وإخفاء الشارات.",
-    "تبديل «أغنية | فيديو» في المشغّل يعرض الغلاف النظيف افتراضياً دون أي أزرار فيديو."
+    "حصر البحث الفوري على المكتبة المحمّلة بشارة Library فقط دون مقاطع الإنترنت.",
+    "إبراز شارة YT الحمراء مع عدد الاستماع والمشاهدات بجانب نتائج YouTube Music."
   ],
   "releaseNotesEn": [
-    "Search is now 100% YouTube Music-only (250ms debounce) with play counts and no source badges.",
-    "New Song | Video player toggle defaults to clean Album Artwork with zero video controls."
+    "Instant Search now shows only downloaded Library tracks with a clean Library badge.",
+    "YouTube Music results show a red YT badge with extracted play/view counts."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/298a89a9b2b4c3e9049a2dea8c6b5ffa04ef0758/ota/v3/main.jsbundle",
-  "sha256": "c9a2488a9c27d9ca3fbcbc873aaa81f2fbff3ffc596a34a55c6b4894f3245c22",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8faf881cb70901ee32fed5d7ce678bb807d91b6f/ota/v3/main.jsbundle",
+  "sha256": "68a5c890741f41a827830563947c50da53a314a72e28de674e4cf9c4efe6a3d2",
   "mandatory": false,
-  "publishedAt": "2026-12-31T15:23:20Z"
+  "publishedAt": "2026-12-31T15:32:05Z"
 }
