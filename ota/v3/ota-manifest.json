@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 184,
+  "otaVersion": 185,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.184",
-  "notesAr": "تنظيف رأس المكتبة بإزالة شريط الفرز (الأحدث / الاسم / المدة / تشغيل الكل) وزر التحديد الخارجي حتى تبدأ القائمة مباشرة بعد تبويبات المكتبة، مع حصر التحديد المتعدد عبر خيار «تحديد عدة أغاني» داخل قائمة خيارات الأغنية (⋯) وتحديد الأغنية تلقائياً فور فتح الوضع، مع إبقاء زر المشاركة المستقل وشريط التحديد الزجاجي كما هما.",
-  "notesEn": "Cleans up Library header controls by removing the Newest/Name/Duration/Play All strip and standalone Select button so track lists start cleanly; routes multi-select directly through each track's ⋯ menu ('Select Multiple') with that track pre-selected, while keeping Select All/Cancel visible only during selectMode.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bbc1be3e6ef264e8c729053c592b97b1cc3c5a26/ota/v3/main.jsbundle",
-  "sha256": "4c5c0242ef930d52643078db128ad40cbbf18d1031c630d1a9e1a1b0d5377408",
+  "label": "3.0.0-beta.185",
+  "notesAr": "تحسين مطابقة علامة التحميل الخضراء (✓) في Speed Dial للأغاني المستوردة محلياً عند تطابقها مع أغاني YouTube Music المتزامنة (تطبيع التشكيل وعلامات الترقيم والأسماء العربية واللاتينية مع هامش مدة ±3 ثوانٍ وتجاهل أسماء الفنانين العامة)، مع تفضيل تشغيل النسخة المحلية المطابقة وتحديث الشارات تلقائياً عند العودة للتطبيق.",
+  "notesEn": "Improves Speed Dial offline green checkmark matching for locally imported tracks against synced YouTube Music items (NFKD diacritics/punctuation normalization, generic-artist handling, and ±3s duration tolerance), prefers playing the matched local track, and refreshes tile badges on app resume.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b236d4f207e819bfcd37ef6c20f0c2d4fb31b91b/ota/v3/main.jsbundle",
+  "sha256": "b49c6e74a813dc5822ea1f3ec9c5607d45b5b203f4463e2a5bf8a65b0a005fd1",
   "mandatory": false,
-  "publishedAt": "2026-12-31T08:59:30Z"
+  "publishedAt": "2026-12-31T11:19:35Z"
 }
