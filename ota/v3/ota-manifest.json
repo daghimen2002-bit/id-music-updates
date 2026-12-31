@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 205,
+  "otaVersion": 206,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.205",
-  "notesAr": "تفعيل لوحة Google Drive (ID Music Cloud) في الإعدادات وإصلاح مزامنة المثبّتات وجميع الكلمات الـ 52 عبر الأجهزة.",
-  "notesEn": "Rendered ID Music Cloud Drive dashboard in Settings and fixed cross-device syncing for all Speed Dial pins & all synced lyrics.",
+  "label": "3.0.0-beta.206",
+  "notesAr": "تفعيل صلاحية Google Drive بضغطة واحدة عبر تسجيل الدخول المباشر وإزالة نافذة إدخال الرموز يدوياً.",
+  "notesEn": "Replaced manual Client ID / Token modal with one-tap Google OAuth flow for ID Music Cloud.",
   "releaseNotesAr": [
-    "إظهار لوحة ID Music Cloud في الإعدادات مع أزرار تفعيل صلاحية Google Drive ورفع الأغاني المحمّلة ومزامنة الآن.",
-    "إصلاح فقدان المثبّتات والكلمات على الآيباد بضمان مزامنة جميع المثبّتات وجميع الكلمات المتزامنة والمخصّصة دون إسقاط أي عنصر."
+    "إزالة نافذة إدخال Client ID وAccess Token اليدوية بالكامل واستبدالها بتفويض Google OAuth مباشر بضغطة واحدة.",
+    "بدء مزامنة ID Music Cloud ورفع الأغاني المحمّلة تلقائياً فور عودة التفويض من Google."
   ],
   "releaseNotesEn": [
-    "Added live ID Music Cloud dashboard in Settings with Grant Drive Access, Upload Offline Tracks to Drive, and Sync Now.",
-    "Fixed missing Pins and Lyrics on iPad by preserving all Speed Dial pins and LRC/custom lyrics entries across sync."
+    "Removed manual Client ID / Access Token modal and wired one-tap Google OAuth for Grant Drive Access.",
+    "Automatically provisions ID Music Cloud and starts background offline track uploads right after OAuth return."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ac46ba7d5526778cccebffabbab6ac0034b55744/ota/v3/main.jsbundle",
-  "sha256": "feeed869bb30462f40ea3e7a2d01f3ee38e4d288397523f92a9f178f57f64cb9",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/249cae8d35e3ca0f3286ba5731dd2665ed19e4d3/ota/v3/main.jsbundle",
+  "sha256": "d623bb684dd63e6cb6b2a14b2d2ef27337b2fbcfd0efe4375ea996d6c44d98a3",
   "mandatory": false,
-  "publishedAt": "2026-12-31T20:45:45Z"
+  "publishedAt": "2026-12-31T20:54:25Z"
 }
