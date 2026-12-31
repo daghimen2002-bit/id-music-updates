@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 202,
+  "otaVersion": 203,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.202",
-  "notesAr": "مزامنة سحابية متكاملة بين الآيفون والآيباد (الكلمات المخصّصة والمتزامنة، التوقيت، تثبيتات الرئيسية، المشغّلة مؤخراً، وترتيب المكتبة).",
-  "notesEn": "Full two-way Cloud Sync v2 across iPhone & iPad (synced/custom lyrics, offsets, Speed Dial pins, Recently Played & tab order).",
+  "label": "3.0.0-beta.203",
+  "notesAr": "مطابقة ذكية للكلمات العربية بين الآيفون والآيباد ومشغّلي الصوت ويوتيوب، وتوحيد تثبيتات الرئيسية وتشغيلها مباشرة عبر يوتيوب ميوزك.",
+  "notesEn": "Fuzzy Arabic cross-player lyrics matching, unified Speed Dial pins with instant YouTube Music playback, and clear Cloud Sync diagnostics.",
   "releaseNotesAr": [
-    "مزامنة تلقائية آمنة للكلمات المخصّصة والمتزامنة وتعديلات التوقيت، وتثبيتات الرئيسية، والمشغّلة مؤخراً، وترتيب المكتبة.",
-    "إضافة زر «مزامنة الآن» في الإعدادات مع عرض عدد العناصر المتزامنة دون فقدان أي بيانات."
+    "مطابقة ذكية للكلمات العربية المخصّصة والمتزامنة بين مشغّل الأوفلاين ومشغّل يوتيوب على الآيفون والآيباد مع حفظ فرق التوقيت.",
+    "توحيد ترتيب تثبيتات الرئيسية والمشغّلة مؤخراً بين الأجهزة وتشغيل المثبّتات غير المحمّلة عبر يوتيوب ميوزك مع إظهار أي خطأ مزامنة بوضوح."
   ],
   "releaseNotesEn": [
-    "Automatic safe two-way sync for custom/synced lyrics, timing offsets, Speed Dial pins, Recently Played & tab order.",
-    "Added Sync Now button in Settings with live item counts and timestamp-safe conflict merging."
+    "Fuzzy Arabic & cross-player lyrics matching between Offline and YouTube players across iPhone & iPad with timing offset preservation.",
+    "Unified Speed Dial pins & Recently Played ordering with instant YouTube Music fallback playback and clear Cloud Sync error diagnostics."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/36579c15374f0f88379116ce517f268734de2b52/ota/v3/main.jsbundle",
-  "sha256": "785e4bd5a51f8041847932cd60b51d21799abd40cf9feb2738afab949f79678f",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/861944f5479fe70d5531c2f04d781e3a68e2d71a/ota/v3/main.jsbundle",
+  "sha256": "f3ebc8b2a2bc30b5c157f95cf60e8f41aae68fa822eedd6bc4b52e03a7082b63",
   "mandatory": false,
-  "publishedAt": "2026-12-31T19:54:45Z"
+  "publishedAt": "2026-12-31T20:07:45Z"
 }
