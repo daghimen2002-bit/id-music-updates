@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 194,
+  "otaVersion": 195,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.194",
-  "notesAr": "نتائج البحث من المكتبة المحمّلة (Library) وYouTube Music (YT) مع عدد الاستماع فقط.",
-  "notesEn": "Search now shows only downloaded Library (Library badge) and YouTube Music (red YT + play counts).",
+  "label": "3.0.0-beta.195",
+  "notesAr": "ترتيب YouTube Music الرسمي (Top Result + فيديو + أغاني) وصفوف بحث أنظف وقائمة ⋯ بتصميم Apple Music.",
+  "notesEn": "Official YouTube Music ranking (Top Result + Videos + Songs), minimal search rows, and Apple Music ⋯ sheets.",
   "releaseNotesAr": [
-    "حصر البحث الفوري على المكتبة المحمّلة بشارة Library فقط دون مقاطع الإنترنت.",
-    "إبراز شارة YT الحمراء مع عدد الاستماع والمشاهدات بجانب نتائج YouTube Music."
+    "ترتيب البحث الرسمي من YouTube Music (أفضل نتيجة + فيديوهات + أغاني) بصفوف نظيفة بدون شارات.",
+    "إصلاح وتحديث قوائم ⋯ والفيديوهات بتصميم Apple Music السفلي مع دعم «تشغيل التالي» لـ YouTube."
   ],
   "releaseNotesEn": [
-    "Instant Search now shows only downloaded Library tracks with a clean Library badge.",
-    "YouTube Music results show a red YT badge with extracted play/view counts."
+    "Official YouTube Music ranking (Top Result, Music Videos, Songs) with ultra-clean rows.",
+    "Verified all ⋯ menu actions (incl. YouTube Play Next) & bottom-anchored Apple Music sheets."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8faf881cb70901ee32fed5d7ce678bb807d91b6f/ota/v3/main.jsbundle",
-  "sha256": "68a5c890741f41a827830563947c50da53a314a72e28de674e4cf9c4efe6a3d2",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1d71e28ef017b564d62945609bfd0eb50d2880e9/ota/v3/main.jsbundle",
+  "sha256": "49fc6782ea2edf86b09c181b2543279a55deebd57a81950f1833f594c503408f",
   "mandatory": false,
-  "publishedAt": "2026-12-31T15:32:05Z"
+  "publishedAt": "2026-12-31T15:48:45Z"
 }
