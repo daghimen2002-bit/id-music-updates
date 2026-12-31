@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 200,
+  "otaVersion": 201,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.200",
-  "notesAr": "إصلاح فتح أول قسم في المكتبة تلقائياً وإزالة زر الرجوع، وإصلاح سحب وإفلات ترتيب الأقسام دون تداخل التمرير.",
-  "notesEn": "Fixed default active Library tab to always follow your #1 pill (no < Songs back header), and fixed smooth pill drag reordering.",
+  "label": "3.0.0-beta.201",
+  "notesAr": "مكوّن سحب موحّد لأقسام المكتبة مع تمرير تلقائي عند الحواف وضمان فتح القسم الأول تلقائياً.",
+  "notesEn": "Unified View-responder DraggableLibraryPillBar with edge auto-scroll and guaranteed first-pill default tab.",
   "releaseNotesAr": [
-    "فتح أول قسم في ترتيب المكتبة تلقائياً عند دخولها وإزالة شريط الرجوع بين الأقسام الرئيسية.",
-    "إصلاح سحب وإفلات ترتيب أقسام المكتبة بقفل التمرير الأفقي فور الضغط المطوّل لتبديل سلس وفوري."
+    "ضمان فتح أول قسم في ترتيب المكتبة تلقائياً عند الانتقال إليها دون تفضيل قسم التنزيلات.",
+    "مكوّن سحب وإفلات موحّد (DraggableLibraryPillBar) بدون تعارض لمس، مع تبديل فوري وتمرير تلقائي عند الحواف."
   ],
   "releaseNotesEn": [
-    "Library now always opens your #1 ordered tab by default with no < Songs back header.",
-    "Locked horizontal ScrollView during pill drag so long-press reordering swaps smoothly."
+    "Guaranteed Library always opens your #1 ordered tab by default.",
+    "Unified View-responder pill drag with live neighbor swapping and edge auto-scroll."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4f2e20dbe5f4b6242be612b9859c8425fca4ec57/ota/v3/main.jsbundle",
-  "sha256": "11ba96d252e23f75f6616f6b7a03c013b183a7424afb80f25304e1a262297e8d",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/23d89130d9286d6d0c3295419c74a92dae226705/ota/v3/main.jsbundle",
+  "sha256": "779e9539dea21c41ff4a51af254aa84447d658898461bca57d7cecf3d1d505d2",
   "mandatory": false,
-  "publishedAt": "2026-12-31T19:24:50Z"
+  "publishedAt": "2026-12-31T19:35:25Z"
 }
