@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 183,
+  "otaVersion": 184,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.183",
-  "notesAr": "إصلاح زر المشاركة داخل قائمة خيارات الأغنية (⋯) لفتح ورقة المشاركة بشكل موثوق بعد إغلاق القائمة مع دعم احتياطي عبر Share.share للملفات المحلية والروابط والنصوص، وإعادة تصميم شريط إجراءات التحديد المتعدد في المكتبة بكبسولة Liquid Glass عالية التباين تمنع تداخل النصوص أو الصور أسفلها مع زيادة الهامش السفلي للقائمة.",
-  "notesEn": "Fixes Share inside the track ⋯ context menu by presenting after Modal onDismiss with Share.share fallbacks for local files, links, and formatted track info; redesigns the Library Batch Selection Action Bar as a crisp frosted high-contrast Liquid Glass capsule with proper list bottom padding.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4159d155d9f50c7df1b7f0efffc8932f5b532cc9/ota/v3/main.jsbundle",
-  "sha256": "1c1367f425c5821188379acdb482a48381c5626f077b41552e37963a63144c12",
+  "label": "3.0.0-beta.184",
+  "notesAr": "تنظيف رأس المكتبة بإزالة شريط الفرز (الأحدث / الاسم / المدة / تشغيل الكل) وزر التحديد الخارجي حتى تبدأ القائمة مباشرة بعد تبويبات المكتبة، مع حصر التحديد المتعدد عبر خيار «تحديد عدة أغاني» داخل قائمة خيارات الأغنية (⋯) وتحديد الأغنية تلقائياً فور فتح الوضع، مع إبقاء زر المشاركة المستقل وشريط التحديد الزجاجي كما هما.",
+  "notesEn": "Cleans up Library header controls by removing the Newest/Name/Duration/Play All strip and standalone Select button so track lists start cleanly; routes multi-select directly through each track's ⋯ menu ('Select Multiple') with that track pre-selected, while keeping Select All/Cancel visible only during selectMode.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bbc1be3e6ef264e8c729053c592b97b1cc3c5a26/ota/v3/main.jsbundle",
+  "sha256": "4c5c0242ef930d52643078db128ad40cbbf18d1031c630d1a9e1a1b0d5377408",
   "mandatory": false,
-  "publishedAt": "2026-12-31T08:54:00Z"
+  "publishedAt": "2026-12-31T08:59:30Z"
 }
