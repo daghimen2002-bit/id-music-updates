@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 208,
+  "otaVersion": 209,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.208",
-  "notesAr": "دمج تسجيل الدخول بحساب Google مع صلاحية Google Drive في خطوة واحدة مع حفظ التوكن في Keychain والمزامنة التلقائية.",
-  "notesEn": "Unified Google Sign-In and Drive (drive.file) consent into one flow with Keychain token storage and auto-sync.",
+  "label": "3.0.0-beta.209",
+  "notesAr": "تسريع التنقل الفوري بين التبويبات مع قوائم افتراضية سريعة، ومزامنة Google Drive للبيانات والكلمات فقط بدون رفع تلقائي للملفات الصوتية.",
+  "notesEn": "Instant zero-lag tab switching with virtualized lists, and metadata + lyrics only Google Drive sync.",
   "releaseNotesAr": [
-    "طلب صلاحية Google Drive (drive.file) تلقائياً ضمن زر تسجيل الدخول الأساسي عبر Google في خطوة واحدة.",
-    "حفظ التوكن بأمان في Keychain وبدء مزامنة ID Music Cloud ورفع الأغاني المحمّلة تلقائياً فور تسجيل الدخول."
+    "استجابة فورية للتبويبات السفلية ومنع أي تأخر أو عدم تطابق عبر القوائم الافتراضية (FlatList) والذاكرة المؤقتة.",
+    "مزامنة Google Drive للبيانات والكلمات والمثبتات فقط بدون رفع تلقائي للملفات، مع إبقاء زر الرفع يدوياً."
   ],
   "releaseNotesEn": [
-    "Combined Google Sign-In and drive.file consent into the primary Log in by Google button.",
-    "Stored Drive OAuth tokens securely in Keychain and triggered automatic background sync on sign-in."
+    "Instant bottom tab selection and smooth virtualized Library, Home, and Search lists with zero tab desync.",
+    "Metadata + lyrics only Drive sync (no automatic audio/video uploads); manual upload button preserved."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/75b93208964fc903db4c8af47b4329f204fc0eb1/ota/v3/main.jsbundle",
-  "sha256": "75388a4cdfa0ae3144d20f00a92bf616425895e545afa78a6adcbc5401b6c7c4",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6435ff2ffd37a85d44821b8e161be62b1c4134e3/ota/v3/main.jsbundle",
+  "sha256": "732d879d5e307e11d500918aa7456bb35c0f93a4fb625326ec089725c9386e05",
   "mandatory": false,
-  "publishedAt": "2026-12-31T21:58:55Z"
+  "publishedAt": "2026-12-31T22:15:40Z"
 }
