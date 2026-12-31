@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 187,
+  "otaVersion": 188,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.187",
-  "notesAr": "إخفاء أزرار مشغّل الفيديو عند الفتح لتشغيل نظيف تماماً مع إظهارها باللمس وإخفائها تلقائياً بعد 3.5 ثانية، بالإضافة إلى تشديد مطابقة الكلمات ودعم المرادفات العربية/الإنجليزية (مثل Bosny ↔ بوسني)، وإزالة ربط YouTube Music وحصر Speed Dial بحساب Google المسجّل مع الحفاظ على علامة التحميل الخضراء.",
-  "notesEn": "Starts video player controls cleanly hidden with smooth touch-to-reveal and 3.5s auto-hide, enforces strict title+artist verification on lyrics lookup with verified Arabic/English aliases, removes YouTube Music auth/sync, and scopes Home/Speed Dial to the active Google account with reliable offline checkmarks.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3b1ec2c58f2f7ce0ac25dc3cb6b70e8f2959d711/ota/v3/main.jsbundle",
-  "sha256": "1f2d20d754c15a9b4abb6163b954d22c5b144df3ab9d47fff7663c5f0ac4f5d5",
+  "label": "3.0.0-beta.188",
+  "notesAr": "إصلاح ظهور علامة التحميل الخضراء (✓) في Speed Dial وRecently Played للأغاني التي يجمع عنوانها بين الفنان والأغنية أو التي تحتوي على Al-/ال مثل (سلطان العماني - بوسني ↔ Bosny - Sultan Al Omani).",
+  "notesEn": "Fixes Speed Dial and Recently Played green downloaded checkmark matching for tracks with combined Artist - Title names or Al-/ال prefixes such as Sultan Al Omani - Bosny.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c0d4c398ec0324f842328f09c6dfca9a83068abb/ota/v3/main.jsbundle",
+  "sha256": "175655e228771b53bdc43e537ed0cd35fa36a46c4a83620c7ee5ef8e96a93589",
   "mandatory": false,
-  "publishedAt": "2026-12-31T11:42:30Z"
+  "publishedAt": "2026-12-31T11:48:40Z"
 }
