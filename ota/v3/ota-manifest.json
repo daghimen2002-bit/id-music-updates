@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 198,
+  "otaVersion": 199,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.198",
-  "notesAr": "ترقية أغلفة الألبومات إلى الجودة الأصلية الكاملة (Full HD) في وضع الأغنية، التحميلات الجديدة، وترقية الأغلفة المحمّلة تلقائياً.",
-  "notesEn": "Full-HD original album artwork in YouTube Music Song mode, new downloads, and automatic background HD upgrade for offline tracks.",
+  "label": "3.0.0-beta.199",
+  "notesAr": "ترتيب أقسام المكتبة بالسحب المباشر، وترقية أغلفة الأغاني المحمّلة والجديدة إلى Full HD مع زجاج iOS 26 أنقى.",
+  "notesEn": "Direct drag-to-reorder Library pills, Full-HD cover upgrade v2 for offline & new downloads, and cleaner iOS 26 glass.",
   "releaseNotesAr": [
-    "ترقية أغلفة الألبومات إلى الجودة الأصلية الكاملة (1200px / maxresdefault) في وضع «أغنية» والمشغّل الكامل والبحث.",
-    "حفظ الأغلفة بالجودة الأصلية للتحميلات الجديدة، وترقية أغلفة الأغاني المحمّلة تلقائياً في الخلفية."
+    "سحب وإفلات مباشر لترتيب أقسام المكتبة بالضغط المطوّل مع فتح أول قسم تلقائياً عند دخول المكتبة.",
+    "ترقية أغلفة الأغاني المحمّلة والجديدة إلى Full HD (1200px) عبر YouTube Music وتنقية طبقات زجاج iOS 26."
   ],
   "releaseNotesEn": [
-    "Upgraded album artwork to full original HD (1200px / maxresdefault) across Song mode, Now Playing & Search.",
-    "Save original-quality covers on new downloads + auto-upgrade existing offline covers in the background."
+    "Direct long-press drag-to-reorder on Library tabs, defaulting to your first tab automatically.",
+    "Full-HD (1200px) cover migration v2 via YouTube Music + cleaner iOS 26 UIGlassEffect overlays."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/84a61de90e97f985310c268fd60576f1fad68aab/ota/v3/main.jsbundle",
-  "sha256": "23533f7f943ba334815d95f37f43898e382cc605b75be8c795af3498411049b5",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0fff94a6cffe324765ee13b8ecf0b61f2d2e34d8/ota/v3/main.jsbundle",
+  "sha256": "ab8e00f972754041bb1b12b87210720d330284e04284adee0b230571dab00a99",
   "mandatory": false,
-  "publishedAt": "2026-12-31T18:59:00Z"
+  "publishedAt": "2026-12-31T19:17:15Z"
 }
