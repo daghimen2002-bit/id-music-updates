@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 210,
+  "otaVersion": 211,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.210",
-  "notesAr": "تبسيط قسم الحساب، مزامنة خفيفة تلقائية للبيانات والكلمات والإحصائيات فقط، وتفعيل نافذة التشغيل/التحميل للأغاني المتزامنة من جهاز آخر.",
-  "notesEn": "Clean Settings Account row, 100% automatic metadata-only Drive sync, and exact SyncedTrackActionModal trigger.",
+  "label": "3.0.0-beta.211",
+  "notesAr": "إضافة خيار الحذف النهائي في قائمة النقاط الثلاث بكل الشاشات، وجعل الإزالة من الرئيسية دائمة مع إزالة زر الاستعادة من الإعدادات.",
+  "notesEn": "Permanent Delete in 3-dots menu everywhere, permanent Remove from Home across syncs, and removed Restore Hidden Home Items.",
   "releaseNotesAr": [
-    "تنظيف قسم الحساب في الإعدادات وإبقاء بيانات الملف الشخصي فقط مع مزامنة تلقائية خفيفة (بيانات، كلمات، إحصائيات، سجل بحث، وترتيب الرئيسية).",
-    "إظهار نافذة التشغيل أو التحميل فقط للأغاني المتزامنة من جهاز آخر وغير المحمّلة محلياً، مع تحسين سلاسة الأداء وإزالة كود رفع الوسائط."
+    "إضافة زر «حذف» النهائي في قائمة النقاط الثلاث (⋯) بجميع الشاشات مع مسح الملف المحلي وتسجيل الحذف في المزامنة.",
+    "جعل خيار «إزالة من الرئيسية» دائماً عبر المزامنة وإزالة خيار استعادة العناصر المخفية من الإعدادات."
   ],
   "releaseNotesEn": [
-    "Cleaned Settings Account section and switched to 100% automatic metadata-only Drive sync (tracks, lyrics, Speed Dial, pins, search history, stats).",
-    "Show SyncedTrackActionModal strictly for synced library tracks from another device, opening the in-app downloader on Download."
+    "Added permanent Delete action to the 3-dots menu everywhere, deleting local files and syncing deletion tombstones.",
+    "Made Remove from Home permanent across synced devices and removed Restore Hidden Home Items from Settings."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d96f5362776eb876be159e84498c11ea0165b9bc/ota/v3/main.jsbundle",
-  "sha256": "c4df75fff6a3696d364e329dd72dffb4b3d9953ef703b3b7e07c6be07caea2f0",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/24ccca8e9725dd2bab60c26ce3d24d88018dba9b/ota/v3/main.jsbundle",
+  "sha256": "4924ba42ef9e3c931b513321e6e2fa08f1c1ac21ea25a14f0977440c7b9b7f2c",
   "mandatory": false,
-  "publishedAt": "2026-12-31T22:35:45Z"
+  "publishedAt": "2026-12-31T22:53:20Z"
 }
