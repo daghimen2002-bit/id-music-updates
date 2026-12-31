@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 211,
+  "otaVersion": 212,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.211",
-  "notesAr": "إضافة خيار الحذف النهائي في قائمة النقاط الثلاث بكل الشاشات، وجعل الإزالة من الرئيسية دائمة مع إزالة زر الاستعادة من الإعدادات.",
-  "notesEn": "Permanent Delete in 3-dots menu everywhere, permanent Remove from Home across syncs, and removed Restore Hidden Home Items.",
+  "label": "3.0.0-beta.212",
+  "notesAr": "تحسين جذري لسلاسة الأداء بسرعة 60fps بدون أي تغيير بصري: FlashList، فحص تحميل O(1)، عزل مؤقت الكلمات، ومنع إعادة رسم الجذر أثناء التمرير.",
+  "notesEn": "Zero-visual-change 60fps JS optimization: FlashList, O(1) download cache, isolated lyrics timer, and zero mid-scroll root re-renders.",
   "releaseNotesAr": [
-    "إضافة زر «حذف» النهائي في قائمة النقاط الثلاث (⋯) بجميع الشاشات مع مسح الملف المحلي وتسجيل الحذف في المزامنة.",
-    "جعل خيار «إزالة من الرئيسية» دائماً عبر المزامنة وإزالة خيار استعادة العناصر المخفية من الإعدادات."
+    "ترقية قوائم المكتبة والبحث إلى FlashList مع كاش O(1) لحالة التحميل ومنع إعادة رسم App أثناء التمرير.",
+    "عزل مؤقت الكلمات (50ms) وNowPlayingModal عند الإغلاق، وتأجيل حفظ التخزين والمزامنة لما بعد انتهاء الحركات."
   ],
   "releaseNotesEn": [
-    "Added permanent Delete action to the 3-dots menu everywhere, deleting local files and syncing deletion tombstones.",
-    "Made Remove from Home permanent across synced devices and removed Restore Hidden Home Items from Settings."
+    "Upgraded Library and Search lists to FlashList, added O(1) download lookup cache, and eliminated mid-scroll root re-renders.",
+    "Isolated 50ms lyrics timer and closed-state NowPlayingModal, and decoupled persist/Drive sync from UI taps."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/24ccca8e9725dd2bab60c26ce3d24d88018dba9b/ota/v3/main.jsbundle",
-  "sha256": "4924ba42ef9e3c931b513321e6e2fa08f1c1ac21ea25a14f0977440c7b9b7f2c",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b31c86c6ed47ffe712b4eb7fe8f3fff60a651f80/ota/v3/main.jsbundle",
+  "sha256": "2f826cb5d2d2e915544cb2b0dc30d9e1de7e77bd13ccb1c5af0f4b596f8f2f19",
   "mandatory": false,
-  "publishedAt": "2026-12-31T22:53:20Z"
+  "publishedAt": "2026-12-31T23:08:00Z"
 }
