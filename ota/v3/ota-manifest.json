@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 201,
+  "otaVersion": 202,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.201",
-  "notesAr": "مكوّن سحب موحّد لأقسام المكتبة مع تمرير تلقائي عند الحواف وضمان فتح القسم الأول تلقائياً.",
-  "notesEn": "Unified View-responder DraggableLibraryPillBar with edge auto-scroll and guaranteed first-pill default tab.",
+  "label": "3.0.0-beta.202",
+  "notesAr": "مزامنة سحابية متكاملة بين الآيفون والآيباد (الكلمات المخصّصة والمتزامنة، التوقيت، تثبيتات الرئيسية، المشغّلة مؤخراً، وترتيب المكتبة).",
+  "notesEn": "Full two-way Cloud Sync v2 across iPhone & iPad (synced/custom lyrics, offsets, Speed Dial pins, Recently Played & tab order).",
   "releaseNotesAr": [
-    "ضمان فتح أول قسم في ترتيب المكتبة تلقائياً عند الانتقال إليها دون تفضيل قسم التنزيلات.",
-    "مكوّن سحب وإفلات موحّد (DraggableLibraryPillBar) بدون تعارض لمس، مع تبديل فوري وتمرير تلقائي عند الحواف."
+    "مزامنة تلقائية آمنة للكلمات المخصّصة والمتزامنة وتعديلات التوقيت، وتثبيتات الرئيسية، والمشغّلة مؤخراً، وترتيب المكتبة.",
+    "إضافة زر «مزامنة الآن» في الإعدادات مع عرض عدد العناصر المتزامنة دون فقدان أي بيانات."
   ],
   "releaseNotesEn": [
-    "Guaranteed Library always opens your #1 ordered tab by default.",
-    "Unified View-responder pill drag with live neighbor swapping and edge auto-scroll."
+    "Automatic safe two-way sync for custom/synced lyrics, timing offsets, Speed Dial pins, Recently Played & tab order.",
+    "Added Sync Now button in Settings with live item counts and timestamp-safe conflict merging."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/23d89130d9286d6d0c3295419c74a92dae226705/ota/v3/main.jsbundle",
-  "sha256": "779e9539dea21c41ff4a51af254aa84447d658898461bca57d7cecf3d1d505d2",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/36579c15374f0f88379116ce517f268734de2b52/ota/v3/main.jsbundle",
+  "sha256": "785e4bd5a51f8041847932cd60b51d21799abd40cf9feb2738afab949f79678f",
   "mandatory": false,
-  "publishedAt": "2026-12-31T19:35:25Z"
+  "publishedAt": "2026-12-31T19:54:45Z"
 }
