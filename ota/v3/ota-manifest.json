@@ -1,32 +1,30 @@
 {
   "channel": "v3",
-  "otaVersion": 189,
+  "otaVersion": 190,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.189",
-  "notesAr": "سجل تحديثات مرقّم داخل نافذة الإشعارات، وخيار إزالة من الرئيسية مع زر تراجع، و9 تحسينات حركية جديدة بتجربة iOS 26 / Apple Music.",
-  "notesEn": "Numbered OTA release notes in Notifications, Remove from Home with Undo toast, and 9 iOS 26 / Apple Music motion polish upgrades.",
+  "label": "3.0.0-beta.190",
+  "notesAr": "إصلاح محاذاة مشغّل الفيديو المحلي وتكرار الصوت وزر ملء الشاشة القابل للتقديم، التشغيل التلقائي لليوتيوب، دقة توقيت الكلمات ±50ms، التحديد المتعدد الشامل، وفهرسة أسرع للملفات.",
+  "notesEn": "Fixes local video control alignment, audio looping, seekable Full Player button, YouTube auto-advance, ±50ms lyrics offset precision, full Library batch multi-select, and pre-indexed offline matching.",
   "releaseNotesAr": [
-    "سجل تحديثات مرقّم داخل نافذة الإشعارات يعرض تفاصيل التحديثات المتاحة والحالية.",
-    "إضافة خيار \"إزالة من الرئيسية\" داخل قائمة (⋯) لبطاقات الاختيار السريع وآخر ما تم تشغيله مع زر تراجع فوري.",
-    "حركة طي وانسياب سلسة عند إزالة البطاقات مع عمق تمرير خفيف لصفحات Speed Dial.",
-    "إطار زجاجي مضيء بلون الأغنية للبطاقة النشطة قيد التشغيل في الرئيسية.",
-    "تدرج ناعم للحواف العلوية والسفلية أثناء التمرير لمنع القطع الحاد.",
-    "سحب ثنائي الاتجاه في المكتبة (تشغيل التالي والمفضلة) مع اهتزاز تفاعلي.",
-    "حركة ميكروية لأيقونات شريط التبويب (دوران ترس الإعدادات 45°، نبض البحث، وارتداد لطيف).",
-    "تموج زجاجي أنيق عند النقر المزدوج لتقديم أو ترجيع ±10 ثوانٍ، وارتفاع صفوف Up Next عند الترتيب، وخلفية متدرجة حية."
+    "إصلاح محاذاة وتوسيط أزرار مشغّل الفيديو المحلي على شاشات iPhone دون قصّ الحواف.",
+    "إضافة زر \"تقديم / ملء الشاشة\" لفتح مشغّل الفيديو الأصلي القابل للتقديم والسحب فوراً.",
+    "إصلاح تكرار الصوت في وضع Loop والانتقال التلقائي عند انتهاء الفيديو المحلي أو فيديو YouTube.",
+    "حفظ إزاحة توقيت الكلمات بدقة 50 مللي ثانية (toFixed(3)) مع التحقق من اسم الفنان في NetEase وانتهاء صلاحية عدم التطابق بعد 12 ساعة.",
+    "إلغاء أي مزامنة ذكاء اصطناعي سابقة فور بدء مزامنة جديدة لتوفير حصة Gemini.",
+    "إصلاح المشاركة والمفضلة والحذف المتعدد في المفضلة وجميع الأغاني، وفهرسة مسبقة للملفات المحفوظة لتسريع الواجهة.",
+    "إخفاء معرّف YouTube مع الأغنية عند الإزالة من الرئيسية وإضافة زر استعادة العناصر المخفية في الإعدادات، مع توحيد زجاج Liquid Glass في بطاقة أكثر 5 فنانين."
   ],
   "releaseNotesEn": [
-    "Numbered OTA release notes inside the Notifications modal for both pending and installed updates.",
-    "Added \"Remove from Home\" inside Speed Dial & Recently Played (⋯) menus with an instant Undo toast.",
-    "Smooth tile collapse & reflow on removal plus subtle scroll depth parallax across Speed Dial pages.",
-    "Dynamic-accent active playing glass rim on the currently playing Home tile.",
-    "Soft top and bottom scroll edge feathering masks under the header and above the Mini-Player.",
-    "Bidirectional Library swipe actions (Play Next & Favorite) with haptic threshold feedback.",
-    "Tab icon micro-motion on tap (45° Settings gear rotation, Search lens pulse, and spring bounce).",
-    "Frosted ±10s double-tap glass ripple, Up Next queue lift & spring reflow, and rotating living mesh backdrop."
+    "Fixed Local Video Player control bar alignment and centering on 375–393pt iPhones with zero edge clipping.",
+    "Added a Full Player button opening native iOS seekable full-screen video playback.",
+    "Fixed local video Loop audio syncing and added automatic advance on local and YouTube video end.",
+    "Preserved ±50ms lyrics offset precision (toFixed(3)), added NetEase artist matching, and added 12-hour expiration for not-found lyrics entries.",
+    "Cancelled superseded Gemini auto-sync runs immediately when starting a new sync.",
+    "Fixed batch multi-select (Share, Favorite, Delete) in Favorites & All Songs, and pre-indexed offline tracks for fast rendering.",
+    "Hid matching YouTube IDs together on Remove from Home, added Restore Hidden Home Items in Settings, and unified LiquidGlassLayer in StatsModal."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7e6b1f104a36e6fbbe6caeda2087b1d62a6de735/ota/v3/main.jsbundle",
-  "sha256": "2849b95b35d726c1b98058fabb0ca510ea4772cf1d6fecc00cafc8db070a7ab4",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0810a10ee7abf5bfb58c386822106d46492df309/ota/v3/main.jsbundle",
+  "sha256": "a0388f7a0882a93ea40571926c9496c87f678e961c74abcbf1ede8c904d60b8c",
   "mandatory": false,
-  "publishedAt": "2026-12-31T12:04:30Z"
+  "publishedAt": "2026-12-31T12:40:30Z"
 }
