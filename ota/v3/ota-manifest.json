@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 185,
+  "otaVersion": 186,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.185",
-  "notesAr": "تحسين مطابقة علامة التحميل الخضراء (✓) في Speed Dial للأغاني المستوردة محلياً عند تطابقها مع أغاني YouTube Music المتزامنة (تطبيع التشكيل وعلامات الترقيم والأسماء العربية واللاتينية مع هامش مدة ±3 ثوانٍ وتجاهل أسماء الفنانين العامة)، مع تفضيل تشغيل النسخة المحلية المطابقة وتحديث الشارات تلقائياً عند العودة للتطبيق.",
-  "notesEn": "Improves Speed Dial offline green checkmark matching for locally imported tracks against synced YouTube Music items (NFKD diacritics/punctuation normalization, generic-artist handling, and ±3s duration tolerance), prefers playing the matched local track, and refreshes tile badges on app resume.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b236d4f207e819bfcd37ef6c20f0c2d4fb31b91b/ota/v3/main.jsbundle",
-  "sha256": "b49c6e74a813dc5822ea1f3ec9c5607d45b5b203f4463e2a5bf8a65b0a005fd1",
+  "label": "3.0.0-beta.186",
+  "notesAr": "إزالة ربط ومزامنة YouTube Music بالكامل من الإعدادات والصفحة الرئيسية، وحصر Speed Dial وسجل الاستماع وإحصائيات التشغيل في حساب Google المسجّل حالياً فقط مع عزل تام بين الحسابات واستمرار مطابقة علامة التحميل الخضراء للملفات المحلية.",
+  "notesEn": "Removes YouTube Music sign-in, settings controls, and history sync completely, and scopes Home, Speed Dial, Recently Played, and listening stats strictly to the signed-in Google account with full cross-account isolation and preserved offline checkmark matching.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/dc7cd9065e8e771d79cf7340de2ddc27d4d07d97/ota/v3/main.jsbundle",
+  "sha256": "45bbe8963dc17f9f311f79e65393bcf0fe03645f0a1b8038479c2e9a92b3e667",
   "mandatory": false,
-  "publishedAt": "2026-12-31T11:19:35Z"
+  "publishedAt": "2026-12-31T11:27:00Z"
 }
