@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 178,
+  "otaVersion": 179,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.178",
-  "notesAr": "إظهار مفتاح Gemini المحفوظ كنقاط مخفية (••••••••) في الإعدادات مع كشفه بزر العين، بدء المزامنة التلقائية للكلمات النصية المحفوظة فور فتح الأغنية المحلية (مع منع التكرار اللانهائي)، وقصر شريط «جاري مزامنة الصوت» على الأغنية قيد المزامنة فقط دون تعطيل إكمالها في الخلفية.",
-  "notesEn": "Shows saved Gemini API key as masked dots in Settings (revealable via eye icon), automatically triggers audio auto-sync for existing saved plain lyrics on downloaded tracks with retry loop guard, and scopes the 'Syncing vocals...' banner strictly to the syncing track while letting background sync finish.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ee2dc611d468fc7f34882060be5ed8ad57c99e11/ota/v3/main.jsbundle",
-  "sha256": "e8892136b45dd597f0bfec940eb3cac2f83ab9c99afb5b5b88aa28d78ba10da9",
+  "label": "3.0.0-beta.179",
+  "notesAr": "ترقية شاملة لواجهة وحركات iOS 26 Apple Music Liquid Glass: إعادة تصميم شاشة Now Playing بالكامل (شريط سحب علوي، غلاف يتقلص عند الإيقاف، 3 أزرار تشغيل نظيفة، شريط صوت iOS الأصلي، شريط سفلي للكلمات وAirPlay وقائمة الانتظار، وقائمة أدوات ⋯ زجاجية جديدة)، شريط تنقل سفلي قابل للسحب ويتقلص تلقائياً أثناء التمرير إلى صف واحد مدمج، تنقل أفقي مع سحب للرجوع في المكتبة، سحب لأسفل لإغلاق قائمة الأغنية، وخطوط SF Pro متناسقة.",
+  "notesEn": "Complete iOS 26 Apple Music Liquid Glass visual & motion upgrade: redesigned NowPlayingModal (top grabber, play/pause artwork scaling, 3 borderless transport buttons, native iOS volume slider, Lyrics/AirPlay/Queue footer, and new Liquid Glass ⋯ tools sheet), draggable stretch lens + scroll-to-collapse single-row bottom dock, Apple Music push/pop Library navigation with edge swipe-back, swipe-down context menu sheet, and refined SF Pro typography & spring micro-interactions.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4734e1b57dc697aa027d4693f59e9c8cfcba8571/ota/v3/main.jsbundle",
+  "sha256": "446e4dcb05ae475c4930382f009a74ed8a7c407ca07de9a8f6321e9c0b1b4485",
   "mandatory": false,
-  "publishedAt": "2026-12-30T23:46:30Z"
+  "publishedAt": "2026-12-31T06:33:00Z"
 }
