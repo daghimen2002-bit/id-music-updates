@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 203,
+  "otaVersion": 204,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.203",
-  "notesAr": "مطابقة ذكية للكلمات العربية بين الآيفون والآيباد ومشغّلي الصوت ويوتيوب، وتوحيد تثبيتات الرئيسية وتشغيلها مباشرة عبر يوتيوب ميوزك.",
-  "notesEn": "Fuzzy Arabic cross-player lyrics matching, unified Speed Dial pins with instant YouTube Music playback, and clear Cloud Sync diagnostics.",
+  "label": "3.0.0-beta.204",
+  "notesAr": "إصلاح حذف الأغاني من «المشغّلة مؤخراً» نهائياً ومنع تكرار الأغنية الواحدة في القائمة عبر الأجهزة.",
+  "notesEn": "Fixed Remove from Recently Played with tombstone sync and eliminated duplicate tracks across local & YouTube IDs.",
   "releaseNotesAr": [
-    "مطابقة ذكية للكلمات العربية المخصّصة والمتزامنة بين مشغّل الأوفلاين ومشغّل يوتيوب على الآيفون والآيباد مع حفظ فرق التوقيت.",
-    "توحيد ترتيب تثبيتات الرئيسية والمشغّلة مؤخراً بين الأجهزة وتشغيل المثبّتات غير المحمّلة عبر يوتيوب ميوزك مع إظهار أي خطأ مزامنة بوضوح."
+    "تفعيل زر «إزالة من المشغّلة مؤخراً» لإزالة الأغنية فوراً مع مزامنة الحذف بين الأجهزة وعدم إعادتها تلقائياً.",
+    "منع تكرار الأغنية الواحدة في «المشغّلة مؤخراً» عند تشغيلها من التنزيلات أو يوتيوب أو المزامنة السحابية."
   ],
   "releaseNotesEn": [
-    "Fuzzy Arabic & cross-player lyrics matching between Offline and YouTube players across iPhone & iPad with timing offset preservation.",
-    "Unified Speed Dial pins & Recently Played ordering with instant YouTube Music fallback playback and clear Cloud Sync error diagnostics."
+    "Fixed Remove from Recently Played to delete immediately with Undo and tombstone sync across devices.",
+    "Eliminated duplicate entries in Recently Played by deduplicating across local, YouTube, and synced IDs."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/861944f5479fe70d5531c2f04d781e3a68e2d71a/ota/v3/main.jsbundle",
-  "sha256": "f3ebc8b2a2bc30b5c157f95cf60e8f41aae68fa822eedd6bc4b52e03a7082b63",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/10b88dae6a89f54b24a68abc7b9beed1b9239651/ota/v3/main.jsbundle",
+  "sha256": "5bc9e290bbbae47b83e91324a8776d13f40349a5eae4ae745b979ce3d40eb263",
   "mandatory": false,
-  "publishedAt": "2026-12-31T20:07:45Z"
+  "publishedAt": "2026-12-31T20:34:25Z"
 }
