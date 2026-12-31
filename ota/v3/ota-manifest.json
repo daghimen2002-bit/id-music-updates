@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 181,
+  "otaVersion": 182,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.181",
-  "notesAr": "استعادة الغلاف المربع المشرق المتمركز (radius 20) فوق الخلفية المحيطية مع الإبقاء على السحب الأفقي والانزلاق وتكبير/تصغير التشغيل (1.0 / 0.86)، واستعادة خط الكلمات العريض عالي التباين (26 للسطر النشط، 21 / 0.52 للسطور المجاورة، 20 / 0.36 للبقية)، وإصلاح شارة شريط أدوات الكلمات لتجنب اقتصاص ●...",
-  "notesEn": "Restores bright centered square artwork (radius 20) over the ambient background while keeping swipe left/right, slide transitions, and 1.0/0.86 play/pause scaling; restores bold high-contrast lyrics typography (26 active, 21/0.52 near, 20/0.36 past/far); and compacts the lyrics toolbar pills to prevent ●... badge truncation.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/07e82bd69256a900fea9ff54211cb82c5f62af2a/ota/v3/main.jsbundle",
-  "sha256": "a0c798b05769f40d65c649f483e1366ebb3ca8dcaaf3d598a9e859f2bba4c583",
+  "label": "3.0.0-beta.182",
+  "notesAr": "إضافة الإيقاف المؤقت والاستئناف التلقائي لمزامنة كلمات Gemini الصوتية عند الخروج من التطبيق أو انقطاع الشبكة في الخلفية: انتظار عودة التطبيق للواجهة مع مهلة 600ms لإعادة اتصال الشبكة وإعادة محاولة الجزء المتوقف تلقائياً (حتى 3 محاولات) دون فقدان الأجزاء المزامنة مسبقاً.",
+  "notesEn": "Adds automatic pause & resume to Gemini audio lyrics auto-sync when backgrounded or interrupted by iOS socket suspension: waits for AppState 'active', pauses 600ms for network recovery, and retries the interrupted chunk up to 3 times without discarding already-aligned chunks.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e061aeba5443fa1a50af613e784a717b64b874e6/ota/v3/main.jsbundle",
+  "sha256": "22eb6d9e8fc2c61ce2d24d85febdae9284ca6008679b26fdfc17b8a1b5937960",
   "mandatory": false,
-  "publishedAt": "2026-12-31T07:35:50Z"
+  "publishedAt": "2026-12-31T07:46:10Z"
 }
