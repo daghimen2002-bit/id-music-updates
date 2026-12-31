@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 204,
+  "otaVersion": 205,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.204",
-  "notesAr": "إصلاح حذف الأغاني من «المشغّلة مؤخراً» نهائياً ومنع تكرار الأغنية الواحدة في القائمة عبر الأجهزة.",
-  "notesEn": "Fixed Remove from Recently Played with tombstone sync and eliminated duplicate tracks across local & YouTube IDs.",
+  "label": "3.0.0-beta.205",
+  "notesAr": "تفعيل لوحة Google Drive (ID Music Cloud) في الإعدادات وإصلاح مزامنة المثبّتات وجميع الكلمات الـ 52 عبر الأجهزة.",
+  "notesEn": "Rendered ID Music Cloud Drive dashboard in Settings and fixed cross-device syncing for all Speed Dial pins & all synced lyrics.",
   "releaseNotesAr": [
-    "تفعيل زر «إزالة من المشغّلة مؤخراً» لإزالة الأغنية فوراً مع مزامنة الحذف بين الأجهزة وعدم إعادتها تلقائياً.",
-    "منع تكرار الأغنية الواحدة في «المشغّلة مؤخراً» عند تشغيلها من التنزيلات أو يوتيوب أو المزامنة السحابية."
+    "إظهار لوحة ID Music Cloud في الإعدادات مع أزرار تفعيل صلاحية Google Drive ورفع الأغاني المحمّلة ومزامنة الآن.",
+    "إصلاح فقدان المثبّتات والكلمات على الآيباد بضمان مزامنة جميع المثبّتات وجميع الكلمات المتزامنة والمخصّصة دون إسقاط أي عنصر."
   ],
   "releaseNotesEn": [
-    "Fixed Remove from Recently Played to delete immediately with Undo and tombstone sync across devices.",
-    "Eliminated duplicate entries in Recently Played by deduplicating across local, YouTube, and synced IDs."
+    "Added live ID Music Cloud dashboard in Settings with Grant Drive Access, Upload Offline Tracks to Drive, and Sync Now.",
+    "Fixed missing Pins and Lyrics on iPad by preserving all Speed Dial pins and LRC/custom lyrics entries across sync."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/10b88dae6a89f54b24a68abc7b9beed1b9239651/ota/v3/main.jsbundle",
-  "sha256": "5bc9e290bbbae47b83e91324a8776d13f40349a5eae4ae745b979ce3d40eb263",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ac46ba7d5526778cccebffabbab6ac0034b55744/ota/v3/main.jsbundle",
+  "sha256": "feeed869bb30462f40ea3e7a2d01f3ee38e4d288397523f92a9f178f57f64cb9",
   "mandatory": false,
-  "publishedAt": "2026-12-31T20:34:25Z"
+  "publishedAt": "2026-12-31T20:45:45Z"
 }
