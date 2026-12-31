@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 195,
+  "otaVersion": 196,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.195",
-  "notesAr": "ترتيب YouTube Music الرسمي (Top Result + فيديو + أغاني) وصفوف بحث أنظف وقائمة ⋯ بتصميم Apple Music.",
-  "notesEn": "Official YouTube Music ranking (Top Result + Videos + Songs), minimal search rows, and Apple Music ⋯ sheets.",
+  "label": "3.0.0-beta.196",
+  "notesAr": "ترتيب دائم لأقسام المكتبة بالضغط المطوّل، وخيار تكرار الأغنية في قائمة ⋯ للمشغّل.",
+  "notesEn": "Permanent reordering for Library category pills on long-press, plus Repeat Song in Now Playing tools.",
   "releaseNotesAr": [
-    "ترتيب البحث الرسمي من YouTube Music (أفضل نتيجة + فيديوهات + أغاني) بصفوف نظيفة بدون شارات.",
-    "إصلاح وتحديث قوائم ⋯ والفيديوهات بتصميم Apple Music السفلي مع دعم «تشغيل التالي» لـ YouTube."
+    "إعادة ترتيب أقسام المكتبة بشكل دائم عبر الضغط المطوّل على أي قسم (مع حفظ تلقائي).",
+    "إضافة خيار «تكرار الأغنية» (إيقاف / تكرار الأغنية / تكرار القائمة) في قائمة ⋯ بالمشغّل."
   ],
   "releaseNotesEn": [
-    "Official YouTube Music ranking (Top Result, Music Videos, Songs) with ultra-clean rows.",
-    "Verified all ⋯ menu actions (incl. YouTube Play Next) & bottom-anchored Apple Music sheets."
+    "Long-press any Library tab pill to permanently reorder your Library tabs.",
+    "Added Repeat Song (Off / One / All) directly inside the Now Playing ⋯ tools sheet."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/1d71e28ef017b564d62945609bfd0eb50d2880e9/ota/v3/main.jsbundle",
-  "sha256": "49fc6782ea2edf86b09c181b2543279a55deebd57a81950f1833f594c503408f",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6f16889c02423757bcbc31ad9408ede3596554a4/ota/v3/main.jsbundle",
+  "sha256": "14d5e0cee828354eb22a88ae43b58f4d4dbb9362317cca3bf94051f9a330587e",
   "mandatory": false,
-  "publishedAt": "2026-12-31T15:48:45Z"
+  "publishedAt": "2026-12-31T16:16:05Z"
 }
