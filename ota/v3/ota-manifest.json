@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 191,
+  "otaVersion": 192,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.191",
-  "notesAr": "تحسينات مشغّل الفيديو، دقة الكلمات والمكتبة، وتمرير نافذة التحديثات مع تثبيت زر التحديث.",
-  "notesEn": "Video player, lyrics & library fixes, plus scrollable updates modal with pinned Update button.",
+  "label": "3.0.0-beta.192",
+  "notesAr": "نتائج البحث من YouTube Music بصفوف أنظف، وتشغيل الفيديوهات مباشرةً في Full Player.",
+  "notesEn": "YouTube Music search results with cleaner rows, plus direct native Full Player for Videos.",
   "releaseNotesAr": [
-    "إصلاحات مشغّل الفيديو المحلي وYouTube ودقة الكلمات والتحديد المتعدد.",
-    "نافذة تحديثات قابلة للتمرير مع تثبيت زر التحديث دائماً."
+    "البحث الآن يجلب النتائج من YouTube Music مع عرض شارة YT وزر النسخ و⋯ فقط.",
+    "تشغيل أي فيديو من تبويب الفيديوهات مباشرةً في المشغّل الكامل (Full Player)."
   ],
   "releaseNotesEn": [
-    "Local & YouTube video player, lyrics accuracy, and Library multi-select fixes.",
-    "Scrollable updates modal with the Update Now button pinned on-screen."
+    "Search now fetches results from YouTube Music with clean rows (YT badge, Copy, and ⋯ only).",
+    "Videos tab now opens every video directly in the native Full Player."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/882f41c8f8716018b9d4c3818770b258d4a4dbca/ota/v3/main.jsbundle",
-  "sha256": "9de08048b45664ff654bc7c04a6fb7c9f58e37294703491b0645a559f06589b8",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/449ddf746cd46a63c453d9135913df84bcf3691e/ota/v3/main.jsbundle",
+  "sha256": "3e58d5dbdb8f2774ab9aa40eae158dd83ac4a0e8f9d6688b3a02bd57486157c8",
   "mandatory": false,
-  "publishedAt": "2026-12-31T12:45:30Z"
+  "publishedAt": "2026-12-31T15:09:30Z"
 }
