@@ -1,12 +1,32 @@
 {
   "channel": "v3",
-  "otaVersion": 188,
+  "otaVersion": 189,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.188",
-  "notesAr": "إصلاح ظهور علامة التحميل الخضراء (✓) في Speed Dial وRecently Played للأغاني التي يجمع عنوانها بين الفنان والأغنية أو التي تحتوي على Al-/ال مثل (سلطان العماني - بوسني ↔ Bosny - Sultan Al Omani).",
-  "notesEn": "Fixes Speed Dial and Recently Played green downloaded checkmark matching for tracks with combined Artist - Title names or Al-/ال prefixes such as Sultan Al Omani - Bosny.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c0d4c398ec0324f842328f09c6dfca9a83068abb/ota/v3/main.jsbundle",
-  "sha256": "175655e228771b53bdc43e537ed0cd35fa36a46c4a83620c7ee5ef8e96a93589",
+  "label": "3.0.0-beta.189",
+  "notesAr": "سجل تحديثات مرقّم داخل نافذة الإشعارات، وخيار إزالة من الرئيسية مع زر تراجع، و9 تحسينات حركية جديدة بتجربة iOS 26 / Apple Music.",
+  "notesEn": "Numbered OTA release notes in Notifications, Remove from Home with Undo toast, and 9 iOS 26 / Apple Music motion polish upgrades.",
+  "releaseNotesAr": [
+    "سجل تحديثات مرقّم داخل نافذة الإشعارات يعرض تفاصيل التحديثات المتاحة والحالية.",
+    "إضافة خيار \"إزالة من الرئيسية\" داخل قائمة (⋯) لبطاقات الاختيار السريع وآخر ما تم تشغيله مع زر تراجع فوري.",
+    "حركة طي وانسياب سلسة عند إزالة البطاقات مع عمق تمرير خفيف لصفحات Speed Dial.",
+    "إطار زجاجي مضيء بلون الأغنية للبطاقة النشطة قيد التشغيل في الرئيسية.",
+    "تدرج ناعم للحواف العلوية والسفلية أثناء التمرير لمنع القطع الحاد.",
+    "سحب ثنائي الاتجاه في المكتبة (تشغيل التالي والمفضلة) مع اهتزاز تفاعلي.",
+    "حركة ميكروية لأيقونات شريط التبويب (دوران ترس الإعدادات 45°، نبض البحث، وارتداد لطيف).",
+    "تموج زجاجي أنيق عند النقر المزدوج لتقديم أو ترجيع ±10 ثوانٍ، وارتفاع صفوف Up Next عند الترتيب، وخلفية متدرجة حية."
+  ],
+  "releaseNotesEn": [
+    "Numbered OTA release notes inside the Notifications modal for both pending and installed updates.",
+    "Added \"Remove from Home\" inside Speed Dial & Recently Played (⋯) menus with an instant Undo toast.",
+    "Smooth tile collapse & reflow on removal plus subtle scroll depth parallax across Speed Dial pages.",
+    "Dynamic-accent active playing glass rim on the currently playing Home tile.",
+    "Soft top and bottom scroll edge feathering masks under the header and above the Mini-Player.",
+    "Bidirectional Library swipe actions (Play Next & Favorite) with haptic threshold feedback.",
+    "Tab icon micro-motion on tap (45° Settings gear rotation, Search lens pulse, and spring bounce).",
+    "Frosted ±10s double-tap glass ripple, Up Next queue lift & spring reflow, and rotating living mesh backdrop."
+  ],
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7e6b1f104a36e6fbbe6caeda2087b1d62a6de735/ota/v3/main.jsbundle",
+  "sha256": "2849b95b35d726c1b98058fabb0ca510ea4772cf1d6fecc00cafc8db070a7ab4",
   "mandatory": false,
-  "publishedAt": "2026-12-31T11:48:40Z"
+  "publishedAt": "2026-12-31T12:04:30Z"
 }
