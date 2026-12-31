@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 199,
+  "otaVersion": 200,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.199",
-  "notesAr": "ترتيب أقسام المكتبة بالسحب المباشر، وترقية أغلفة الأغاني المحمّلة والجديدة إلى Full HD مع زجاج iOS 26 أنقى.",
-  "notesEn": "Direct drag-to-reorder Library pills, Full-HD cover upgrade v2 for offline & new downloads, and cleaner iOS 26 glass.",
+  "label": "3.0.0-beta.200",
+  "notesAr": "إصلاح فتح أول قسم في المكتبة تلقائياً وإزالة زر الرجوع، وإصلاح سحب وإفلات ترتيب الأقسام دون تداخل التمرير.",
+  "notesEn": "Fixed default active Library tab to always follow your #1 pill (no < Songs back header), and fixed smooth pill drag reordering.",
   "releaseNotesAr": [
-    "سحب وإفلات مباشر لترتيب أقسام المكتبة بالضغط المطوّل مع فتح أول قسم تلقائياً عند دخول المكتبة.",
-    "ترقية أغلفة الأغاني المحمّلة والجديدة إلى Full HD (1200px) عبر YouTube Music وتنقية طبقات زجاج iOS 26."
+    "فتح أول قسم في ترتيب المكتبة تلقائياً عند دخولها وإزالة شريط الرجوع بين الأقسام الرئيسية.",
+    "إصلاح سحب وإفلات ترتيب أقسام المكتبة بقفل التمرير الأفقي فور الضغط المطوّل لتبديل سلس وفوري."
   ],
   "releaseNotesEn": [
-    "Direct long-press drag-to-reorder on Library tabs, defaulting to your first tab automatically.",
-    "Full-HD (1200px) cover migration v2 via YouTube Music + cleaner iOS 26 UIGlassEffect overlays."
+    "Library now always opens your #1 ordered tab by default with no < Songs back header.",
+    "Locked horizontal ScrollView during pill drag so long-press reordering swaps smoothly."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0fff94a6cffe324765ee13b8ecf0b61f2d2e34d8/ota/v3/main.jsbundle",
-  "sha256": "ab8e00f972754041bb1b12b87210720d330284e04284adee0b230571dab00a99",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4f2e20dbe5f4b6242be612b9859c8425fca4ec57/ota/v3/main.jsbundle",
+  "sha256": "11ba96d252e23f75f6616f6b7a03c013b183a7424afb80f25304e1a262297e8d",
   "mandatory": false,
-  "publishedAt": "2026-12-31T19:17:15Z"
+  "publishedAt": "2026-12-31T19:24:50Z"
 }
