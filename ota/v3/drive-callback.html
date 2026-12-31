@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>iD Music · Google Drive</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(circle at top, #3b0d1b 0%, #09090d 62%); color: #fff; padding: 20px;
+    }
+    .card {
+      width: 100%; max-width: 400px; background: rgba(255,255,255,0.06); backdrop-filter: blur(22px);
+      border: 1px solid rgba(255,255,255,0.14); border-radius: 26px; padding: 30px 24px; text-align: center;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+    .logo {
+      width: 68px; height: 68px; margin: 0 auto 16px; border-radius: 18px;
+      background: linear-gradient(135deg,#FA2D48,#8F1132); display: flex; align-items: center; justify-content: center;
+      font-size: 32px; box-shadow: 0 12px 28px rgba(250,45,72,0.35);
+    }
+    h1 { margin: 0 0 8px; font-size: 22px; }
+    p { margin: 0 0 20px; color: #c7c7d1; font-size: 14px; line-height: 1.6; }
+    .btn {
+      display: block; width: 100%; border: 0; border-radius: 14px; padding: 14px 18px; font-size: 16px;
+      font-weight: 700; text-decoration: none; background: #FA2D48; color: #fff;
+    }
+    .err { color: #ff6b81; font-size: 13px; margin-top: 12px; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">♫</div>
+    <h1 id="title">جاري العودة إلى iD Music...</h1>
+    <p id="desc">تم تفويض Google Drive بنجاح. إذا لم يفتح التطبيق تلقائياً، اضغط الزر أدناه:</p>
+    <a id="openBtn" class="btn" href="idmusic://drive-auth">فتح تطبيق iD Music</a>
+    <div id="errBox" class="err" style="display:none"></div>
+  </div>
+  <script>
+    (function () {
+      var hash = window.location.hash ? window.location.hash.slice(1) : '';
+      var search = window.location.search ? window.location.search.slice(1) : '';
+      var params = new URLSearchParams(hash || search);
+      var accessToken = params.get('access_token') || '';
+      var expiresIn = params.get('expires_in') || '3600';
+      var err = params.get('error') || '';
+      var errDesc = params.get('error_description') || '';
+
+      var title = document.getElementById('title');
+      var desc = document.getElementById('desc');
+      var openBtn = document.getElementById('openBtn');
+      var errBox = document.getElementById('errBox');
+
+      if (err) {
+        title.textContent = 'تعذّر تفعيل Google Drive';
+        desc.textContent = 'حدث خطأ أثناء التفويض من Google:';
+        errBox.textContent = err + (errDesc ? ' — ' + errDesc : '');
+        errBox.style.display = 'block';
+        openBtn.href = 'idmusic://drive-auth?error=' + encodeURIComponent(err);
+        return;
+      }
+
+      if (accessToken) {
+        var deepLink = 'idmusic://drive-auth?access_token=' + encodeURIComponent(accessToken) +
+          '&expires_in=' + encodeURIComponent(expiresIn);
+        openBtn.href = deepLink;
+        setTimeout(function () {
+          window.location.replace(deepLink);
+        }, 120);
+      } else {
+        title.textContent = 'لم يتم استلام رمز التفويض';
+        desc.textContent = 'يرجى العودة للتطبيق والمحاولة مجدداً.';
+      }
+    })();
+  </script>
+</body>
+</html>
