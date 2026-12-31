@@ -1,30 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 190,
+  "otaVersion": 191,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.190",
-  "notesAr": "إصلاح محاذاة مشغّل الفيديو المحلي وتكرار الصوت وزر ملء الشاشة القابل للتقديم، التشغيل التلقائي لليوتيوب، دقة توقيت الكلمات ±50ms، التحديد المتعدد الشامل، وفهرسة أسرع للملفات.",
-  "notesEn": "Fixes local video control alignment, audio looping, seekable Full Player button, YouTube auto-advance, ±50ms lyrics offset precision, full Library batch multi-select, and pre-indexed offline matching.",
+  "label": "3.0.0-beta.191",
+  "notesAr": "تحسينات مشغّل الفيديو، دقة الكلمات والمكتبة، وتمرير نافذة التحديثات مع تثبيت زر التحديث.",
+  "notesEn": "Video player, lyrics & library fixes, plus scrollable updates modal with pinned Update button.",
   "releaseNotesAr": [
-    "إصلاح محاذاة وتوسيط أزرار مشغّل الفيديو المحلي على شاشات iPhone دون قصّ الحواف.",
-    "إضافة زر \"تقديم / ملء الشاشة\" لفتح مشغّل الفيديو الأصلي القابل للتقديم والسحب فوراً.",
-    "إصلاح تكرار الصوت في وضع Loop والانتقال التلقائي عند انتهاء الفيديو المحلي أو فيديو YouTube.",
-    "حفظ إزاحة توقيت الكلمات بدقة 50 مللي ثانية (toFixed(3)) مع التحقق من اسم الفنان في NetEase وانتهاء صلاحية عدم التطابق بعد 12 ساعة.",
-    "إلغاء أي مزامنة ذكاء اصطناعي سابقة فور بدء مزامنة جديدة لتوفير حصة Gemini.",
-    "إصلاح المشاركة والمفضلة والحذف المتعدد في المفضلة وجميع الأغاني، وفهرسة مسبقة للملفات المحفوظة لتسريع الواجهة.",
-    "إخفاء معرّف YouTube مع الأغنية عند الإزالة من الرئيسية وإضافة زر استعادة العناصر المخفية في الإعدادات، مع توحيد زجاج Liquid Glass في بطاقة أكثر 5 فنانين."
+    "إصلاحات مشغّل الفيديو المحلي وYouTube ودقة الكلمات والتحديد المتعدد.",
+    "نافذة تحديثات قابلة للتمرير مع تثبيت زر التحديث دائماً."
   ],
   "releaseNotesEn": [
-    "Fixed Local Video Player control bar alignment and centering on 375–393pt iPhones with zero edge clipping.",
-    "Added a Full Player button opening native iOS seekable full-screen video playback.",
-    "Fixed local video Loop audio syncing and added automatic advance on local and YouTube video end.",
-    "Preserved ±50ms lyrics offset precision (toFixed(3)), added NetEase artist matching, and added 12-hour expiration for not-found lyrics entries.",
-    "Cancelled superseded Gemini auto-sync runs immediately when starting a new sync.",
-    "Fixed batch multi-select (Share, Favorite, Delete) in Favorites & All Songs, and pre-indexed offline tracks for fast rendering.",
-    "Hid matching YouTube IDs together on Remove from Home, added Restore Hidden Home Items in Settings, and unified LiquidGlassLayer in StatsModal."
+    "Local & YouTube video player, lyrics accuracy, and Library multi-select fixes.",
+    "Scrollable updates modal with the Update Now button pinned on-screen."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0810a10ee7abf5bfb58c386822106d46492df309/ota/v3/main.jsbundle",
-  "sha256": "a0388f7a0882a93ea40571926c9496c87f678e961c74abcbf1ede8c904d60b8c",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/882f41c8f8716018b9d4c3818770b258d4a4dbca/ota/v3/main.jsbundle",
+  "sha256": "9de08048b45664ff654bc7c04a6fb7c9f58e37294703491b0645a559f06589b8",
   "mandatory": false,
-  "publishedAt": "2026-12-31T12:40:30Z"
+  "publishedAt": "2026-12-31T12:45:30Z"
 }
