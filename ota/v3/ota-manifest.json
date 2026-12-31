@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 192,
+  "otaVersion": 193,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.192",
-  "notesAr": "نتائج البحث من YouTube Music بصفوف أنظف، وتشغيل الفيديوهات مباشرةً في Full Player.",
-  "notesEn": "YouTube Music search results with cleaner rows, plus direct native Full Player for Videos.",
+  "label": "3.0.0-beta.193",
+  "notesAr": "بحث فوري حصري من YouTube Music مع عدد المشاهدات، وواجهة مشغّل أغنية | فيديو.",
+  "notesEn": "Instant YouTube Music-only search with view counts, plus Song | Video player UI.",
   "releaseNotesAr": [
-    "البحث الآن يجلب النتائج من YouTube Music مع عرض شارة YT وزر النسخ و⋯ فقط.",
-    "تشغيل أي فيديو من تبويب الفيديوهات مباشرةً في المشغّل الكامل (Full Player)."
+    "البحث الآن حصرياً من YouTube Music بسرعة فورية مع إظهار عدد الاستماع وإخفاء الشارات.",
+    "تبديل «أغنية | فيديو» في المشغّل يعرض الغلاف النظيف افتراضياً دون أي أزرار فيديو."
   ],
   "releaseNotesEn": [
-    "Search now fetches results from YouTube Music with clean rows (YT badge, Copy, and ⋯ only).",
-    "Videos tab now opens every video directly in the native Full Player."
+    "Search is now 100% YouTube Music-only (250ms debounce) with play counts and no source badges.",
+    "New Song | Video player toggle defaults to clean Album Artwork with zero video controls."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/449ddf746cd46a63c453d9135913df84bcf3691e/ota/v3/main.jsbundle",
-  "sha256": "3e58d5dbdb8f2774ab9aa40eae158dd83ac4a0e8f9d6688b3a02bd57486157c8",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/298a89a9b2b4c3e9049a2dea8c6b5ffa04ef0758/ota/v3/main.jsbundle",
+  "sha256": "c9a2488a9c27d9ca3fbcbc873aaa81f2fbff3ffc596a34a55c6b4894f3245c22",
   "mandatory": false,
-  "publishedAt": "2026-12-31T15:09:30Z"
+  "publishedAt": "2026-12-31T15:23:20Z"
 }
