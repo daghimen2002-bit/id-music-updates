@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 212,
+  "otaVersion": 213,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.212",
-  "notesAr": "تحسين جذري لسلاسة الأداء بسرعة 60fps بدون أي تغيير بصري: FlashList، فحص تحميل O(1)، عزل مؤقت الكلمات، ومنع إعادة رسم الجذر أثناء التمرير.",
-  "notesEn": "Zero-visual-change 60fps JS optimization: FlashList, O(1) download cache, isolated lyrics timer, and zero mid-scroll root re-renders.",
+  "label": "3.0.0-beta.213",
+  "notesAr": "إصلاح جذري لتجمّدات شريط JS بدون أي تغيير بصري: تشغيل فوري من الإطار الأول، كاش مشترك للألوان، تثبيت إقلاع Speed Dial، وإصلاح لمس زر (⋯).",
+  "notesEn": "Zero-visual-change JS freeze fixes: instant first-frame playback, shared color cache, smooth Speed Dial startup, and clean (⋯) tap handling.",
   "releaseNotesAr": [
-    "ترقية قوائم المكتبة والبحث إلى FlashList مع كاش O(1) لحالة التحميل ومنع إعادة رسم App أثناء التمرير.",
-    "عزل مؤقت الكلمات (50ms) وNowPlayingModal عند الإغلاق، وتأجيل حفظ التخزين والمزامنة لما بعد انتهاء الحركات."
+    "إلغاء معالجة القائمة والبحث Regex لحظة الضغط على الأغنية ليفتح المشغّل ويبدأ الصوت فوراً من الإطار الأول.",
+    "تأجيل استخراج الألوان وكاش مشترك وتأجيل الكلمات، تثبيت قفزات Speed Dial عند الإقلاع، ومنع تسرب لمس أزرار (⋯)."
   ],
   "releaseNotesEn": [
-    "Upgraded Library and Search lists to FlashList, added O(1) download lookup cache, and eliminated mid-scroll root re-renders.",
-    "Isolated 50ms lyrics timer and closed-state NowPlayingModal, and decoupled persist/Drive sync from UI taps."
+    "Removed synchronous queue resolution and O(N²) regex dedupe inside playTrack for instant first-frame playback.",
+    "Shared cached color extraction and deferred lyrics cascade, stabilized Speed Dial startup, and stopped (⋯) touch bleed."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b31c86c6ed47ffe712b4eb7fe8f3fff60a651f80/ota/v3/main.jsbundle",
-  "sha256": "2f826cb5d2d2e915544cb2b0dc30d9e1de7e77bd13ccb1c5af0f4b596f8f2f19",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/97b62d17a7bae5ddb756f6d47b0ad61ae0e0857d/ota/v3/main.jsbundle",
+  "sha256": "07ef655e167fbfc1486035d5f656b835cced00eaaffe94c177b07457b98d2554",
   "mandatory": false,
-  "publishedAt": "2026-12-31T23:08:00Z"
+  "publishedAt": "2026-12-31T23:27:00Z"
 }
