@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 196,
+  "otaVersion": 197,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.196",
-  "notesAr": "ترتيب دائم لأقسام المكتبة بالضغط المطوّل، وخيار تكرار الأغنية في قائمة ⋯ للمشغّل.",
-  "notesEn": "Permanent reordering for Library category pills on long-press, plus Repeat Song in Now Playing tools.",
+  "label": "3.0.0-beta.197",
+  "notesAr": "تفعيل رموز SF Symbols وزجاج iOS 26 السائل وإصلاح مسارات أغلفة الأغاني المحمّلة بعد تحديث التطبيق.",
+  "notesEn": "Activate native SF Symbols & iOS 26 Liquid Glass, and auto-heal offline artwork paths after IPA reinstall.",
   "releaseNotesAr": [
-    "إعادة ترتيب أقسام المكتبة بشكل دائم عبر الضغط المطوّل على أي قسم (مع حفظ تلقائي).",
-    "إضافة خيار «تكرار الأغنية» (إيقاف / تكرار الأغنية / تكرار القائمة) في قائمة ⋯ بالمشغّل."
+    "تفعيل أيقونات النظام SF Symbols وزجاج iOS 26 السائل الحقيقي على النسخة الجديدة.",
+    "إصلاح تلقائي لمسارات أغلفة الأغاني والفيديوهات المحمّلة بعد تثبيت الـ IPA فوق النسخة القديمة."
   ],
   "releaseNotesEn": [
-    "Long-press any Library tab pill to permanently reorder your Library tabs.",
-    "Added Repeat Song (Off / One / All) directly inside the Now Playing ⋯ tools sheet."
+    "Activated native iOS SF Symbols and iOS 26 UIGlassEffect Liquid Glass in the live bundle.",
+    "Auto-heal stale iOS sandbox paths so offline artwork and local covers load immediately after reinstalling."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6f16889c02423757bcbc31ad9408ede3596554a4/ota/v3/main.jsbundle",
-  "sha256": "14d5e0cee828354eb22a88ae43b58f4d4dbb9362317cca3bf94051f9a330587e",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cec2feef3961970d4dfca83bcf0fcc3ec6196478/ota/v3/main.jsbundle",
+  "sha256": "bc78d7dfb455385638a36c3520fbb7f6b9010e710b68ad485938efa18f56c331",
   "mandatory": false,
-  "publishedAt": "2026-12-31T16:16:05Z"
+  "publishedAt": "2026-12-31T18:45:00Z"
 }
