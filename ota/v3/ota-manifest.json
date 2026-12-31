@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 182,
+  "otaVersion": 183,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.182",
-  "notesAr": "إضافة الإيقاف المؤقت والاستئناف التلقائي لمزامنة كلمات Gemini الصوتية عند الخروج من التطبيق أو انقطاع الشبكة في الخلفية: انتظار عودة التطبيق للواجهة مع مهلة 600ms لإعادة اتصال الشبكة وإعادة محاولة الجزء المتوقف تلقائياً (حتى 3 محاولات) دون فقدان الأجزاء المزامنة مسبقاً.",
-  "notesEn": "Adds automatic pause & resume to Gemini audio lyrics auto-sync when backgrounded or interrupted by iOS socket suspension: waits for AppState 'active', pauses 600ms for network recovery, and retries the interrupted chunk up to 3 times without discarding already-aligned chunks.",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e061aeba5443fa1a50af613e784a717b64b874e6/ota/v3/main.jsbundle",
-  "sha256": "22eb6d9e8fc2c61ce2d24d85febdae9284ca6008679b26fdfc17b8a1b5937960",
+  "label": "3.0.0-beta.183",
+  "notesAr": "إصلاح زر المشاركة داخل قائمة خيارات الأغنية (⋯) لفتح ورقة المشاركة بشكل موثوق بعد إغلاق القائمة مع دعم احتياطي عبر Share.share للملفات المحلية والروابط والنصوص، وإعادة تصميم شريط إجراءات التحديد المتعدد في المكتبة بكبسولة Liquid Glass عالية التباين تمنع تداخل النصوص أو الصور أسفلها مع زيادة الهامش السفلي للقائمة.",
+  "notesEn": "Fixes Share inside the track ⋯ context menu by presenting after Modal onDismiss with Share.share fallbacks for local files, links, and formatted track info; redesigns the Library Batch Selection Action Bar as a crisp frosted high-contrast Liquid Glass capsule with proper list bottom padding.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4159d155d9f50c7df1b7f0efffc8932f5b532cc9/ota/v3/main.jsbundle",
+  "sha256": "1c1367f425c5821188379acdb482a48381c5626f077b41552e37963a63144c12",
   "mandatory": false,
-  "publishedAt": "2026-12-31T07:46:10Z"
+  "publishedAt": "2026-12-31T08:54:00Z"
 }
