@@ -1,12 +1,12 @@
 {
   "channel": "v3",
-  "otaVersion": 180,
+  "otaVersion": 181,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.180",
-  "notesAr": "إعادة تصميم شاملة بأسلوب iOS 26 Apple Music: عنوان رئيسية نظيف بدون أيقونة التشغيل، شاشة إعدادات فائقة التنظيم (تسجيل خروج مدمج، لغة ع|EN، إزالة التخزين وFace ID وتفعيل الألوان الديناميكية والانتقال السلس بين الأغاني تلقائياً، وزر تعديل أنيق لمفتاح Gemini)، غلاف ممتد بالكامل يذوب بسلاسة في الخلفية لكل أغنية، وحزمة كاملة من 21 حركة 60/120fps (عناوين تتقلص عند التمرير، دخول متدرج، شريط بحث متمدد، إشعار زجاجي أسفل Dynamic Island، تمرير تلقائي للعناوين الطويلة، أعمدة موازن حية، سحب أفقي على الغلاف، تحول سلس بين التشغيل والإيقاف، وعمق بصري للكلمات).",
-  "notesEn": "Complete iOS 26 Apple Music redesign: clean Home large title, ultra-minimal Settings (inline Sign Out pill, ع|EN language segment, removed Storage/Face ID, always-on Dynamic Accent & transition-only Smart Fade, compact Gemini Edit button), full-bleed melted artwork on every song, and full 21-animation 60/120fps native-driven motion suite (collapsing Liquid Glass headers, staggered track entrance, morphing Search bar, Dynamic Island pill toast, Apple Music Marquee, live artwork EQ bars, living ambient glow, artwork swipe/slide/rubber-band, Play/Pause morph, precision scrubber, volume icon pop, and lyrics visual depth + elastic focus).",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/41fbbde13468c12b4a476165c12074806b7e5374/ota/v3/main.jsbundle",
-  "sha256": "fff68c43e5a6a4259a86272ae7bdc8cc96b96ab1b090ce7f16cfea869b459d73",
+  "label": "3.0.0-beta.181",
+  "notesAr": "استعادة الغلاف المربع المشرق المتمركز (radius 20) فوق الخلفية المحيطية مع الإبقاء على السحب الأفقي والانزلاق وتكبير/تصغير التشغيل (1.0 / 0.86)، واستعادة خط الكلمات العريض عالي التباين (26 للسطر النشط، 21 / 0.52 للسطور المجاورة، 20 / 0.36 للبقية)، وإصلاح شارة شريط أدوات الكلمات لتجنب اقتصاص ●...",
+  "notesEn": "Restores bright centered square artwork (radius 20) over the ambient background while keeping swipe left/right, slide transitions, and 1.0/0.86 play/pause scaling; restores bold high-contrast lyrics typography (26 active, 21/0.52 near, 20/0.36 past/far); and compacts the lyrics toolbar pills to prevent ●... badge truncation.",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/07e82bd69256a900fea9ff54211cb82c5f62af2a/ota/v3/main.jsbundle",
+  "sha256": "a0c798b05769f40d65c649f483e1366ebb3ca8dcaaf3d598a9e859f2bba4c583",
   "mandatory": false,
-  "publishedAt": "2026-12-31T07:27:30Z"
+  "publishedAt": "2026-12-31T07:35:50Z"
 }
