@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 197,
+  "otaVersion": 198,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.197",
-  "notesAr": "تفعيل رموز SF Symbols وزجاج iOS 26 السائل وإصلاح مسارات أغلفة الأغاني المحمّلة بعد تحديث التطبيق.",
-  "notesEn": "Activate native SF Symbols & iOS 26 Liquid Glass, and auto-heal offline artwork paths after IPA reinstall.",
+  "label": "3.0.0-beta.198",
+  "notesAr": "ترقية أغلفة الألبومات إلى الجودة الأصلية الكاملة (Full HD) في وضع الأغنية، التحميلات الجديدة، وترقية الأغلفة المحمّلة تلقائياً.",
+  "notesEn": "Full-HD original album artwork in YouTube Music Song mode, new downloads, and automatic background HD upgrade for offline tracks.",
   "releaseNotesAr": [
-    "تفعيل أيقونات النظام SF Symbols وزجاج iOS 26 السائل الحقيقي على النسخة الجديدة.",
-    "إصلاح تلقائي لمسارات أغلفة الأغاني والفيديوهات المحمّلة بعد تثبيت الـ IPA فوق النسخة القديمة."
+    "ترقية أغلفة الألبومات إلى الجودة الأصلية الكاملة (1200px / maxresdefault) في وضع «أغنية» والمشغّل الكامل والبحث.",
+    "حفظ الأغلفة بالجودة الأصلية للتحميلات الجديدة، وترقية أغلفة الأغاني المحمّلة تلقائياً في الخلفية."
   ],
   "releaseNotesEn": [
-    "Activated native iOS SF Symbols and iOS 26 UIGlassEffect Liquid Glass in the live bundle.",
-    "Auto-heal stale iOS sandbox paths so offline artwork and local covers load immediately after reinstalling."
+    "Upgraded album artwork to full original HD (1200px / maxresdefault) across Song mode, Now Playing & Search.",
+    "Save original-quality covers on new downloads + auto-upgrade existing offline covers in the background."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cec2feef3961970d4dfca83bcf0fcc3ec6196478/ota/v3/main.jsbundle",
-  "sha256": "bc78d7dfb455385638a36c3520fbb7f6b9010e710b68ad485938efa18f56c331",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/84a61de90e97f985310c268fd60576f1fad68aab/ota/v3/main.jsbundle",
+  "sha256": "23533f7f943ba334815d95f37f43898e382cc605b75be8c795af3498411049b5",
   "mandatory": false,
-  "publishedAt": "2026-12-31T18:45:00Z"
+  "publishedAt": "2026-12-31T18:59:00Z"
 }
