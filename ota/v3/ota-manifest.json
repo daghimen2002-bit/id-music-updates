@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 213,
+  "otaVersion": 214,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.213",
-  "notesAr": "إصلاح جذري لتجمّدات شريط JS بدون أي تغيير بصري: تشغيل فوري من الإطار الأول، كاش مشترك للألوان، تثبيت إقلاع Speed Dial، وإصلاح لمس زر (⋯).",
-  "notesEn": "Zero-visual-change JS freeze fixes: instant first-frame playback, shared color cache, smooth Speed Dial startup, and clean (⋯) tap handling.",
+  "label": "3.0.0-beta.214",
+  "notesAr": "ربط البيانات الوصفية، الأغلفة، ومعرّفات الكلمات المتزامنة تلقائياً عند التحميل داخل التطبيق وأثناء مزامنة Google Drive بين الأجهزة.",
+  "notesEn": "Automatically inherit canonical metadata, cover art, identity links, and synced lyrics aliases on in-app download and Drive sync.",
   "releaseNotesAr": [
-    "إلغاء معالجة القائمة والبحث Regex لحظة الضغط على الأغنية ليفتح المشغّل ويبدأ الصوت فوراً من الإطار الأول.",
-    "تأجيل استخراج الألوان وكاش مشترك وتأجيل الكلمات، تثبيت قفزات Speed Dial عند الإقلاع، ومنع تسرب لمس أزرار (⋯)."
+    "وراثة الاسم والفنان والغلاف والكلمات المزامنة تلقائياً عند تحميل أغنية متزامنة عبر متصفح التطبيق مع إزالتها من قائمة المزامنة.",
+    "نشر الأغلفة وyoutubeVideoId وexternalURL من trackCatalog إلى الملفات المحلية أثناء مزامنة السحابة لظهور الكلمات فوراً على كل جهاز."
   ],
   "releaseNotesEn": [
-    "Removed synchronous queue resolution and O(N²) regex dedupe inside playTrack for instant first-frame playback.",
-    "Shared cached color extraction and deferred lyrics cascade, stabilized Speed Dial startup, and stopped (⋯) touch bleed."
+    "Inherited canonical title, artist, cover art, identity links, and synced customLyrics aliases when downloading synced tracks in-app.",
+    "Propagated remote cover art, youtubeVideoId, and externalURL from Drive trackCatalog onto local tracks during reconcileAndSyncCloud."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/97b62d17a7bae5ddb756f6d47b0ad61ae0e0857d/ota/v3/main.jsbundle",
-  "sha256": "07ef655e167fbfc1486035d5f656b835cced00eaaffe94c177b07457b98d2554",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/bc4cb82b85021782775f3063f672fc766fcf1a5a/ota/v3/main.jsbundle",
+  "sha256": "830a481a34115e9a1bee030d915edf4984c1be0fb45e5bb6f240bf8e10965d4e",
   "mandatory": false,
-  "publishedAt": "2026-12-31T23:27:00Z"
+  "publishedAt": "2026-12-31T23:38:00Z"
 }
