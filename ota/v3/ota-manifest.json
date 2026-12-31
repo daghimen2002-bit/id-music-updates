@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 207,
+  "otaVersion": 208,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.207",
-  "notesAr": "ربط Google Drive (ID Music Cloud) بضغطة واحدة مجاناً عبر OAuth المباشر وصفحة العودة التلقائية.",
-  "notesEn": "One-tap Google Drive (ID Music Cloud) authorization using direct OAuth and automatic app redirect callback.",
+  "label": "3.0.0-beta.208",
+  "notesAr": "دمج تسجيل الدخول بحساب Google مع صلاحية Google Drive في خطوة واحدة مع حفظ التوكن في Keychain والمزامنة التلقائية.",
+  "notesEn": "Unified Google Sign-In and Drive (drive.file) consent into one flow with Keychain token storage and auto-sync.",
   "releaseNotesAr": [
-    "تفعيل زر «تفعيل صلاحية Google Drive» بضغطة واحدة عبر Google OAuth المباشر دون الحاجة لأي رموز يدوية.",
-    "إنشاء مجلد ID Music Cloud ومزامنة الأغاني والأغلفة والكلمات تلقائياً فور الموافقة."
+    "طلب صلاحية Google Drive (drive.file) تلقائياً ضمن زر تسجيل الدخول الأساسي عبر Google في خطوة واحدة.",
+    "حفظ التوكن بأمان في Keychain وبدء مزامنة ID Music Cloud ورفع الأغاني المحمّلة تلقائياً فور تسجيل الدخول."
   ],
   "releaseNotesEn": [
-    "Wired Grant Drive Access to direct one-tap Google OAuth with automatic app return.",
-    "Auto-provisions ID Music Cloud and starts syncing tracks, HD covers, and lyrics right after approval."
+    "Combined Google Sign-In and drive.file consent into the primary Log in by Google button.",
+    "Stored Drive OAuth tokens securely in Keychain and triggered automatic background sync on sign-in."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5008b9e3eb6d5191c6f62e679b007bfadd0f1d9b/ota/v3/main.jsbundle",
-  "sha256": "4740c9cfc8148dbc00de6e16223b17d73f2aa2d4f784d3a5fc975f74de668bad",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/75b93208964fc903db4c8af47b4329f204fc0eb1/ota/v3/main.jsbundle",
+  "sha256": "75388a4cdfa0ae3144d20f00a92bf616425895e545afa78a6adcbc5401b6c7c4",
   "mandatory": false,
-  "publishedAt": "2026-12-31T21:51:45Z"
+  "publishedAt": "2026-12-31T21:58:55Z"
 }
