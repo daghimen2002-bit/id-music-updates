@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 236,
+  "otaVersion": 237,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.236",
-  "notesAr": "تحسينات السلاسة القصوى بدون تغيير الشكل: تحريك شريط التقدم المصغر عبر GPU (scaleX)، رسم ظلال بطاقات القوائم بالعتاد الصلب، وتخفيف تحديثات تقدم التنزيل.",
-  "notesEn": "Zero-visual-change smoothness polish: GPU scaleX MiniProgressBar, opaque TrackRow shadow container for hardware CoreAnimation shadows, and throttled browser download progress.",
+  "label": "3.0.0-beta.237",
+  "notesAr": "نقل زر الإعدادات إلى الهيدر العلوي مكان العدسة، وتحديث الشريط السفلي إلى 4 أيقونات أكبر وأوضح على نمط Apple Music.",
+  "notesEn": "Move Settings button to top header replacing the search icon, and upgrade the bottom bar to 4 larger, clearer Apple Music-style tabs.",
   "releaseNotesAr": [
-    "تحويل MiniProgressBar في المشغّل المصغّر إلى Animated.View بـ scaleX بدون إعادة رسم أو حساب layout.",
-    "إضافة خلفية صلبة لحاوية الظل في TrackRow لمنع رسم الظل offscreen أثناء التمرير في المكتبة والبحث.",
-    "تقليل تكرار تحديثات dlProgress أثناء التنزيل من المتصفح لتفادي إعادة رسم AppInner المتكررة."
+    "إزالة زر العدسة من الأعلى ووضع زر الإعدادات الزجاجي مكانه (مع زر رجوع ذكي عند فتح الإعدادات).",
+    "توزيع الشريط السفلي إلى 4 أزرار رئيسية (الرئيسية، الفيديوهات، المكتبة، البحث) بأيقونات 25px وخط أوضح."
   ],
   "releaseNotesEn": [
-    "Convert MiniProgressBar to Animated.View with scaleX so playback ticks never trigger React re-renders or layout passes.",
-    "Add solid backgroundColor to TrackRow cardOuterStyle so iOS CoreAnimation renders card shadows in hardware without offscreen rasterization.",
-    "Throttle onBrowserDownloadProgress updates to avoid excessive AppInner re-renders."
+    "Replace top header magnifying glass with the Settings gear button (and smart Back button while in Settings).",
+    "Redistribute bottom LiquidTabBar across 4 primary tabs (Home, Videos, Library, Search) with larger 25px icons and bolder labels matching Apple Music."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4ee04eda93a8203f6527df6b8af7978928c2a678/ota/v3/main.jsbundle",
-  "sha256": "76d681d4089dbef1049c189a07294d7178ed8c8dc5ce37ef77941ee80278b46b",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7aadc1b72a9f6e0011ed4ea6ee4fd33a68504bc6/ota/v3/main.jsbundle",
+  "sha256": "a93205ed32dfd3305e93d6b4a213981a74bf20f6ede282ad2b601187369e4be6",
   "mandatory": false,
-  "publishedAt": "2027-01-01T15:21:13Z"
+  "publishedAt": "2027-01-01T15:29:09Z"
 }
