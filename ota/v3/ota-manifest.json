@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 234,
+  "otaVersion": 235,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.234",
-  "notesAr": "إزالة التقطيع والتعليق عند التنقل بين التبويبات الخمسة أو تشغيل الأغاني من الرئيسية عبر التحميل الكسول للتبويبات وتأجيل كتابة الكاش وقائمة الانتظار لما بعد انتهاء الحركة.",
-  "notesEn": "Eliminate tab-switch and Home playTrack lag via lazy tab mounting, single-render LiquidTabBar, deferred persist JSON.stringify, and post-interaction queue/snapshot updates.",
+  "label": "3.0.0-beta.235",
+  "notesAr": "تسريع استجابة الأزرار الرئيسية الخمسة عبر تحويل شريط التبويب إلى Pressable مع استجابة لمس فورية، رفع حد السحب إلى 12px، تثبيت labels بـ useMemo، والتهيئة المسبقة للتبويبات في الخلفية.",
+  "notesEn": "Instant touch response on the 5 main tab buttons via Pressable press-in spring, 12px PanResponder drag threshold, memoized tabLabels, and background tab pre-warming.",
   "releaseNotesAr": [
-    "تحميل كسول للتبويبات غير المفتوحة مع إبقائها محفوظة بعد أول زيارة وترحيل تنظيف التمرير والحالة لما بعد انتهاء حركة السبرينغ.",
-    "إزالة إعادة الرسم المزدوجة في LiquidTabBar عند الضغط على أي تبويب.",
-    "ترحيل JSON.stringify وكتابة FastKV/NativeStorage في persist وملخص البداية وتحديث قائمة الانتظار في playTrack لما بعد انتهاء التفاعل."
+    "استبدال TouchableOpacity بـ Pressable في LiquidTabBar مع تصغير فوري عند اللمس (onPressIn) ورفع حد السحب إلى 12px لمنع سرقة النقرات.",
+    "تثبيت كائن tabLabels بـ useMemo في App.tsx لتفعيل React.memo على LiquidTabBar.",
+    "تهيئة التبويبات غير المفتوحة في الخلفية بعد التشغيل لتفادي أي تأخير في أول ضغطة."
   ],
   "releaseNotesEn": [
-    "Lazy-mount unvisited tabs while keeping visited tabs alive, and defer tab scroll/state cleanup to InteractionManager.runAfterInteractions.",
-    "Eliminate redundant optimisticTab re-renders in LiquidTabBar on tap.",
-    "Defer JSON.stringify/FastKV/NativeStorage in persist, startup snapshots, and playTrack queue state sync until after interactions complete."
+    "Replace TouchableOpacity with Pressable in LiquidTabBar for 0ms onPressIn spring feedback and raise PanResponder threshold to 12px.",
+    "Memoize tabLabels in App.tsx so React.memo on LiquidTabBar is preserved.",
+    "Pre-warm unvisited tabs in background after boot hydration for zero first-tap mount lag."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/fdfa641bf0c9aaddec32e51e94f77cc2065e64af/ota/v3/main.jsbundle",
-  "sha256": "16d315fdbd735d6c1eaf1600d338a8c8850e65ee5558347ea122b06e274fa533",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d29d1ce94b12ec07272b27a310f5d535f9e21965/ota/v3/main.jsbundle",
+  "sha256": "f364d6f4077b135d4e245ea62f4cb05cdce8957f75a4abbcd06831b1478b180f",
   "mandatory": false,
-  "publishedAt": "2027-01-01T15:00:33Z"
+  "publishedAt": "2027-01-01T15:16:23Z"
 }
