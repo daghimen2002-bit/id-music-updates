@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 257,
+  "otaVersion": 258,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.257",
-  "notesAr": "إصلاح تشغيل أغاني يوتيوب ميوزك ويوتيوب في الخلفية: تجهيز الكاش المؤقت M4A وبث HLS الصوتي بصمت أثناء التشغيل داخل التطبيق والانتقال التلقائي إلى NativeAudio فور الخروج من التطبيق.",
-  "notesEn": "Fix YouTube Music & YouTube background playback: pre-cache temp M4A / HLS audio stream silently while playing in-app and hand off seamlessly to NativeAudio upon exiting the app.",
+  "label": "3.0.0-beta.258",
+  "notesAr": "تحويل فوري إلى NativeAudio مع اهتزاز خفيف بمجرد جاهزية صوت يوتيوب ميوزك داخل التطبيق لضمان استمرار التشغيل في الخلفية وشاشة القفل بنسبة 100%.",
+  "notesEn": "Immediate foreground handoff to NativeAudio with light haptic feedback as soon as YouTube Music audio is ready, guaranteeing 100% background and lock-screen playback.",
   "releaseNotesAr": [
-    "تشغيل فوري داخل التطبيق عبر مشغّل يوتيوب ميوزك مع تجهيز الكاش المؤقت أو بث HLS الصوتي بصمت في الخلفية.",
-    "انتقال تلقائي إلى NativeAudio فور خروجك من التطبيق لتستمر الأغنية في الخلفية وشاشة القفل."
+    "انتقال فوري إلى NativeAudio مع اهتزاز خفيف فور جاهزية ملف M4A أو بث HLS الصوتي وأنت داخل التطبيق.",
+    "ضمان استمرار الصوت في الخلفية وشاشة القفل فور الخروج من التطبيق."
   ],
   "releaseNotesEn": [
-    "Instant in-app playback with silent background M4A temp-cache / IOS HLS audio pre-resolution.",
-    "Automatic AppState handoff to NativeAudio on app exit for uninterrupted background & lock-screen playback."
+    "Immediate handoff to NativeAudio with light haptic feedback once M4A cache or HLS audio is ready in-app.",
+    "Guaranteed background and lock-screen playback upon exiting the app."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cb24e4fee3e03e7dd64af533dc3095dc42e8dcb1/ota/v3/main.jsbundle",
-  "sha256": "30ee033cc009115eed320ce58092a4c16accf0819fbc267915bf54d577e39e14",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/177ae24de46beedaf02ff27682e25dd324e1632d/ota/v3/main.jsbundle",
+  "sha256": "4788c94de5a93aa7c74629f1b408d703629e599f1fc227bc0b581a10be86b352",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:33:30Z"
+  "publishedAt": "2027-01-01T22:40:15Z"
 }
