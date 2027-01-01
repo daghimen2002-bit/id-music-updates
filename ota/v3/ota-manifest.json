@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 233,
+  "otaVersion": 234,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.233",
-  "notesAr": "ترقية فيزياء الحركة والانتقالات لتطابق Apple Music و iOS الأصلي (60/120 إطار/ثانية) في التنقل بين الشاشات وشريط التبويب والمشغّل المصغّر.",
-  "notesEn": "Apple Music / native iOS spring physics & 60/120fps transitions across screen push/pop, tab bar, NowPlaying sheet, and interactive press feedback.",
+  "label": "3.0.0-beta.234",
+  "notesAr": "إزالة التقطيع والتعليق عند التنقل بين التبويبات الخمسة أو تشغيل الأغاني من الرئيسية عبر التحميل الكسول للتبويبات وتأجيل كتابة الكاش وقائمة الانتظار لما بعد انتهاء الحركة.",
+  "notesEn": "Eliminate tab-switch and Home playTrack lag via lazy tab mounting, single-render LiquidTabBar, deferred persist JSON.stringify, and post-interaction queue/snapshot updates.",
   "releaseNotesAr": [
-    "إضافة إعدادات فيزياء iOS المركزية (IOS_SCREEN_SPRING و IOS_SHEET_SPRING و IOS_PILL_SPRING و IOS_PRESS_SPRING).",
-    "ترقية انتقالات الدفع/السحب في المكتبة مع إزاحة Parallax وتعتيم ناعم وسحب تفاعلي من الحافة.",
-    "تزامن تلاشي الخلفية ومقياس السحب المطاطي في NowPlayingModal وتأثير الضغط اللمسي على الصفوف والبطاقات."
+    "تحميل كسول للتبويبات غير المفتوحة مع إبقائها محفوظة بعد أول زيارة وترحيل تنظيف التمرير والحالة لما بعد انتهاء حركة السبرينغ.",
+    "إزالة إعادة الرسم المزدوجة في LiquidTabBar عند الضغط على أي تبويب.",
+    "ترحيل JSON.stringify وكتابة FastKV/NativeStorage في persist وملخص البداية وتحديث قائمة الانتظار في playTrack لما بعد انتهاء التفاعل."
   ],
   "releaseNotesEn": [
-    "Add centralized iOS spring presets (IOS_SCREEN_SPRING, IOS_SHEET_SPRING, IOS_PILL_SPRING, IOS_PRESS_SPRING).",
-    "Upgrade Library push/pop transitions with parallax shift, soft dimming overlay, and interactive edge swipe-back.",
-    "Synchronize NowPlayingModal backdrop fade and rubber-band scale, smooth tab pill glide, 16ms scroll throttling, and 0.965-0.97 tactile press feedback."
+    "Lazy-mount unvisited tabs while keeping visited tabs alive, and defer tab scroll/state cleanup to InteractionManager.runAfterInteractions.",
+    "Eliminate redundant optimisticTab re-renders in LiquidTabBar on tap.",
+    "Defer JSON.stringify/FastKV/NativeStorage in persist, startup snapshots, and playTrack queue state sync until after interactions complete."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/44c54ca3ce6715b39891548ac3362641b48994c9/ota/v3/main.jsbundle",
-  "sha256": "e1b81fa147bd5396ff71da475a97567e3faa91df2eedd6c992a051e8c2d3aee2",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/fdfa641bf0c9aaddec32e51e94f77cc2065e64af/ota/v3/main.jsbundle",
+  "sha256": "16d315fdbd735d6c1eaf1600d338a8c8850e65ee5558347ea122b06e274fa533",
   "mandatory": false,
-  "publishedAt": "2027-01-01T14:50:08Z"
+  "publishedAt": "2027-01-01T15:00:33Z"
 }
