@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 242,
+  "otaVersion": 243,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.242",
-  "notesAr": "إرجاع تشغيل يوتيوب لوضع WKWebView المستقر (حل مشكلة Buffering) مع الإبقاء على تشغيل الفيديوهات المحمّلة في الخلفية.",
-  "notesEn": "Restore stable YouTube WKWebView playback (fixes Buffering stuck on googlevideo URLs without headers) while keeping downloaded video background audio fix.",
+  "label": "3.0.0-beta.243",
+  "notesAr": "تشغيل أغاني يوتيوب ويوتيوب ميوزك في الخلفية وشاشة القفل عبر كاش M4A مؤقت فائق السرعة (مع تنظيف تلقائي ورجوع لـ WKWebView للمقاطع الطويلة).",
+  "notesEn": "Background & Lock Screen playback for YouTube / YouTube Music via fast temp M4A cache (1.5MB chunked, 12-file LRU cleanup, WKWebView fallback for long/blocked tracks).",
   "releaseNotesAr": [
-    "إرجاع مسار تشغيل يوتيوب إلى نقطة العودة (YouTubePlayerModal) حتى لا يعلق على Buffering.",
-    "الإبقاء على تحسين استمرار صوت الفيديوهات المحمّلة في الخلفية."
+    "تحميل مؤقت فائق السرعة للصوت فقط (M4A) بالـ User-Agent الصحيح (~1 ثانية للأغنية) وتشغيله محلياً عبر NativeAudio في الخلفية وشاشة القفل.",
+    "حفظ بحد أقصى 12 ملفاً مؤقتاً (LRU) بدون تلويث تبويب التنزيلات، مع الرجوع التلقائي لـ WKWebView للمقاطع الأطول من 15 دقيقة."
   ],
   "releaseNotesEn": [
-    "Revert YouTube direct-AVPlayer stream experiment back to restore-point-ota240 so YouTube tracks never hang on Buffering.",
-    "Keep LocalVideoPlayerOverlay background audio playback fix."
+    "Fast 1.5MB chunked temp M4A audio caching with proper User-Agent headers (~1s per song) for native AVPlayer background, Lock Screen, lyrics & haptics.",
+    "Automatic 12-file LRU cleanup without polluting Library/Downloads, plus automatic WKWebView fallback for >15min or >24MB tracks."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/73f7c18152852f1cb0b1991ba842a700afb61d8b/ota/v3/main.jsbundle",
-  "sha256": "77d295ce224864712a23721c30cf224b4451044d20da077ede0185b7de3df845",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/de1b6a9dfd22409bddf56e34b325f8845ae55883/ota/v3/main.jsbundle",
+  "sha256": "795ee4b1528d7646c52afb2b0c9ed1f12044316f0ff77aa0d93bf73b5ce21c62",
   "mandatory": false,
-  "publishedAt": "2027-01-01T16:55:10Z"
+  "publishedAt": "2027-01-01T17:00:29Z"
 }
