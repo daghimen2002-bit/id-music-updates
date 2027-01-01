@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 227,
+  "otaVersion": 228,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.227",
-  "notesAr": "مزامنة سلسة: الرجوع الصامت للمزامنة المحلية عند رفض يوتيوب (403) بدون شريط خطأ، وتشديد دقة الطوابع الزمنية.",
-  "notesEn": "Seamless sync: silent fallback to on-device local sync when Gemini rejects the YouTube URL (403/404/400), with no error banner, plus tighter timestamp precision prompt.",
+  "label": "3.0.0-beta.228",
+  "notesAr": "تحسينات الأداء: تقليل إعادة رسم أسطر الكلمات، إيقاف حركات الخلفية عند الإيقاف المؤقت، وحركات سلسة بأسلوب Apple Music.",
+  "notesEn": "Performance: memoized lyric rows, gated ambient loops, smoother auto-scroll, plus Apple Music-style native-driver springs for artwork, active lyric and transport buttons.",
   "releaseNotesAr": [
-    "رجوع صامت إلى المزامنة المحلية عند رفض Gemini لرابط يوتيوب.",
-    "إظهار الخطأ فقط إذا فشل المساران.",
-    "تشديد دقة الطوابع الزمنية (0.01 ثانية) والترتيب الزمني."
+    "صفوف الكلمات لا تُعاد رسمها إلا عند تغيّر حالتها.",
+    "إيقاف حركة الخلفية عند الإيقاف المؤقت أو الإغلاق.",
+    "نبضات زنبركية للغلاف والسطر النشط وأزرار التحكم."
   ],
   "releaseNotesEn": [
-    "Silently fall back to local sync when Gemini rejects the YouTube URL.",
-    "Show an error only if both paths fail.",
-    "Tighter 0.01s timestamp precision and chronological ordering in the alignment prompt."
+    "Lyric rows re-render only when their own state changes; 80ms throttled glow tick.",
+    "Ambient background loops run only while visible and playing.",
+    "Native-driver springs for artwork, active lyric line and transport button presses."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a2a7e197d4b77193a1ba643ebc45b82dfc36cd42/ota/v3/main.jsbundle",
-  "sha256": "f02965168c16204c59c047682eaaae12bf740bb411356df1d10c8d8a72851beb",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/21fb6e9112ec753bb7a1dd043f2b339a2e985f62/ota/v3/main.jsbundle",
+  "sha256": "077fb7d245b9b776d68a1163bfcae4497fba74458cca4af04c18ba1151b6a9c1",
   "mandatory": false,
-  "publishedAt": "2027-01-01T11:02:40Z"
+  "publishedAt": "2027-01-01T11:21:01Z"
 }
