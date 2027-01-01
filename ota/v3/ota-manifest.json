@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 229,
+  "otaVersion": 230,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.229",
-  "notesAr": "مزامنة محلية أسرع وأدق كلمة بكلمة: طلب واحد للأغاني حتى 8 دقائق، وأجزاء 300 ثانية بالتوازي للأطول، مع الحفاظ على كل الأسطر وعدم الكتابة فوق الكلمات المحفوظة عند الفشل.",
-  "notesEn": "Faster, word-level Local Sync: single request for tracks up to 8 min, 300s x3 parallel chunks for longer ones, every original lyric line preserved (missed lines interpolated), and previous lyrics untouched when coverage is under 60% or sync fails.",
+  "label": "3.0.0-beta.230",
+  "notesAr": "مزامنة محلية فائقة السرعة عبر Gemini Files API: رفع ثنائي مباشر بدون Base64 أو تقطيع، واستجابة مضغوطة لطوابع بداية الكلمات فقط.",
+  "notesEn": "Fast Local Sync via Gemini Files API: direct binary audio upload without Base64 inflation or chunking, plus compact word-start-only alignment.",
   "releaseNotesAr": [
-    "طلب واحد لكامل الأغنية (حتى 8 دقائق / 15MB) بدون تقطيع.",
-    "طوابع زمنية لكل كلمة بصيغة Enhanced LRC مع الحفاظ على النص والتشكيل الأصلي.",
-    "لا حفظ إذا كانت المطابقة أقل من 60%، فتبقى الكلمات السابقة كما هي."
+    "استبدال رفع Base64 والتقطيع البطيء برفع ثنائي مباشر عبر Gemini Files API.",
+    "استجابة JSON مضغوطة لطوابع بداية كل كلمة فقط مع مهلة 45 ثانية.",
+    "الحفاظ على جميع ضمانات OTA #229: النص الأصلي والتشكيل وعدم الكتابة فوق الكلمات المحفوظة عند الفشل."
   ],
   "releaseNotesEn": [
-    "Single-request sync for whole tracks (<=8 min, <15MB), no slicing.",
-    "Per-word timestamps as Enhanced LRC built from the original lyrics text and diacritics.",
-    "No save when under 60% of lines match, so existing synced lyrics stay untouched."
+    "Replaced Base64 inline upload and chunking with direct binary upload via Gemini Files API.",
+    "Compact word-start-only JSON alignment with 45s timeout and automatic file cleanup.",
+    "Preserved all OTA #229 safety guarantees: original text/diacritics, monotonic times, and >=60% non-destructive gate."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/421e967b899810db1922ad91419ad0f155668ae0/ota/v3/main.jsbundle",
-  "sha256": "d4aa982185b0e0fa683108d68e1c47413f036e165925c65388172f160aa87310",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8b5a3f05c428972b4be7d41e25f69756aeac792d/ota/v3/main.jsbundle",
+  "sha256": "0f082804e5d41ecf0db7aeaeae1e1da51760b113d34985249af1c161ae5579f9",
   "mandatory": false,
-  "publishedAt": "2027-01-01T11:45:48Z"
+  "publishedAt": "2027-01-01T13:23:09Z"
 }
