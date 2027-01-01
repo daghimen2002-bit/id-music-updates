@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 225,
+  "otaVersion": 226,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.225",
-  "notesAr": "مزامنة الكلمات مباشرة عبر رابط يوتيوب بالذكاء الاصطناعي بدون قص أو رفع صوت من الجهاز، مع العمل في الخلفية والرجوع التلقائي للمزامنة المحلية عند الحاجة.",
-  "notesEn": "Direct YouTube-URL Gemini lyrics sync (<5KB JSON, zero audio slicing/upload) with 300s chunks, 3x parallelism, background continuity, and seamless local audio fallback.",
+  "label": "3.0.0-beta.226",
+  "notesAr": "إصلاح اكتشاف معرّف يوتيوب للمقاطع المحمّلة، تبسيط طلب Gemini YouTube بدون responseSchema، وعرض حالة واضحة (Syncing YouTube / Local) بدون رجوع صامت.",
+  "notesEn": "Recover YouTube IDs on downloaded tracks, simplify Gemini YouTube REST payload, show explicit YouTube vs Local sync progress, and surface Gemini errors directly without silent local fallback.",
   "releaseNotesAr": [
-    "مزامنة الكلمات مباشرة عبر رابط يوتيوب باستخدام Gemini 2.5 Flash بدون قص أو ترميز أو رفع صوت من الهاتف.",
-    "تقسيم المقاطع الطويلة (> 6 دقائق) إلى نوافذ 5 دقائق بتشغيل 3 طلبات متوازية وتحديث تدريجي من موضع التشغيل الحالي.",
-    "عدم إيقاف طلبات مزامنة يوتيوب عند تشغيل الصوت في الخلفية، مع مهلة 45 ثانية ورجوع تلقائي للمزامنة المحلية للملفات الخاصة أو المحلية."
+    "استرجاع معرّف يوتيوب تلقائياً للمقاطع المحمّلة (offline-<id> ومكتبة التطبيق وسجل الكلمات) ومنع فقدانه عند الدمج.",
+    "تنظيف طلب Gemini YouTube REST ليرسل fileData وvideoMetadata بإزاحات ثوانٍ صحيحة بدون mimeType أو responseSchema.",
+    "عرض Syncing YouTube (X/Y) أو Syncing Local (X/Y) بوضوح وإظهار أي خطأ من Gemini مباشرة بدون الرجوع الصامت للمزامنة المحلية."
   ],
   "releaseNotesEn": [
-    "Direct YouTube-URL Gemini lyrics sync via native fileData URI (<5KB JSON payload, zero local audio slicing or upload).",
-    "Split long tracks (>6 min) into 300s windows starting at current playback position with 3x parallel requests and progressive updates.",
-    "Keep YouTube sync active during background audio playback with strict 45s timeout and seamless on-device audio fallback."
+    "Recover YouTube IDs for downloaded tracks across track IDs (offline-<id>), resolveTrack pool recovery, and persisted FastKV metadata.",
+    "Use clean Gemini v1beta fileData + integer-second videoMetadata payload with thinkingBudget: 0 and no mimeType or responseSchema.",
+    "Display explicit Syncing YouTube (X/Y) vs Syncing Local (X/Y) status text and surface Gemini errors directly without silently falling back to the 45-chunk local slicer."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a0a746042afef7f0248afa82a49d5eb0616a420f/ota/v3/main.jsbundle",
-  "sha256": "17bf172f932a2b9573a2791c5cc9147e9970db84d7effb5ecb09b54c8f1b0eb9",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c13b81ed0954b61ad0a1bb99ec115c186a2ab818/ota/v3/main.jsbundle",
+  "sha256": "cb4a4514d10e5a21034c3aa1470755a66c79b82a54b9299f6ce63ca2bb85c7f7",
   "mandatory": false,
-  "publishedAt": "2027-01-01T09:51:15Z"
+  "publishedAt": "2027-01-01T10:09:05Z"
 }
