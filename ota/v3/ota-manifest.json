@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 217,
+  "otaVersion": 218,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.217",
-  "notesAr": "إظهار تنبيه وزر إعادة ربط Google Drive عند انتهاء الجلسة (ساعة واحدة)، وزر مزامنة فوري في الإعدادات، مع فحص جميع القوائم المزامنة للكلمات.",
-  "notesEn": "Surface Google Drive session expiry/reconnect + manual sync icon in Settings, and cross-match all catalog/synced entries for lyrics.",
+  "label": "3.0.0-beta.218",
+  "notesAr": "إصلاح زر التحميل ليفتح المتصفح الداخلي الحقيقي ويحفظ في التنزيلات، وإزالة الإزاحة والبهتان عن واجهة التنزيل، وتسريع التبديل بين تبويبات المكتبة.",
+  "notesEn": "Open internal WKWebView downloader from synced track downloads to save to Offline Downloads, fix shifted/faded Download UI, and eliminate Library tab switching lag.",
   "releaseNotesAr": [
-    "إظهار زر مزامنة فوري وتنبيه إعادة ربط Google Drive في الإعدادات عند انتهاء الجلسة مع تفعيل ألوان الطابع والكلمات المزامنة.",
-    "فحص جميع معرّفات الكتالوج والقوائم المتزامنة لكل أغنية محلية لضمان ظهور الكلمات على الآيباد."
+    "تشغيل المتصفح الداخلي الحقيقي للتحميل عند الضغط على تنزيل من الأغاني المتزامنة لحفظ الملفات مباشرة في التنزيلات.",
+    "إصلاح إزاحة وبهتان واجهة التنزيل وإزالة التهنيج عند التبديل بين تبويبات المكتبة."
   ],
   "releaseNotesEn": [
-    "Added instant Sync icon and conditional Reconnect Google Drive prompt in Settings when the 1-hour Drive token expires.",
-    "Matched all catalog entries and synced pools per local track so cross-device lyrics resolve reliably on iPad."
+    "Synced-track Download now opens the built-in WKWebView downloader so downloaded files save directly into Offline Downloads.",
+    "Fixed the shifted/faded Download tab layout and eliminated lag/freezes when switching Library category pills."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ab5a332c3b61752d050b7e513efe56739bd833eb/ota/v3/main.jsbundle",
-  "sha256": "e300fc47088a84743e2c54eace901c975f9202ac7af01fea8c41cb7ef078a8d7",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/caf3126f7a735b33993844eb8978dbf0bae616fe/ota/v3/main.jsbundle",
+  "sha256": "ae1fc75c13ad6940cc543d27812a3f8957122221d53df4605658fa9beb86eade",
   "mandatory": false,
-  "publishedAt": "2027-01-01T00:02:00Z"
+  "publishedAt": "2027-01-01T00:24:00Z"
 }
