@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 219,
+  "otaVersion": 220,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.219",
-  "notesAr": "إزالة Google Drive والاعتماد على مزامنة حساب Google المباشرة فقط، وتحسين سلاسة التمرير والتنقل بين التبويبات، وإصلاح أخطاء المنطق والكود المهمل.",
-  "notesEn": "Direct Google Account Cloud Sync (removed Google Drive), smoother 60/120fps scrolling & spring tab transitions, isolated sleep timer & FastKV persistence, and logic/dead-code cleanup.",
+  "label": "3.0.0-beta.220",
+  "notesAr": "تسجيل دخول مباشر عبر Google من المتصفح الخارجي بدون رمز تحقق، مع خادم مزامنة جديد على Cloud Run.",
+  "notesEn": "Direct zero-code Google Sign-In via external browser and new Cloud Run + Firestore sync backend.",
   "releaseNotesAr": [
-    "إزالة Google Drive بالكامل واستبداله بمزامنة حساب Google المباشرة مع مزامنة الحذف والعناصر المخفية.",
-    "تحسين الأداء وإزالة التهنيج عبر عزل التبويبات ومؤقت النوم وتخزين الكلمات المخصصة بشكل منفصل.",
-    "إصلاح إغلاق playTrack القديم وتنظيف المؤقتات والكود المهمل."
+    "تسجيل دخول مباشر عبر Google بدون رمز مكون من 6 أرقام.",
+    "تحديث خدمة المزامنة السحابية على Cloud Run و Firestore."
   ],
   "releaseNotesEn": [
-    "Removed Google Drive completely and switched to direct Google Account Cloud Sync with full parity for deletions and hidden Home items.",
-    "Eliminated UI lag with memoized tab panes, isolated sleep timer ticks, immediate FastKV writes (split customLyrics), native-driver scroll events, and Apple Music spring physics.",
-    "Fixed stale isTrackDownloaded closure in playTrack, added unmount cleanup for search, and removed dead Face ID / renderTile code."
+    "Direct zero-code Google Sign-In via external browser (idmusic://drive-auth).",
+    "New lightweight Cloud Run + Firestore sync backend (no Google Drive scopes)."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4dae51ae1d3e77c2245a6fc8452efc64aec1a172/ota/v3/main.jsbundle",
-  "sha256": "fda2bed9fd2d33dfcd94d1057a83a81019aac1db1588d7651a71560a02abe807",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/57ee0d407e5db0ff960a7c913e8bd9bb49e7c20a/ota/v3/main.jsbundle",
+  "sha256": "1daa43990f66f123df92710a1aeac7ea693d34847b450b25b47c7a9143d1aff4",
   "mandatory": false,
-  "publishedAt": "2027-01-01T04:59:30Z"
+  "publishedAt": "2027-01-01T05:23:08Z"
 }
