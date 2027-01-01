@@ -1,18 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 232,
+  "otaVersion": 233,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.232",
-  "notesAr": "إصلاح ظهور الكلمات للمقاطع المحمّلة من يوتيوب (offline-<id>) عبر استرجاع معرّف يوتيوب ومطابقة ذاكرة الكلمات المخزنة.",
-  "notesEn": "Fix missing lyrics on downloaded YouTube tracks (offline-<id>) by recovering youtubeVideoId in getLyricsCacheKeys & fetchSyncedLyrics.",
+  "label": "3.0.0-beta.233",
+  "notesAr": "ترقية فيزياء الحركة والانتقالات لتطابق Apple Music و iOS الأصلي (60/120 إطار/ثانية) في التنقل بين الشاشات وشريط التبويب والمشغّل المصغّر.",
+  "notesEn": "Apple Music / native iOS spring physics & 60/120fps transitions across screen push/pop, tab bar, NowPlaying sheet, and interactive press feedback.",
   "releaseNotesAr": [
-    "استرجاع معرّف يوتيوب من offline-<id> في getLyricsCacheKeys و fetchSyncedLyrics للوصول الفوري للكلمات المخزنة."
+    "إضافة إعدادات فيزياء iOS المركزية (IOS_SCREEN_SPRING و IOS_SHEET_SPRING و IOS_PILL_SPRING و IOS_PRESS_SPRING).",
+    "ترقية انتقالات الدفع/السحب في المكتبة مع إزاحة Parallax وتعتيم ناعم وسحب تفاعلي من الحافة.",
+    "تزامن تلاشي الخلفية ومقياس السحب المطاطي في NowPlayingModal وتأثير الضغط اللمسي على الصفوف والبطاقات."
   ],
   "releaseNotesEn": [
-    "Recover youtubeVideoId from offline-<id> in getLyricsCacheKeys and fetchSyncedLyrics so downloaded tracks hit the online lyrics cache and YouTube/Gemini fetchers."
+    "Add centralized iOS spring presets (IOS_SCREEN_SPRING, IOS_SHEET_SPRING, IOS_PILL_SPRING, IOS_PRESS_SPRING).",
+    "Upgrade Library push/pop transitions with parallax shift, soft dimming overlay, and interactive edge swipe-back.",
+    "Synchronize NowPlayingModal backdrop fade and rubber-band scale, smooth tab pill glide, 16ms scroll throttling, and 0.965-0.97 tactile press feedback."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/00c1e98e788fbc74f2f412c203de4168155a98af/ota/v3/main.jsbundle",
-  "sha256": "fb2c833f40a17705b9ddc67f9b73f260556f37896840c724b75f73cfeba04738",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/44c54ca3ce6715b39891548ac3362641b48994c9/ota/v3/main.jsbundle",
+  "sha256": "e1b81fa147bd5396ff71da475a97567e3faa91df2eedd6c992a051e8c2d3aee2",
   "mandatory": false,
-  "publishedAt": "2027-01-01T13:42:37Z"
+  "publishedAt": "2027-01-01T14:50:08Z"
 }
