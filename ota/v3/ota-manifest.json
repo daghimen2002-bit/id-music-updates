@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 223,
+  "otaVersion": 224,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.223",
-  "notesAr": "إصلاح تعليق مزامنة Gemini وتسريعها وإزالة تقطيع واجهة المشغل وحركات الكلمات.",
-  "notesEn": "Fix Gemini vocal sync hang (120s chunks, 30s timeout, visible errors) and eliminate UI lag in NowPlayingModal with isolated progress ticks and native-driver transitions.",
+  "label": "3.0.0-beta.224",
+  "notesAr": "إصلاح عاجل لظهور شاشة الكلمات فارغة على iOS.",
+  "notesEn": "Hotfix for blank Lyrics panel on iOS by driving panel transition after mount and removing removeClippedSubviews.",
   "releaseNotesAr": [
-    "تقسيم مزامنة Gemini إلى مقاطع دقيقتين (120 ثانية) مع 2 طلب بالتوازي ومهلة 30 ثانية وإظهار أي خطأ بوضوح.",
-    "عزل شريط التقدم والسطر النشط للكلمات لمنع إعادة رسم شاشة المشغل بالكامل أثناء التشغيل.",
-    "اعتماد FlatList للكلمات المتزامنة وانتقالات useNativeDriver لتجربة 60/120 إطاراً في الثانية."
+    "إصلاح مشكلة توقف شفافية شاشة الكلمات عند 0 أثناء الانتقال في React 18.",
+    "إزالة removeClippedSubviews من قائمة الكلمات لضمان ظهور السطور والشريط العلوي دائماً."
   ],
   "releaseNotesEn": [
-    "Use lightweight 120s (2m) chunks with 3s overlap, concurrency 2, strict 30s AbortController timeout, and explicit Sync error messages.",
-    "Isolate playback progress ticks into PlayerScrubber and ActiveLyricRow so NowPlayingModal never re-renders every tick.",
-    "Switch synced lyrics to FlatList (initialNumToRender=15, windowSize=5, removeClippedSubviews) with native-driver panel and swipe animations."
+    "Fix Lyrics panel stuck at opacity 0 caused by triggering Animated.spring inside a React 18 setState updater.",
+    "Remove removeClippedSubviews from SyncedLyricsList FlatList and set explicit flex: 1 / width: 100% on panel containers."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f42d0472d06b0aed151c68a3bfe99d41ac61f19b/ota/v3/main.jsbundle",
-  "sha256": "baeb63276e6709e10ea6527a744a71c130dd3c49eb2dbf6829fdd8401c072e7e",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/06da16f8ea830996d040e428ba17dbea89bc60a9/ota/v3/main.jsbundle",
+  "sha256": "ae3647cb19564b20320cc322891a9573051f10714f9322b6734d3ded725ff793",
   "mandatory": false,
-  "publishedAt": "2027-01-01T08:47:25Z"
+  "publishedAt": "2027-01-01T08:53:12Z"
 }
