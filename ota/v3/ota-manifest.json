@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 218,
+  "otaVersion": 219,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.218",
-  "notesAr": "إصلاح زر التحميل ليفتح المتصفح الداخلي الحقيقي ويحفظ في التنزيلات، وإزالة الإزاحة والبهتان عن واجهة التنزيل، وتسريع التبديل بين تبويبات المكتبة.",
-  "notesEn": "Open internal WKWebView downloader from synced track downloads to save to Offline Downloads, fix shifted/faded Download UI, and eliminate Library tab switching lag.",
+  "label": "3.0.0-beta.219",
+  "notesAr": "إزالة Google Drive والاعتماد على مزامنة حساب Google المباشرة فقط، وتحسين سلاسة التمرير والتنقل بين التبويبات، وإصلاح أخطاء المنطق والكود المهمل.",
+  "notesEn": "Direct Google Account Cloud Sync (removed Google Drive), smoother 60/120fps scrolling & spring tab transitions, isolated sleep timer & FastKV persistence, and logic/dead-code cleanup.",
   "releaseNotesAr": [
-    "تشغيل المتصفح الداخلي الحقيقي للتحميل عند الضغط على تنزيل من الأغاني المتزامنة لحفظ الملفات مباشرة في التنزيلات.",
-    "إصلاح إزاحة وبهتان واجهة التنزيل وإزالة التهنيج عند التبديل بين تبويبات المكتبة."
+    "إزالة Google Drive بالكامل واستبداله بمزامنة حساب Google المباشرة مع مزامنة الحذف والعناصر المخفية.",
+    "تحسين الأداء وإزالة التهنيج عبر عزل التبويبات ومؤقت النوم وتخزين الكلمات المخصصة بشكل منفصل.",
+    "إصلاح إغلاق playTrack القديم وتنظيف المؤقتات والكود المهمل."
   ],
   "releaseNotesEn": [
-    "Synced-track Download now opens the built-in WKWebView downloader so downloaded files save directly into Offline Downloads.",
-    "Fixed the shifted/faded Download tab layout and eliminated lag/freezes when switching Library category pills."
+    "Removed Google Drive completely and switched to direct Google Account Cloud Sync with full parity for deletions and hidden Home items.",
+    "Eliminated UI lag with memoized tab panes, isolated sleep timer ticks, immediate FastKV writes (split customLyrics), native-driver scroll events, and Apple Music spring physics.",
+    "Fixed stale isTrackDownloaded closure in playTrack, added unmount cleanup for search, and removed dead Face ID / renderTile code."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/caf3126f7a735b33993844eb8978dbf0bae616fe/ota/v3/main.jsbundle",
-  "sha256": "ae1fc75c13ad6940cc543d27812a3f8957122221d53df4605658fa9beb86eade",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4dae51ae1d3e77c2245a6fc8452efc64aec1a172/ota/v3/main.jsbundle",
+  "sha256": "fda2bed9fd2d33dfcd94d1057a83a81019aac1db1588d7651a71560a02abe807",
   "mandatory": false,
-  "publishedAt": "2027-01-01T00:24:00Z"
+  "publishedAt": "2027-01-01T04:59:30Z"
 }
