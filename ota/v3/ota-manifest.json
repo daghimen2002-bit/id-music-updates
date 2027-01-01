@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 262,
+  "otaVersion": 263,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.262",
-  "notesAr": "إصلاح نهائي لخطأ HTTP 504 في المزامنة التلقائية (scheduleCloudPush) عبر توجيهها إلى Google Drive مباشرة، وتلوين سهم المزامنة باللون الأخضر عند النجاح.",
-  "notesEn": "Fix remaining Sync HTTP 504 by routing scheduleCloudPush through Google Drive directly, and color the sync arrow green on success.",
+  "label": "3.0.0-beta.263",
+  "notesAr": "إزالة المزامنة والحساب بالكامل من الإعدادات، وإصلاح عرض الأغلفة الخارجية على الآيباد، وإضافة زر حذف الكلمات.",
+  "notesEn": "Remove Cloud Sync & Account section completely from Settings, fix external artwork fallback on iPad, and add Delete Lyrics button.",
   "releaseNotesAr": [
-    "توجيه المزامنة التلقائية في الخلفية (scheduleCloudPush) إلى Google Drive مباشرة بدون المرور بسيرفر Cloud Run.",
-    "تلوين سهم المزامنة باللون الأخضر عند نجاح المزامنة."
+    "إيقاف المزامنة نهائياً وإزالة قسم الحساب والمزامنة من الإعدادات بالكامل.",
+    "إصلاح عدم ظهور بعض الأغلفة على الآيباد بالرجوع التلقائي للرابط الخارجي عند تعذر المسار المحلي.",
+    "إضافة زر «حذف الكلمات» في شريط الكلمات داخل مشغّل الأغاني."
   ],
   "releaseNotesEn": [
-    "Route background scheduleCloudPush directly through Google Drive APIs without calling Cloud Run.",
-    "Color the sync arrow icon green when sync succeeds."
+    "Completely disable Cloud Sync and remove the Account/Sync section from Settings.",
+    "Fix missing covers on iPad by falling back to remote artwork URLs when local file:// paths are unavailable.",
+    "Add Delete Lyrics button in NowPlayingModal lyrics toolbar."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f62ff5660982b320992613d0b8b5617522adc9eb/ota/v3/main.jsbundle",
-  "sha256": "a82425ea3e0a9329783245dce55197fc329bda78c3052f95bc0e1f657d01673f",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ba0301912cda0008a9a846714f8fb98fe21278db/ota/v3/main.jsbundle",
+  "sha256": "cfc92de72c29c61cea125670a91585b4f7c6898f9eb9d33a6bd6200d9ae20bff",
   "mandatory": false,
-  "publishedAt": "2027-01-01T23:06:50Z"
+  "publishedAt": "2027-01-01T23:22:58Z"
 }
