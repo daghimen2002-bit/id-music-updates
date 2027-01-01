@@ -1,18 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 244,
+  "otaVersion": 245,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.244",
-  "notesAr": "رفع مهلة جلب صيغ الكاش المؤقت لأغاني يوتيوب إلى 8.5 ثوانٍ حتى تشتغل في الخلفية عبر NativeAudio بدلاً من الرجوع المبكر إلى WKWebView.",
-  "notesEn": "Raise cacheYouTubeAudioTemp format resolution timeout to 8.5s so YouTube tracks cache cleanly and play in the background via NativeAudio instead of falling back early to WKWebView.",
+  "label": "3.0.0-beta.245",
+  "notesAr": "إصلاح السبب الجذري لتوقف أغاني يوتيوب في الخلفية: الحفاظ على مسار الكاش المؤقت (yt_tmp_) داخل resolveTrack وتمرير resolvedTempLocalPath مع تجربة جميع عملاء يوتيوب تلقائياً (IOS ثم ANDROID_VR ثم ANDROID).",
+  "notesEn": "Fix root cause of YouTube background playback stopping: preserve session yt_tmp_ audio cache path in resolveTrack, pass resolvedTempLocalPath, and add multi-client fallback (IOS -> ANDROID_VR -> ANDROID).",
   "releaseNotesAr": [
-    "رفع مهلة جلب صيغ الصوت في cacheYouTubeAudioTemp من 4.5s إلى 8.5s لتجنب الرجوع المبكر لمشغّل WKWebView."
+    "إصلاح حذف مسار الكاش المؤقت yt_tmp_ داخل resolveTrack والذي كان يمنع تشغيل أغاني يوتيوب عبر NativeAudio في الخلفية.",
+    "إضافة تجربة تلقائية لجميع عملاء يوتيوب (IOS ثم ANDROID_VR ثم ANDROID) لتفادي أي رفض HTTP 403.",
+    "توجيه الأغاني المحلولة بالبحث التلقائي إلى نفس مسار التشغيل في الخلفية."
   ],
   "releaseNotesEn": [
-    "Increase cacheYouTubeAudioTemp format resolution timeout from 4.5s to 8.5s so YouTube tracks play natively in the background."
+    "Preserve session yt_tmp_ temp audio cache path in resolveTrack so YouTube tracks play natively via NativeAudio in the background.",
+    "Add multi-client fallback (IOS -> ANDROID_VR -> ANDROID) in cacheYouTubeAudioTemp to bypass per-client 403 rejections.",
+    "Route search-resolved YouTube tracks through the same background audio pipeline."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3e43ad5572d0e106b28804205570aa075e8e826f/ota/v3/main.jsbundle",
-  "sha256": "c8699061ca23259f72708ab75f55fc80d686dea73e0acdf02720c4b61dedca41",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f557399611aeee75c3b6a40f7eeb2fbdfc3ffaac/ota/v3/main.jsbundle",
+  "sha256": "2153c269f10fa205f8cc4c2cb097ed21c8bab81f0e97624e930fe3e129cbb22e",
   "mandatory": false,
-  "publishedAt": "2027-01-01T17:04:56Z"
+  "publishedAt": "2027-01-01T17:11:45Z"
 }
