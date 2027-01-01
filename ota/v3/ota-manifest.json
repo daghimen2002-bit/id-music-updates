@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 240,
+  "otaVersion": 241,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.240",
-  "notesAr": "إضافة زر حذف الكلمات نهائياً في شاشة المشغّل، وحفظ واسترجاع نفس الأغنية ونفس الدقيقة/الثانية عند إغلاق التطبيق وإعادة فتحه.",
-  "notesEn": "Add permanent Delete Lyrics button in NowPlayingModal and restore exact last-played song & minute/second when reopening the app.",
+  "label": "3.0.0-beta.241",
+  "notesAr": "تشغيل أغاني يوتيوب ويوتيوب ميوزك وملفات الفيديو المحملة في الخلفية وشاشة القفل بدون بناء IPA جديد (مع نقطة عودة محفوظة).",
+  "notesEn": "Background & Lock Screen playback for YouTube / YouTube Music (direct AVPlayer stream with WKWebView fallback) and downloaded videos (AppState video-layer pause).",
   "releaseNotesAr": [
-    "إضافة زر سلة المهملات الأحمر بجانب زر التعديل لحذف الكلمات نهائياً (مع تأكيد الحذف ومسح الكاش المحلي ومنع إعادة التحميل التلقائي).",
-    "حفظ المقطع الحالي وموضع التشغيل بالثانية تلقائياً كل 3 ثوانٍ وعند الإيقاف أو الخروج، واسترجاعه في المشغّل المصغّر عند إعادة فتح التطبيق."
+    "استخراج رابط الصوت المباشر لمقاطع يوتيوب ويوتيوب ميوزك وتشغيلها عبر NativeAudio في الخلفية وشاشة القفل (مع رجوع تلقائي لـ WKWebView عند الحاجة).",
+    "إيقاف طبقة الفيديو المرئية عند الخروج للخلفية في LocalVideoPlayerOverlay ليبقى الصوت مستمراً في الخلفية بدون انقطاع."
   ],
   "releaseNotesEn": [
-    "Add red trash Delete Lyrics button next to Edit with confirmation, clearing customLyrics, LRC cache, and suppressing auto-redownload.",
-    "Save active track and exact playback position to FastKV every 3s and on pause/seek/background, restoring it ready to resume on app reopen."
+    "Resolve direct M4A/audio stream URLs for YouTube / YouTube Music tracks and play natively via AVPlayer for background, Lock Screen, lyrics & haptics (with automatic WKWebView fallback).",
+    "Pause the visual VideoView layer on background in LocalVideoPlayerOverlay when PiP is off so NativeAudio continues uninterrupted background playback."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0de476a8320de29424befbb1a7d1d6fd01c61179/ota/v3/main.jsbundle",
-  "sha256": "c84df37680cf872ad2187c1602db62a40b5b81d01aa7c114d2d8d0c79419b077",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a8b4ab23a7a2869b955f359a47d242a96b9a999c/ota/v3/main.jsbundle",
+  "sha256": "82f448184ac0964962539718938863c3ae8a64a18463043863224e1a4a237a1f",
   "mandatory": false,
-  "publishedAt": "2027-01-01T16:09:47Z"
+  "publishedAt": "2027-01-01T16:49:28Z"
 }
