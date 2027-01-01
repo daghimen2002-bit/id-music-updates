@@ -1,18 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 261,
+  "otaVersion": 262,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.261",
-  "notesAr": "إصلاح مشكلة مضاعفة مدة الأغنية (إضافة دقائق فارغة) عند تحميل الكاش المؤقت من يوتيوب عبر إيقاف التحميل فور استلام استجابة HTTP 200.",
-  "notesEn": "Fix doubled track duration on temp YouTube audio cache by breaking the chunk loop immediately on HTTP 200.",
+  "label": "3.0.0-beta.262",
+  "notesAr": "إصلاح نهائي لخطأ HTTP 504 في المزامنة التلقائية (scheduleCloudPush) عبر توجيهها إلى Google Drive مباشرة، وتلوين سهم المزامنة باللون الأخضر عند النجاح.",
+  "notesEn": "Fix remaining Sync HTTP 504 by routing scheduleCloudPush through Google Drive directly, and color the sync arrow green on success.",
   "releaseNotesAr": [
-    "إيقاف حلقة التحميل فوراً عند استلام HTTP 200 لتجنب لصق الملف مرتين ومضاعفة مدة الأغنية."
+    "توجيه المزامنة التلقائية في الخلفية (scheduleCloudPush) إلى Google Drive مباشرة بدون المرور بسيرفر Cloud Run.",
+    "تلوين سهم المزامنة باللون الأخضر عند نجاح المزامنة."
   ],
   "releaseNotesEn": [
-    "Break temp cache chunk loop immediately on HTTP 200 so full-file responses are never appended twice."
+    "Route background scheduleCloudPush directly through Google Drive APIs without calling Cloud Run.",
+    "Color the sync arrow icon green when sync succeeds."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8e8a276ae17c29d224f6d179666756aab7cee360/ota/v3/main.jsbundle",
-  "sha256": "0fab9341d13b7b1333e53a5f7bcbc7f9db9a1735f71956a4a34a554f9ff9acd8",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f62ff5660982b320992613d0b8b5617522adc9eb/ota/v3/main.jsbundle",
+  "sha256": "a82425ea3e0a9329783245dce55197fc329bda78c3052f95bc0e1f657d01673f",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:56:25Z"
+  "publishedAt": "2027-01-01T23:06:50Z"
 }
