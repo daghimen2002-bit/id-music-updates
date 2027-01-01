@@ -1,18 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 251,
+  "otaVersion": 252,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.251",
-  "notesAr": "إصلاح تشغيل يوتيوب في الخلفية: النقل للمشغّل الأصلي فور الخروج من التطبيق أو قفل الشاشة.",
-  "notesEn": "Fix YouTube background playback: hand off to the native audio player the moment the app leaves the foreground or the screen locks.",
+  "label": "3.0.0-beta.252",
+  "notesAr": "إصلاح تعليق تسجيل الدخول بحساب Google على «جاري تسجيل الدخول...» في الإعدادات.",
+  "notesEn": "Fix Google sign-in getting stuck on 'Signing in...' in Settings.",
   "releaseNotesAr": [
-    "النقل للخلفية يبدأ فور خروج التطبيق من الواجهة فلا يتوقف التشغيل."
+    "يكتمل تسجيل الدخول فوراً وتعمل المزامنة في الخلفية مع مهلة للطلب."
   ],
   "releaseNotesEn": [
-    "Background handoff triggers as soon as the app becomes inactive, so playback no longer stops."
+    "Sign-in completes immediately; library sync now runs in the background with a request timeout."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7ddbceb314afdb92a985fae2fe551b2a667c492c/ota/v3/main.jsbundle",
-  "sha256": "bce127530ca712844f9785748e3cb3ba387c56d9bd01cd14bb6670ac13aa5606",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/be4b742a5ba60fb80a746ad7344d5ca6b4bf3bc7/ota/v3/main.jsbundle",
+  "sha256": "00af6edddc078e858d8d21d77ff461951364f53c5c3974c26c3b7b3a3301db78",
   "mandatory": false,
-  "publishedAt": "2027-01-01T19:20:00Z"
+  "publishedAt": "2027-01-01T19:30:00Z"
 }
