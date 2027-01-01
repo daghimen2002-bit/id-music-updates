@@ -1,18 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 253,
+  "otaVersion": 254,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.253",
-  "notesAr": "إصلاح رسالة «Network request failed» عند تسجيل الدخول بحساب Google.",
-  "notesEn": "Fix 'Network request failed' when signing in with Google.",
+  "label": "3.0.0-beta.254",
+  "notesAr": "إصلاح تعليق التحميل عند تسجيل الدخول بحساب Google مع الحفاظ على المزامنة الكاملة للكلمات ومعلومات الأغاني في الخلفية.",
+  "notesEn": "Fix Google Sign-In spinning indefinitely by adding a 12s timeout and running full library/lyrics sync in the background after signing in.",
   "releaseNotesAr": [
-    "يعيد طلب تسجيل الدخول المحاولة تلقائياً بعد العودة من المتصفح."
+    "تسجيل الدخول فوراً فور التحقق من الجلسة دون انتظار انتهاء مزامنة المكتبة.",
+    "إضافة مهلة 12 ثانية لطلب تسجيل الدخول حتى لا يعلق التحميل أبداً.",
+    "استمرار المزامنة الكاملة للكلمات ومعلومات الأغاني وقوائم التشغيل في الخلفية."
   ],
   "releaseNotesEn": [
-    "Sign-in request now retries automatically after returning from the browser."
+    "Complete Google Sign-In immediately once session is verified without blocking on library sync.",
+    "Add 12s timeout to /api/auth/session so the loading indicator never hangs.",
+    "Run full lyrics, metadata, and playlist sync silently in the background."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a820223c64ddf6317f7ec530b4e4093027ef3b22/ota/v3/main.jsbundle",
-  "sha256": "6113861910a96bc277c4c07f69149f7b2f77a9b85f5520b4345ef4357efeacc2",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8106ab6b3c7f1c5be8952d89a6c0a49b00f987ba/ota/v3/main.jsbundle",
+  "sha256": "b1605c8b97204e8b01cda2a9ab8fe906a92ecd3c9e597a93617a1af8c46eee22",
   "mandatory": false,
-  "publishedAt": "2027-01-01T20:00:00Z"
+  "publishedAt": "2027-01-01T22:15:35Z"
 }
