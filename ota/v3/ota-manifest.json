@@ -1,18 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 256,
+  "otaVersion": 257,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.256",
-  "notesAr": "إصلاح خطأ HTTP 500 عند الضغط على زر المزامنة: توجيه المزامنة مباشرة إلى Google Drive بدون المرور بسيرفر Cloud Run.",
-  "notesEn": "Fix HTTP 500 on Sync button: route direct Google Drive sessions through pullDriveSyncFiles and pushDriveSyncFiles without calling the Cloud Run server.",
+  "label": "3.0.0-beta.257",
+  "notesAr": "إصلاح تشغيل أغاني يوتيوب ميوزك ويوتيوب في الخلفية: تجهيز الكاش المؤقت M4A وبث HLS الصوتي بصمت أثناء التشغيل داخل التطبيق والانتقال التلقائي إلى NativeAudio فور الخروج من التطبيق.",
+  "notesEn": "Fix YouTube Music & YouTube background playback: pre-cache temp M4A / HLS audio stream silently while playing in-app and hand off seamlessly to NativeAudio upon exiting the app.",
   "releaseNotesAr": [
-    "استخدام Google Drive مباشرة عند المزامنة لحفظ واسترجاع الكلمات والمعلومات وقوائم التشغيل بدون HTTP 500."
+    "تشغيل فوري داخل التطبيق عبر مشغّل يوتيوب ميوزك مع تجهيز الكاش المؤقت أو بث HLS الصوتي بصمت في الخلفية.",
+    "انتقال تلقائي إلى NativeAudio فور خروجك من التطبيق لتستمر الأغنية في الخلفية وشاشة القفل."
   ],
   "releaseNotesEn": [
-    "Route Sync directly through Google Drive APIs (pullDriveSyncFiles / pushDriveSyncFiles) for direct Google sessions."
+    "Instant in-app playback with silent background M4A temp-cache / IOS HLS audio pre-resolution.",
+    "Automatic AppState handoff to NativeAudio on app exit for uninterrupted background & lock-screen playback."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/68d47c1b2b2b710b01cc8166d6b6a9c9904daa02/ota/v3/main.jsbundle",
-  "sha256": "254cbc25f71c9311e06c402d606687a7a9892fecb7a7744ff290420f6ea15210",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cb24e4fee3e03e7dd64af533dc3095dc42e8dcb1/ota/v3/main.jsbundle",
+  "sha256": "30ee033cc009115eed320ce58092a4c16accf0819fbc267915bf54d577e39e14",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:28:48Z"
+  "publishedAt": "2027-01-01T22:33:30Z"
 }
