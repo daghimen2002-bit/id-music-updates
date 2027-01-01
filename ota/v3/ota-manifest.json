@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 220,
+  "otaVersion": 221,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.220",
-  "notesAr": "تسجيل دخول مباشر عبر Google من المتصفح الخارجي بدون رمز تحقق، مع خادم مزامنة جديد على Cloud Run.",
-  "notesEn": "Direct zero-code Google Sign-In via external browser and new Cloud Run + Firestore sync backend.",
+  "label": "3.0.0-beta.221",
+  "notesAr": "جلسات دائمة لتسجيل الدخول عبر Google دون انتهاء الصلاحية كل ساعة.",
+  "notesEn": "Permanent Google Sign-In session tokens (no 1-hour expiry or re-login required).",
   "releaseNotesAr": [
-    "تسجيل دخول مباشر عبر Google بدون رمز مكون من 6 أرقام.",
-    "تحديث خدمة المزامنة السحابية على Cloud Run و Firestore."
+    "استبدال رمز Google المؤقت بجلسة دائمة لا تنتهي صلاحيتها كل ساعة.",
+    "إلغاء الجلسة تلقائياً عند تسجيل الخروج."
   ],
   "releaseNotesEn": [
-    "Direct zero-code Google Sign-In via external browser (idmusic://drive-auth).",
-    "New lightweight Cloud Run + Firestore sync backend (no Google Drive scopes)."
+    "Exchange short-lived Google access token for a permanent idm_ session token via /api/auth/session.",
+    "Automatic session revocation on Sign Out via /api/auth/logout."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/57ee0d407e5db0ff960a7c913e8bd9bb49e7c20a/ota/v3/main.jsbundle",
-  "sha256": "1daa43990f66f123df92710a1aeac7ea693d34847b450b25b47c7a9143d1aff4",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a91ca08e6d39978700e8f46bb3d8f56f839b6eab/ota/v3/main.jsbundle",
+  "sha256": "14398fab071813e36da3b3c8a1b2c143d6a70f1435f81f5b4e6381855769363f",
   "mandatory": false,
-  "publishedAt": "2027-01-01T05:23:08Z"
+  "publishedAt": "2027-01-01T06:41:27Z"
 }
