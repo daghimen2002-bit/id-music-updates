@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 235,
+  "otaVersion": 236,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.235",
-  "notesAr": "تسريع استجابة الأزرار الرئيسية الخمسة عبر تحويل شريط التبويب إلى Pressable مع استجابة لمس فورية، رفع حد السحب إلى 12px، تثبيت labels بـ useMemo، والتهيئة المسبقة للتبويبات في الخلفية.",
-  "notesEn": "Instant touch response on the 5 main tab buttons via Pressable press-in spring, 12px PanResponder drag threshold, memoized tabLabels, and background tab pre-warming.",
+  "label": "3.0.0-beta.236",
+  "notesAr": "تحسينات السلاسة القصوى بدون تغيير الشكل: تحريك شريط التقدم المصغر عبر GPU (scaleX)، رسم ظلال بطاقات القوائم بالعتاد الصلب، وتخفيف تحديثات تقدم التنزيل.",
+  "notesEn": "Zero-visual-change smoothness polish: GPU scaleX MiniProgressBar, opaque TrackRow shadow container for hardware CoreAnimation shadows, and throttled browser download progress.",
   "releaseNotesAr": [
-    "استبدال TouchableOpacity بـ Pressable في LiquidTabBar مع تصغير فوري عند اللمس (onPressIn) ورفع حد السحب إلى 12px لمنع سرقة النقرات.",
-    "تثبيت كائن tabLabels بـ useMemo في App.tsx لتفعيل React.memo على LiquidTabBar.",
-    "تهيئة التبويبات غير المفتوحة في الخلفية بعد التشغيل لتفادي أي تأخير في أول ضغطة."
+    "تحويل MiniProgressBar في المشغّل المصغّر إلى Animated.View بـ scaleX بدون إعادة رسم أو حساب layout.",
+    "إضافة خلفية صلبة لحاوية الظل في TrackRow لمنع رسم الظل offscreen أثناء التمرير في المكتبة والبحث.",
+    "تقليل تكرار تحديثات dlProgress أثناء التنزيل من المتصفح لتفادي إعادة رسم AppInner المتكررة."
   ],
   "releaseNotesEn": [
-    "Replace TouchableOpacity with Pressable in LiquidTabBar for 0ms onPressIn spring feedback and raise PanResponder threshold to 12px.",
-    "Memoize tabLabels in App.tsx so React.memo on LiquidTabBar is preserved.",
-    "Pre-warm unvisited tabs in background after boot hydration for zero first-tap mount lag."
+    "Convert MiniProgressBar to Animated.View with scaleX so playback ticks never trigger React re-renders or layout passes.",
+    "Add solid backgroundColor to TrackRow cardOuterStyle so iOS CoreAnimation renders card shadows in hardware without offscreen rasterization.",
+    "Throttle onBrowserDownloadProgress updates to avoid excessive AppInner re-renders."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d29d1ce94b12ec07272b27a310f5d535f9e21965/ota/v3/main.jsbundle",
-  "sha256": "f364d6f4077b135d4e245ea62f4cb05cdce8957f75a4abbcd06831b1478b180f",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/4ee04eda93a8203f6527df6b8af7978928c2a678/ota/v3/main.jsbundle",
+  "sha256": "76d681d4089dbef1049c189a07294d7178ed8c8dc5ce37ef77941ee80278b46b",
   "mandatory": false,
-  "publishedAt": "2027-01-01T15:16:23Z"
+  "publishedAt": "2027-01-01T15:21:13Z"
 }
