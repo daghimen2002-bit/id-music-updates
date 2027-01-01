@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 224,
+  "otaVersion": 225,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.224",
-  "notesAr": "إصلاح عاجل لظهور شاشة الكلمات فارغة على iOS.",
-  "notesEn": "Hotfix for blank Lyrics panel on iOS by driving panel transition after mount and removing removeClippedSubviews.",
+  "label": "3.0.0-beta.225",
+  "notesAr": "مزامنة الكلمات مباشرة عبر رابط يوتيوب بالذكاء الاصطناعي بدون قص أو رفع صوت من الجهاز، مع العمل في الخلفية والرجوع التلقائي للمزامنة المحلية عند الحاجة.",
+  "notesEn": "Direct YouTube-URL Gemini lyrics sync (<5KB JSON, zero audio slicing/upload) with 300s chunks, 3x parallelism, background continuity, and seamless local audio fallback.",
   "releaseNotesAr": [
-    "إصلاح مشكلة توقف شفافية شاشة الكلمات عند 0 أثناء الانتقال في React 18.",
-    "إزالة removeClippedSubviews من قائمة الكلمات لضمان ظهور السطور والشريط العلوي دائماً."
+    "مزامنة الكلمات مباشرة عبر رابط يوتيوب باستخدام Gemini 2.5 Flash بدون قص أو ترميز أو رفع صوت من الهاتف.",
+    "تقسيم المقاطع الطويلة (> 6 دقائق) إلى نوافذ 5 دقائق بتشغيل 3 طلبات متوازية وتحديث تدريجي من موضع التشغيل الحالي.",
+    "عدم إيقاف طلبات مزامنة يوتيوب عند تشغيل الصوت في الخلفية، مع مهلة 45 ثانية ورجوع تلقائي للمزامنة المحلية للملفات الخاصة أو المحلية."
   ],
   "releaseNotesEn": [
-    "Fix Lyrics panel stuck at opacity 0 caused by triggering Animated.spring inside a React 18 setState updater.",
-    "Remove removeClippedSubviews from SyncedLyricsList FlatList and set explicit flex: 1 / width: 100% on panel containers."
+    "Direct YouTube-URL Gemini lyrics sync via native fileData URI (<5KB JSON payload, zero local audio slicing or upload).",
+    "Split long tracks (>6 min) into 300s windows starting at current playback position with 3x parallel requests and progressive updates.",
+    "Keep YouTube sync active during background audio playback with strict 45s timeout and seamless on-device audio fallback."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/06da16f8ea830996d040e428ba17dbea89bc60a9/ota/v3/main.jsbundle",
-  "sha256": "ae3647cb19564b20320cc322891a9573051f10714f9322b6734d3ded725ff793",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a0a746042afef7f0248afa82a49d5eb0616a420f/ota/v3/main.jsbundle",
+  "sha256": "17bf172f932a2b9573a2791c5cc9147e9970db84d7effb5ecb09b54c8f1b0eb9",
   "mandatory": false,
-  "publishedAt": "2027-01-01T08:53:12Z"
+  "publishedAt": "2027-01-01T09:51:15Z"
 }
