@@ -1,24 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 222,
+  "otaVersion": 223,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.222",
-  "notesAr": "حفظ وضع التكرار بعد إعادة فتح التطبيق وتسريع مزامنة الكلمات بالذكاء الاصطناعي بشكل كبير.",
-  "notesEn": "Persist repeatMode across app restarts and make Gemini vocal/lyrics sync much faster with 6-minute chunks, 4x parallel requests, and progressive updates.",
+  "label": "3.0.0-beta.223",
+  "notesAr": "إصلاح تعليق مزامنة Gemini وتسريعها وإزالة تقطيع واجهة المشغل وحركات الكلمات.",
+  "notesEn": "Fix Gemini vocal sync hang (120s chunks, 30s timeout, visible errors) and eliminate UI lag in NowPlayingModal with isolated progress ticks and native-driver transitions.",
   "releaseNotesAr": [
-    "حفظ وضع التكرار (إيقاف / واحدة / الكل) فوراً واستعادته تلقائياً عند إعادة تشغيل التطبيق.",
-    "تقسيم المقاطع الصوتية إلى 6 دقائق بدلاً من دقيقة واحدة مع تشغيل 4 طلبات بالتوازي.",
-    "عرض الكلمات المتزامنة تدريجياً فور انتهاء كل مقطع مع إعطاء الأولوية لموضع التشغيل الحالي.",
-    "استخدام gemini-2.5-flash بدون thinkingBudget لتقليل زمن الاستجابة مع بديل gemini-2.0-flash."
+    "تقسيم مزامنة Gemini إلى مقاطع دقيقتين (120 ثانية) مع 2 طلب بالتوازي ومهلة 30 ثانية وإظهار أي خطأ بوضوح.",
+    "عزل شريط التقدم والسطر النشط للكلمات لمنع إعادة رسم شاشة المشغل بالكامل أثناء التشغيل.",
+    "اعتماد FlatList للكلمات المتزامنة وانتقالات useNativeDriver لتجربة 60/120 إطاراً في الثانية."
   ],
   "releaseNotesEn": [
-    "Persist repeatMode (Off / One / All) in FastKV/PersistedState immediately and restore it synchronously on startup.",
-    "Increase vocal-sync chunk size to 6 minutes (360s + 5s overlap) and run up to 4 requests in parallel.",
-    "Prioritize the chunk at the current playback position and stream synced lyrics into the UI/cache as each chunk finishes.",
-    "Use gemini-2.5-flash with thinkingConfig: { thinkingBudget: 0 } and fallback to gemini-2.0-flash for lowest latency."
+    "Use lightweight 120s (2m) chunks with 3s overlap, concurrency 2, strict 30s AbortController timeout, and explicit Sync error messages.",
+    "Isolate playback progress ticks into PlayerScrubber and ActiveLyricRow so NowPlayingModal never re-renders every tick.",
+    "Switch synced lyrics to FlatList (initialNumToRender=15, windowSize=5, removeClippedSubviews) with native-driver panel and swipe animations."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/9db3f87040845b04d943c84612eaff7baeba9b84/ota/v3/main.jsbundle",
-  "sha256": "734bc7eecaca993bc5fb094cb3092bd3e0a1ccd7eaba44bccb2ac1bbf147ef03",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f42d0472d06b0aed151c68a3bfe99d41ac61f19b/ota/v3/main.jsbundle",
+  "sha256": "baeb63276e6709e10ea6527a744a71c130dd3c49eb2dbf6829fdd8401c072e7e",
   "mandatory": false,
-  "publishedAt": "2027-01-01T08:33:25Z"
+  "publishedAt": "2027-01-01T08:47:25Z"
 }
