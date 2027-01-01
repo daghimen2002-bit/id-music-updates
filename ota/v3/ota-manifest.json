@@ -1,20 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 243,
+  "otaVersion": 244,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.243",
-  "notesAr": "تشغيل أغاني يوتيوب ويوتيوب ميوزك في الخلفية وشاشة القفل عبر كاش M4A مؤقت فائق السرعة (مع تنظيف تلقائي ورجوع لـ WKWebView للمقاطع الطويلة).",
-  "notesEn": "Background & Lock Screen playback for YouTube / YouTube Music via fast temp M4A cache (1.5MB chunked, 12-file LRU cleanup, WKWebView fallback for long/blocked tracks).",
+  "label": "3.0.0-beta.244",
+  "notesAr": "رفع مهلة جلب صيغ الكاش المؤقت لأغاني يوتيوب إلى 8.5 ثوانٍ حتى تشتغل في الخلفية عبر NativeAudio بدلاً من الرجوع المبكر إلى WKWebView.",
+  "notesEn": "Raise cacheYouTubeAudioTemp format resolution timeout to 8.5s so YouTube tracks cache cleanly and play in the background via NativeAudio instead of falling back early to WKWebView.",
   "releaseNotesAr": [
-    "تحميل مؤقت فائق السرعة للصوت فقط (M4A) بالـ User-Agent الصحيح (~1 ثانية للأغنية) وتشغيله محلياً عبر NativeAudio في الخلفية وشاشة القفل.",
-    "حفظ بحد أقصى 12 ملفاً مؤقتاً (LRU) بدون تلويث تبويب التنزيلات، مع الرجوع التلقائي لـ WKWebView للمقاطع الأطول من 15 دقيقة."
+    "رفع مهلة جلب صيغ الصوت في cacheYouTubeAudioTemp من 4.5s إلى 8.5s لتجنب الرجوع المبكر لمشغّل WKWebView."
   ],
   "releaseNotesEn": [
-    "Fast 1.5MB chunked temp M4A audio caching with proper User-Agent headers (~1s per song) for native AVPlayer background, Lock Screen, lyrics & haptics.",
-    "Automatic 12-file LRU cleanup without polluting Library/Downloads, plus automatic WKWebView fallback for >15min or >24MB tracks."
+    "Increase cacheYouTubeAudioTemp format resolution timeout from 4.5s to 8.5s so YouTube tracks play natively in the background."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/de1b6a9dfd22409bddf56e34b325f8845ae55883/ota/v3/main.jsbundle",
-  "sha256": "795ee4b1528d7646c52afb2b0c9ed1f12044316f0ff77aa0d93bf73b5ce21c62",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3e43ad5572d0e106b28804205570aa075e8e826f/ota/v3/main.jsbundle",
+  "sha256": "c8699061ca23259f72708ab75f55fc80d686dea73e0acdf02720c4b61dedca41",
   "mandatory": false,
-  "publishedAt": "2027-01-01T17:00:29Z"
+  "publishedAt": "2027-01-01T17:04:56Z"
 }
