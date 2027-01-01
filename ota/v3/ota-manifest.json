@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 216,
+  "otaVersion": 217,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.216",
-  "notesAr": "إعادة ألوان طابع الأغنية التلقائية وإصلاح ظهور الكلمات المزامنة على الآيباد فورياً.",
-  "notesEn": "Restore dynamic song-color accent extraction and ensure synced lyrics appear cleanly on iPad.",
+  "label": "3.0.0-beta.217",
+  "notesAr": "إظهار تنبيه وزر إعادة ربط Google Drive عند انتهاء الجلسة (ساعة واحدة)، وزر مزامنة فوري في الإعدادات، مع فحص جميع القوائم المزامنة للكلمات.",
+  "notesEn": "Surface Google Drive session expiry/reconnect + manual sync icon in Settings, and cross-match all catalog/synced entries for lyrics.",
   "releaseNotesAr": [
-    "إصلاح توقف ألوان طابع الأغنية (تحرير InteractionManager من حلقات Animated.loop ودعم مسارات الغلاف المحلية).",
-    "ربط وإثراء كلمات الآيباد من Google Drive وLRC cache مع فك حظر محاولات الكلمات المفقودة تلقائياً."
+    "إظهار زر مزامنة فوري وتنبيه إعادة ربط Google Drive في الإعدادات عند انتهاء الجلسة مع تفعيل ألوان الطابع والكلمات المزامنة.",
+    "فحص جميع معرّفات الكتالوج والقوائم المتزامنة لكل أغنية محلية لضمان ظهور الكلمات على الآيباد."
   ],
   "releaseNotesEn": [
-    "Restored dynamic song accent colors by marking continuous Animated.loop animations non-blocking and resolving sandbox URIs.",
-    "Cross-enriched Drive lyrics from trackCatalog, checked local LRC cache even on previous misses, and aliased synced lyrics across all local tracks."
+    "Added instant Sync icon and conditional Reconnect Google Drive prompt in Settings when the 1-hour Drive token expires.",
+    "Matched all catalog entries and synced pools per local track so cross-device lyrics resolve reliably on iPad."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5c1df0cc039d0958e43f0619179110a7a1f60e18/ota/v3/main.jsbundle",
-  "sha256": "9ff6e463f36783194ec85bb7d238e6e70aeb2ab473d148e1a9b9cbcac6fb137b",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ab5a332c3b61752d050b7e513efe56739bd833eb/ota/v3/main.jsbundle",
+  "sha256": "e300fc47088a84743e2c54eace901c975f9202ac7af01fea8c41cb7ef078a8d7",
   "mandatory": false,
-  "publishedAt": "2026-12-31T23:54:00Z"
+  "publishedAt": "2027-01-01T00:02:00Z"
 }
