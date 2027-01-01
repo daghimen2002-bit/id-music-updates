@@ -1,20 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 255,
+  "otaVersion": 256,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.255",
-  "notesAr": "تسجيل الدخول عبر Google مباشرة بدون سيرفر وسيط، مع ربط Google Drive للمزامنة.",
-  "notesEn": "Direct Google Sign-In via Google userinfo API without the intermediate Cloud Run server, with Google Drive scope enabled.",
+  "label": "3.0.0-beta.256",
+  "notesAr": "إصلاح خطأ HTTP 500 عند الضغط على زر المزامنة: توجيه المزامنة مباشرة إلى Google Drive بدون المرور بسيرفر Cloud Run.",
+  "notesEn": "Fix HTTP 500 on Sync button: route direct Google Drive sessions through pullDriveSyncFiles and pushDriveSyncFiles without calling the Cloud Run server.",
   "releaseNotesAr": [
-    "التحقق من حساب Google مباشرة عبر Google userinfo API بدون أي سيرفر يعلق.",
-    "تفعيل صلاحية Google Drive في تسجيل الدخول لحفظ ومزامنة الكلمات ومعلومات الأغاني."
+    "استخدام Google Drive مباشرة عند المزامنة لحفظ واسترجاع الكلمات والمعلومات وقوائم التشغيل بدون HTTP 500."
   ],
   "releaseNotesEn": [
-    "Verify Google Sign-In directly via Google userinfo API with zero intermediate server dependency.",
-    "Include Google Drive scope during sign-in for direct lyrics and library sync."
+    "Route Sync directly through Google Drive APIs (pullDriveSyncFiles / pushDriveSyncFiles) for direct Google sessions."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3554c5a4e37e18277e1e52fb718703f9de145fad/ota/v3/main.jsbundle",
-  "sha256": "b5593645e5dbcf320186f0afc49af468ff515b72dd3402fba9c159528876d4f8",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/68d47c1b2b2b710b01cc8166d6b6a9c9904daa02/ota/v3/main.jsbundle",
+  "sha256": "254cbc25f71c9311e06c402d606687a7a9892fecb7a7744ff290420f6ea15210",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:23:45Z"
+  "publishedAt": "2027-01-01T22:28:48Z"
 }
