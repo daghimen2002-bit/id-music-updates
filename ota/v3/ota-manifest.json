@@ -1,18 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 259,
+  "otaVersion": 260,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.259",
-  "notesAr": "إضافة زر «حفظ دائم في المكتبة» في قائمة الثلاث نقاط لتحويل ملف الكاش المؤقت لأي أغنية يوتيوب إلى تنزيل دائم فوراً.",
-  "notesEn": "Add 'Save Permanently' button in the three-dots menu to instantly promote temp YouTube cache files into permanent offline tracks.",
+  "label": "3.0.0-beta.260",
+  "notesAr": "إصلاح خطأ HTTP 504 في المزامنة: استخدام Google Drive مباشرة لأي جلسة تحتوي على driveAccessToken.",
+  "notesEn": "Fix Sync HTTP 504: always use direct Google Drive sync whenever driveAccessToken is present on the session.",
   "releaseNotesAr": [
-    "إضافة خيار «حفظ دائم في المكتبة» في قائمة الثلاث نقاط لتحويل الكاش المؤقت إلى تنزيل دائم بدون إعادة تحميل."
+    "تفعيل المزامنة المباشرة مع Google Drive لأي جلسة تحتوي على driveAccessToken بدون المرور بسيرفر Cloud Run."
   ],
   "releaseNotesEn": [
-    "Added 'Save Permanently' option in the three-dots menu to promote temp cached YouTube audio into permanent offline downloads."
+    "Always route Sync through Google Drive directly when driveAccessToken is present."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6bf6ba2dcfab661458a21e3b3610fade461a915e/ota/v3/main.jsbundle",
-  "sha256": "4b77e8c625943f3459c97a70ba03b2b9941fce71d3b3873b56c68851858a1945",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3520a4d77627ab355185bcb47c8f45cf701d705b/ota/v3/main.jsbundle",
+  "sha256": "58893bf7313548f6dc04428c77fb986d26e67bd81faa8476cd51db73dcad6d36",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:51:22Z"
+  "publishedAt": "2027-01-01T22:53:34Z"
 }
