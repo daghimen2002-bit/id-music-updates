@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 239,
+  "otaVersion": 240,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.239",
-  "notesAr": "رفع مهلة انتظار مزامنة الكلمات (Auto-Sync) إلى 5 دقائق للمقاطع الطويلة و3 دقائق ليوتيوب حتى تكتمل المزامنة بدون انقطاع.",
-  "notesEn": "Raise Auto-Sync timeouts (120s chunks / 180s YouTube / 300s local Files API) so long audio and 4G syncs complete without timing out.",
+  "label": "3.0.0-beta.240",
+  "notesAr": "إضافة زر حذف الكلمات نهائياً في شاشة المشغّل، وحفظ واسترجاع نفس الأغنية ونفس الدقيقة/الثانية عند إغلاق التطبيق وإعادة فتحه.",
+  "notesEn": "Add permanent Delete Lyrics button in NowPlayingModal and restore exact last-played song & minute/second when reopening the app.",
   "releaseNotesAr": [
-    "رفع مهلة الملفات المحلية عبر Gemini Files API إلى 300 ثانية (5 دقائق) للمقاطع الطويلة جداً واتصال 4G.",
-    "رفع مهلة يوتيوب إلى 180 ثانية (3 دقائق) ومقاطع التحليل إلى 120 ثانية."
+    "إضافة زر سلة المهملات الأحمر بجانب زر التعديل لحذف الكلمات نهائياً (مع تأكيد الحذف ومسح الكاش المحلي ومنع إعادة التحميل التلقائي).",
+    "حفظ المقطع الحالي وموضع التشغيل بالثانية تلقائياً كل 3 ثوانٍ وعند الإيقاف أو الخروج، واسترجاعه في المشغّل المصغّر عند إعادة فتح التطبيق."
   ],
   "releaseNotesEn": [
-    "Raise LOCAL_FILES_TIMEOUT_MS to 300s (5 min) for long local audio files on 4G.",
-    "Raise YT_REQUEST_TIMEOUT_MS to 180s and REQUEST_TIMEOUT_MS to 120s."
+    "Add red trash Delete Lyrics button next to Edit with confirmation, clearing customLyrics, LRC cache, and suppressing auto-redownload.",
+    "Save active track and exact playback position to FastKV every 3s and on pause/seek/background, restoring it ready to resume on app reopen."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/47cf2f8cfc2cbcd5a45cb5b1914592ce89adf68b/ota/v3/main.jsbundle",
-  "sha256": "023dbb71f1eaf8b32da307061fd0b94bc5917e02de12fa34efc94794f6e7d3b2",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/0de476a8320de29424befbb1a7d1d6fd01c61179/ota/v3/main.jsbundle",
+  "sha256": "c84df37680cf872ad2187c1602db62a40b5b81d01aa7c114d2d8d0c79419b077",
   "mandatory": false,
-  "publishedAt": "2027-01-01T15:54:08Z"
+  "publishedAt": "2027-01-01T16:09:47Z"
 }
