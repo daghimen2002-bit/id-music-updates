@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 249,
+  "otaVersion": 250,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.249",
-  "notesAr": "يستمر تشغيل يوتيوب في الخلفية عبر إبقاء المشغّل نشطاً دون تحويل إلى ذاكرة مؤقتة أو HLS.",
-  "notesEn": "YouTube now keeps playing in the background by staying alive inside the player (no temp-cache/HLS handoff).",
+  "label": "3.0.0-beta.250",
+  "notesAr": "إرجاع تشغيل يوتيوب في الخلفية عبر الكاش المؤقت/HLS مع إصلاحات: ترميز AAC-LC، المدة الحقيقية، موثوقية أعلى، ومشغّل واحد فقط.",
+  "notesEn": "Restored YouTube background playback via temp cache/HLS with fixes: AAC-LC HLS, true duration, more reliable resolving, and a single-player handoff.",
   "releaseNotesAr": [
-    "إزالة التحويل إلى الذاكرة المؤقتة/HLS (لا صوت مزدوج).",
-    "يستأنف المشغّل تلقائياً إذا أوقفه iOS في الخلفية ما لم توقفه أنت."
+    "تفضيل AAC-LC واعتماد المدة الحقيقية والانتقال التلقائي عند نهاية الأغنية الفعلية.",
+    "4 محاولات HLS مع visitorData جديد، وكاش 20 دقيقة لكل أغنية، وانتظار التجهيز الجاري عند الخروج.",
+    "النقل عند الخلفية أو القفل فقط، ولا يعود مشغّل يوتيوب فوق المشغّل الأصلي."
   ],
   "releaseNotesEn": [
-    "Removed temp-cache/HLS background handoff (no double audio).",
-    "Player auto-resumes if iOS pauses it on background unless you paused it."
+    "Prefer AAC-LC HLS; use real YouTube duration and auto-advance at the real end (fixes 3:45 -> 7:27).",
+    "4 HLS retries with fresh visitorData, 20-minute per-track cache, and waiting for in-flight prep when leaving the app.",
+    "Handoff only on background/lock; YouTube player never restarts over the native player."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c92e2fc4191a4cab562b9f7b904b1def6645b694/ota/v3/main.jsbundle",
-  "sha256": "5387112cbf9eced1b2794a05d6daaa76f1c6b9a56a3f02dcdcdb5d204ce92a0a",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6ce9b36e70b2c02c2c96abc6dc669fdbbe479cec/ota/v3/main.jsbundle",
+  "sha256": "a20d848c3518121214f20eabd3357d87db4218711b6a9c7a72593397592a8118",
   "mandatory": false,
-  "publishedAt": "2027-01-01T18:58:00Z"
+  "publishedAt": "2027-01-01T19:10:00Z"
 }
