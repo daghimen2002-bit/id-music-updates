@@ -1,22 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 231,
+  "otaVersion": 232,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.231",
-  "notesAr": "إصلاح رفع الصوت الثنائي لـ Gemini Files API (uploadType=media مع Blob) والتحقق من sizeBytes > 10KB وإضافة responseSchema صارم.",
-  "notesEn": "Fix Gemini Files API audio upload (raw binary Blob via uploadType=media), verify sizeBytes > 10KB, enforce strict responseSchema, and add tolerant timestamp parsing + diagnostic error.",
+  "label": "3.0.0-beta.232",
+  "notesAr": "إصلاح ظهور الكلمات للمقاطع المحمّلة من يوتيوب (offline-<id>) عبر استرجاع معرّف يوتيوب ومطابقة ذاكرة الكلمات المخزنة.",
+  "notesEn": "Fix missing lyrics on downloaded YouTube tracks (offline-<id>) by recovering youtubeVideoId in getLyricsCacheKeys & fetchSyncedLyrics.",
   "releaseNotesAr": [
-    "رفع بايتات الصوت الحقيقية عبر Blob و uploadType=media مع التحقق من حجم الملف المرفوع.",
-    "فرض responseSchema صارم مع maxOutputTokens: 32768 وفهارس أسطر من 0.",
-    "تحليل مرن للأرقام والنصوص الزمنية وإظهار تفاصيل تشخيصية عند انخفاض التطابق."
+    "استرجاع معرّف يوتيوب من offline-<id> في getLyricsCacheKeys و fetchSyncedLyrics للوصول الفوري للكلمات المخزنة."
   ],
   "releaseNotesEn": [
-    "Upload real audio bytes as a Blob via uploadType=media and verify returned sizeBytes > 10KB.",
-    "Enforce strict responseSchema with maxOutputTokens: 32768 and 0-based line indices.",
-    "Tolerant parser for numbers/numeric strings/mm:ss.xx plus diagnostic error details."
+    "Recover youtubeVideoId from offline-<id> in getLyricsCacheKeys and fetchSyncedLyrics so downloaded tracks hit the online lyrics cache and YouTube/Gemini fetchers."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ce274b041e0752943e9d59765a0fa5cb899d8cf0/ota/v3/main.jsbundle",
-  "sha256": "83859776ce6f2d1ccb2c77b8042ddcd4e3c1d73f86f81df1bebc286127c36d5b",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/00c1e98e788fbc74f2f412c203de4168155a98af/ota/v3/main.jsbundle",
+  "sha256": "fb2c833f40a17705b9ddc67f9b73f260556f37896840c724b75f73cfeba04738",
   "mandatory": false,
-  "publishedAt": "2027-01-01T13:29:07Z"
+  "publishedAt": "2027-01-01T13:42:37Z"
 }
