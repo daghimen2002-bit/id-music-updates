@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 245,
+  "otaVersion": 246,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.245",
-  "notesAr": "إصلاح السبب الجذري لتوقف أغاني يوتيوب في الخلفية: الحفاظ على مسار الكاش المؤقت (yt_tmp_) داخل resolveTrack وتمرير resolvedTempLocalPath مع تجربة جميع عملاء يوتيوب تلقائياً (IOS ثم ANDROID_VR ثم ANDROID).",
-  "notesEn": "Fix root cause of YouTube background playback stopping: preserve session yt_tmp_ audio cache path in resolveTrack, pass resolvedTempLocalPath, and add multi-client fallback (IOS -> ANDROID_VR -> ANDROID).",
+  "label": "3.0.0-beta.246",
+  "notesAr": "إصلاح تشغيل أغاني القائمة الرئيسية والمشغلة مؤخراً في الخلفية: منع حفظ مسار yt_tmp_ المؤقت في السجل وتوجيه جميع الأغاني التي تملك youtubeVideoId عبر الكاش المؤقت لـ NativeAudio.",
+  "notesEn": "Fix background playback for Home and Recently Played tracks: stop persisting ephemeral yt_tmp_ paths in snapshots and route all YouTube-capable tracks without a stream URL through cacheYouTubeAudioTemp.",
   "releaseNotesAr": [
-    "إصلاح حذف مسار الكاش المؤقت yt_tmp_ داخل resolveTrack والذي كان يمنع تشغيل أغاني يوتيوب عبر NativeAudio في الخلفية.",
-    "إضافة تجربة تلقائية لجميع عملاء يوتيوب (IOS ثم ANDROID_VR ثم ANDROID) لتفادي أي رفض HTTP 403.",
-    "توجيه الأغاني المحلولة بالبحث التلقائي إلى نفس مسار التشغيل في الخلفية."
+    "منع حفظ مسارات yt_tmp_ المؤقتة داخل المشغلة مؤخراً وملفات السنابشوت لتفادي المسارات المنتهية.",
+    "توجيه جميع أغاني القائمة الرئيسية والمشغلة مؤخراً التي تملك معرّف يوتيوب عبر NativeAudio بغض النظر عن حقل source.",
+    "تصحيح فحص وجود الملف عبر NativeFileSystem.exists."
   ],
   "releaseNotesEn": [
-    "Preserve session yt_tmp_ temp audio cache path in resolveTrack so YouTube tracks play natively via NativeAudio in the background.",
-    "Add multi-client fallback (IOS -> ANDROID_VR -> ANDROID) in cacheYouTubeAudioTemp to bypass per-client 403 rejections.",
-    "Route search-resolved YouTube tracks through the same background audio pipeline."
+    "Strip ephemeral yt_tmp_ localPath from recentlyPlayed and snapshots so stale paths are never reused.",
+    "Route all Home and Recently Played tracks with youtubeVideoId through cacheYouTubeAudioTemp regardless of track.source.",
+    "Fix NativeFileSystem.exists check in cacheYouTubeAudioTemp."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f557399611aeee75c3b6a40f7eeb2fbdfc3ffaac/ota/v3/main.jsbundle",
-  "sha256": "2153c269f10fa205f8cc4c2cb097ed21c8bab81f0e97624e930fe3e129cbb22e",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d18b2492235d6a5558971a0332605c0be5896ea4/ota/v3/main.jsbundle",
+  "sha256": "7fc606e4f84f7790f0b08fff81bbc1e149e95598817536f68e33f8ef2b0fbfcb",
   "mandatory": false,
-  "publishedAt": "2027-01-01T17:11:45Z"
+  "publishedAt": "2027-01-01T17:23:30Z"
 }
