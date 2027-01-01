@@ -1,20 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 258,
+  "otaVersion": 259,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.258",
-  "notesAr": "تحويل فوري إلى NativeAudio مع اهتزاز خفيف بمجرد جاهزية صوت يوتيوب ميوزك داخل التطبيق لضمان استمرار التشغيل في الخلفية وشاشة القفل بنسبة 100%.",
-  "notesEn": "Immediate foreground handoff to NativeAudio with light haptic feedback as soon as YouTube Music audio is ready, guaranteeing 100% background and lock-screen playback.",
+  "label": "3.0.0-beta.259",
+  "notesAr": "إضافة زر «حفظ دائم في المكتبة» في قائمة الثلاث نقاط لتحويل ملف الكاش المؤقت لأي أغنية يوتيوب إلى تنزيل دائم فوراً.",
+  "notesEn": "Add 'Save Permanently' button in the three-dots menu to instantly promote temp YouTube cache files into permanent offline tracks.",
   "releaseNotesAr": [
-    "انتقال فوري إلى NativeAudio مع اهتزاز خفيف فور جاهزية ملف M4A أو بث HLS الصوتي وأنت داخل التطبيق.",
-    "ضمان استمرار الصوت في الخلفية وشاشة القفل فور الخروج من التطبيق."
+    "إضافة خيار «حفظ دائم في المكتبة» في قائمة الثلاث نقاط لتحويل الكاش المؤقت إلى تنزيل دائم بدون إعادة تحميل."
   ],
   "releaseNotesEn": [
-    "Immediate handoff to NativeAudio with light haptic feedback once M4A cache or HLS audio is ready in-app.",
-    "Guaranteed background and lock-screen playback upon exiting the app."
+    "Added 'Save Permanently' option in the three-dots menu to promote temp cached YouTube audio into permanent offline downloads."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/177ae24de46beedaf02ff27682e25dd324e1632d/ota/v3/main.jsbundle",
-  "sha256": "4788c94de5a93aa7c74629f1b408d703629e599f1fc227bc0b581a10be86b352",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/6bf6ba2dcfab661458a21e3b3610fade461a915e/ota/v3/main.jsbundle",
+  "sha256": "4b77e8c625943f3459c97a70ba03b2b9941fce71d3b3873b56c68851858a1945",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:40:15Z"
+  "publishedAt": "2027-01-01T22:51:22Z"
 }
