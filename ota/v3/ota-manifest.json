@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 228,
+  "otaVersion": 229,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.228",
-  "notesAr": "تحسينات الأداء: تقليل إعادة رسم أسطر الكلمات، إيقاف حركات الخلفية عند الإيقاف المؤقت، وحركات سلسة بأسلوب Apple Music.",
-  "notesEn": "Performance: memoized lyric rows, gated ambient loops, smoother auto-scroll, plus Apple Music-style native-driver springs for artwork, active lyric and transport buttons.",
+  "label": "3.0.0-beta.229",
+  "notesAr": "مزامنة محلية أسرع وأدق كلمة بكلمة: طلب واحد للأغاني حتى 8 دقائق، وأجزاء 300 ثانية بالتوازي للأطول، مع الحفاظ على كل الأسطر وعدم الكتابة فوق الكلمات المحفوظة عند الفشل.",
+  "notesEn": "Faster, word-level Local Sync: single request for tracks up to 8 min, 300s x3 parallel chunks for longer ones, every original lyric line preserved (missed lines interpolated), and previous lyrics untouched when coverage is under 60% or sync fails.",
   "releaseNotesAr": [
-    "صفوف الكلمات لا تُعاد رسمها إلا عند تغيّر حالتها.",
-    "إيقاف حركة الخلفية عند الإيقاف المؤقت أو الإغلاق.",
-    "نبضات زنبركية للغلاف والسطر النشط وأزرار التحكم."
+    "طلب واحد لكامل الأغنية (حتى 8 دقائق / 15MB) بدون تقطيع.",
+    "طوابع زمنية لكل كلمة بصيغة Enhanced LRC مع الحفاظ على النص والتشكيل الأصلي.",
+    "لا حفظ إذا كانت المطابقة أقل من 60%، فتبقى الكلمات السابقة كما هي."
   ],
   "releaseNotesEn": [
-    "Lyric rows re-render only when their own state changes; 80ms throttled glow tick.",
-    "Ambient background loops run only while visible and playing.",
-    "Native-driver springs for artwork, active lyric line and transport button presses."
+    "Single-request sync for whole tracks (<=8 min, <15MB), no slicing.",
+    "Per-word timestamps as Enhanced LRC built from the original lyrics text and diacritics.",
+    "No save when under 60% of lines match, so existing synced lyrics stay untouched."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/21fb6e9112ec753bb7a1dd043f2b339a2e985f62/ota/v3/main.jsbundle",
-  "sha256": "077fb7d245b9b776d68a1163bfcae4497fba74458cca4af04c18ba1151b6a9c1",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/421e967b899810db1922ad91419ad0f155668ae0/ota/v3/main.jsbundle",
+  "sha256": "d4aa982185b0e0fa683108d68e1c47413f036e165925c65388172f160aa87310",
   "mandatory": false,
-  "publishedAt": "2027-01-01T11:21:01Z"
+  "publishedAt": "2027-01-01T11:45:48Z"
 }
