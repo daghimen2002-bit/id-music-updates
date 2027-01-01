@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 246,
+  "otaVersion": 247,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.246",
-  "notesAr": "إصلاح تشغيل أغاني القائمة الرئيسية والمشغلة مؤخراً في الخلفية: منع حفظ مسار yt_tmp_ المؤقت في السجل وتوجيه جميع الأغاني التي تملك youtubeVideoId عبر الكاش المؤقت لـ NativeAudio.",
-  "notesEn": "Fix background playback for Home and Recently Played tracks: stop persisting ephemeral yt_tmp_ paths in snapshots and route all YouTube-capable tracks without a stream URL through cacheYouTubeAudioTemp.",
+  "label": "3.0.0-beta.247",
+  "notesAr": "حل جذري لتشغيل أغاني يوتيوب ويوتيوب ميوزك في الخلفية عبر إضافة visitorData وبث HLS الصوتي الأصلي عبر AVPlayer، وإزالة مكتبات iTunes و Deezer بالكامل.",
+  "notesEn": "Fix background playback for protected/PoToken YouTube tracks via visitorData + native AVPlayer HLS audio streaming fallback, and remove all iTunes and Deezer catalog integrations.",
   "releaseNotesAr": [
-    "منع حفظ مسارات yt_tmp_ المؤقتة داخل المشغلة مؤخراً وملفات السنابشوت لتفادي المسارات المنتهية.",
-    "توجيه جميع أغاني القائمة الرئيسية والمشغلة مؤخراً التي تملك معرّف يوتيوب عبر NativeAudio بغض النظر عن حقل source.",
-    "تصحيح فحص وجود الملف عبر NativeFileSystem.exists."
+    "إضافة visitorData تلقائياً لتجاوز قيود LOGIN_REQUIRED في يوتيوب.",
+    "إضافة البث الصوتي الأصلي HLS (m3u8) عبر AVPlayer كبديل فوري عند رفض روابط M4A المباشرة (403).",
+    "إزالة مكتبات iTunes و Deezer نهائياً والاعتماد على YouTube Music و YouTube فقط."
   ],
   "releaseNotesEn": [
-    "Strip ephemeral yt_tmp_ localPath from recentlyPlayed and snapshots so stale paths are never reused.",
-    "Route all Home and Recently Played tracks with youtubeVideoId through cacheYouTubeAudioTemp regardless of track.source.",
-    "Fix NativeFileSystem.exists check in cacheYouTubeAudioTemp."
+    "Fetch and attach fresh YouTube visitorData to eliminate LOGIN_REQUIRED failures.",
+    "Add native AVPlayer HLS audio playlist fallback (hlsManifestUrl) when direct M4A streams return 403.",
+    "Remove iTunes and Deezer catalog integrations completely; use YouTube Music and YouTube exclusively."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/d18b2492235d6a5558971a0332605c0be5896ea4/ota/v3/main.jsbundle",
-  "sha256": "7fc606e4f84f7790f0b08fff81bbc1e149e95598817536f68e33f8ef2b0fbfcb",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/369eb8e641ce452be91c769cfc0db6018153aedb/ota/v3/main.jsbundle",
+  "sha256": "802a13498b06e43afbc0d3bdf5e322aac70fb61d009fd3ae2d6571d97554ba1d",
   "mandatory": false,
-  "publishedAt": "2027-01-01T17:23:30Z"
+  "publishedAt": "2027-01-01T17:34:50Z"
 }
