@@ -1,18 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 260,
+  "otaVersion": 261,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.260",
-  "notesAr": "إصلاح خطأ HTTP 504 في المزامنة: استخدام Google Drive مباشرة لأي جلسة تحتوي على driveAccessToken.",
-  "notesEn": "Fix Sync HTTP 504: always use direct Google Drive sync whenever driveAccessToken is present on the session.",
+  "label": "3.0.0-beta.261",
+  "notesAr": "إصلاح مشكلة مضاعفة مدة الأغنية (إضافة دقائق فارغة) عند تحميل الكاش المؤقت من يوتيوب عبر إيقاف التحميل فور استلام استجابة HTTP 200.",
+  "notesEn": "Fix doubled track duration on temp YouTube audio cache by breaking the chunk loop immediately on HTTP 200.",
   "releaseNotesAr": [
-    "تفعيل المزامنة المباشرة مع Google Drive لأي جلسة تحتوي على driveAccessToken بدون المرور بسيرفر Cloud Run."
+    "إيقاف حلقة التحميل فوراً عند استلام HTTP 200 لتجنب لصق الملف مرتين ومضاعفة مدة الأغنية."
   ],
   "releaseNotesEn": [
-    "Always route Sync through Google Drive directly when driveAccessToken is present."
+    "Break temp cache chunk loop immediately on HTTP 200 so full-file responses are never appended twice."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3520a4d77627ab355185bcb47c8f45cf701d705b/ota/v3/main.jsbundle",
-  "sha256": "58893bf7313548f6dc04428c77fb986d26e67bd81faa8476cd51db73dcad6d36",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/8e8a276ae17c29d224f6d179666756aab7cee360/ota/v3/main.jsbundle",
+  "sha256": "0fab9341d13b7b1333e53a5f7bcbc7f9db9a1735f71956a4a34a554f9ff9acd8",
   "mandatory": false,
-  "publishedAt": "2027-01-01T22:53:34Z"
+  "publishedAt": "2027-01-01T22:56:25Z"
 }
