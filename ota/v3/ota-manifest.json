@@ -1,20 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 238,
+  "otaVersion": 239,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.238",
-  "notesAr": "تكبير زري الإعدادات والإشعارات في الأعلى (44px) وإصلاح خطأ المزامنة السحابية HTTP 500.",
-  "notesEn": "Enlarge top header Settings & Notification buttons (44px) and fix Cloud Sync HTTP 500 via payload sanitization, size cap, and compact retry.",
+  "label": "3.0.0-beta.239",
+  "notesAr": "رفع مهلة انتظار مزامنة الكلمات (Auto-Sync) إلى 5 دقائق للمقاطع الطويلة و3 دقائق ليوتيوب حتى تكتمل المزامنة بدون انقطاع.",
+  "notesEn": "Raise Auto-Sync timeouts (120s chunks / 180s YouTube / 300s local Files API) so long audio and 4G syncs complete without timing out.",
   "releaseNotesAr": [
-    "تكبير زري الإعدادات/الرجوع وجرس الإشعارات إلى 44x44 بأيقونات 23px أوضح.",
-    "إصلاح خطأ المزامنة HTTP 500 عبر إزالة تكرار البيانات الكبيرة وضبط حجم الحمولة وإعادة المحاولة التلقائية بالنسخة المضغوطة."
+    "رفع مهلة الملفات المحلية عبر Gemini Files API إلى 300 ثانية (5 دقائق) للمقاطع الطويلة جداً واتصال 4G.",
+    "رفع مهلة يوتيوب إلى 180 ثانية (3 دقائق) ومقاطع التحليل إلى 120 ثانية."
   ],
   "releaseNotesEn": [
-    "Enlarge top header Settings/Back and Notification Bell buttons to 44x44 with 23px icons.",
-    "Fix Cloud Sync HTTP 500 by sanitizing keys, avoiding oversized v2 metadata duplication, enforcing a <=720KB budget, and auto-retrying with a compact payload."
+    "Raise LOCAL_FILES_TIMEOUT_MS to 300s (5 min) for long local audio files on 4G.",
+    "Raise YT_REQUEST_TIMEOUT_MS to 180s and REQUEST_TIMEOUT_MS to 120s."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a8d434ac5f903a4b4b67b065d7fa42ad383909dc/ota/v3/main.jsbundle",
-  "sha256": "8e9cb20c0fe6ee8e1be0679c481981bbd708a31fe4657bc37d9127783e5dc0b5",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/47cf2f8cfc2cbcd5a45cb5b1914592ce89adf68b/ota/v3/main.jsbundle",
+  "sha256": "023dbb71f1eaf8b32da307061fd0b94bc5917e02de12fa34efc94794f6e7d3b2",
   "mandatory": false,
-  "publishedAt": "2027-01-01T15:36:04Z"
+  "publishedAt": "2027-01-01T15:54:08Z"
 }
