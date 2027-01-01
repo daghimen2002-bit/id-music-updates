@@ -1,18 +1,18 @@
 {
   "channel": "v3",
-  "otaVersion": 252,
+  "otaVersion": 253,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.252",
-  "notesAr": "إصلاح تعليق تسجيل الدخول بحساب Google على «جاري تسجيل الدخول...» في الإعدادات.",
-  "notesEn": "Fix Google sign-in getting stuck on 'Signing in...' in Settings.",
+  "label": "3.0.0-beta.253",
+  "notesAr": "إصلاح رسالة «Network request failed» عند تسجيل الدخول بحساب Google.",
+  "notesEn": "Fix 'Network request failed' when signing in with Google.",
   "releaseNotesAr": [
-    "يكتمل تسجيل الدخول فوراً وتعمل المزامنة في الخلفية مع مهلة للطلب."
+    "يعيد طلب تسجيل الدخول المحاولة تلقائياً بعد العودة من المتصفح."
   ],
   "releaseNotesEn": [
-    "Sign-in completes immediately; library sync now runs in the background with a request timeout."
+    "Sign-in request now retries automatically after returning from the browser."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/be4b742a5ba60fb80a746ad7344d5ca6b4bf3bc7/ota/v3/main.jsbundle",
-  "sha256": "00af6edddc078e858d8d21d77ff461951364f53c5c3974c26c3b7b3a3301db78",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a820223c64ddf6317f7ec530b4e4093027ef3b22/ota/v3/main.jsbundle",
+  "sha256": "6113861910a96bc277c4c07f69149f7b2f77a9b85f5520b4345ef4357efeacc2",
   "mandatory": false,
-  "publishedAt": "2027-01-01T19:30:00Z"
+  "publishedAt": "2027-01-01T20:00:00Z"
 }
