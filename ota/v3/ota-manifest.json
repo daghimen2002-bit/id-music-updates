@@ -1,20 +1,24 @@
 {
   "channel": "v3",
-  "otaVersion": 221,
+  "otaVersion": 222,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.221",
-  "notesAr": "جلسات دائمة لتسجيل الدخول عبر Google دون انتهاء الصلاحية كل ساعة.",
-  "notesEn": "Permanent Google Sign-In session tokens (no 1-hour expiry or re-login required).",
+  "label": "3.0.0-beta.222",
+  "notesAr": "حفظ وضع التكرار بعد إعادة فتح التطبيق وتسريع مزامنة الكلمات بالذكاء الاصطناعي بشكل كبير.",
+  "notesEn": "Persist repeatMode across app restarts and make Gemini vocal/lyrics sync much faster with 6-minute chunks, 4x parallel requests, and progressive updates.",
   "releaseNotesAr": [
-    "استبدال رمز Google المؤقت بجلسة دائمة لا تنتهي صلاحيتها كل ساعة.",
-    "إلغاء الجلسة تلقائياً عند تسجيل الخروج."
+    "حفظ وضع التكرار (إيقاف / واحدة / الكل) فوراً واستعادته تلقائياً عند إعادة تشغيل التطبيق.",
+    "تقسيم المقاطع الصوتية إلى 6 دقائق بدلاً من دقيقة واحدة مع تشغيل 4 طلبات بالتوازي.",
+    "عرض الكلمات المتزامنة تدريجياً فور انتهاء كل مقطع مع إعطاء الأولوية لموضع التشغيل الحالي.",
+    "استخدام gemini-2.5-flash بدون thinkingBudget لتقليل زمن الاستجابة مع بديل gemini-2.0-flash."
   ],
   "releaseNotesEn": [
-    "Exchange short-lived Google access token for a permanent idm_ session token via /api/auth/session.",
-    "Automatic session revocation on Sign Out via /api/auth/logout."
+    "Persist repeatMode (Off / One / All) in FastKV/PersistedState immediately and restore it synchronously on startup.",
+    "Increase vocal-sync chunk size to 6 minutes (360s + 5s overlap) and run up to 4 requests in parallel.",
+    "Prioritize the chunk at the current playback position and stream synced lyrics into the UI/cache as each chunk finishes.",
+    "Use gemini-2.5-flash with thinkingConfig: { thinkingBudget: 0 } and fallback to gemini-2.0-flash for lowest latency."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/a91ca08e6d39978700e8f46bb3d8f56f839b6eab/ota/v3/main.jsbundle",
-  "sha256": "14398fab071813e36da3b3c8a1b2c143d6a70f1435f81f5b4e6381855769363f",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/9db3f87040845b04d943c84612eaff7baeba9b84/ota/v3/main.jsbundle",
+  "sha256": "734bc7eecaca993bc5fb094cb3092bd3e0a1ccd7eaba44bccb2ac1bbf147ef03",
   "mandatory": false,
-  "publishedAt": "2027-01-01T06:41:27Z"
+  "publishedAt": "2027-01-01T08:33:25Z"
 }
