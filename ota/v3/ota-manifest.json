@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 311,
+  "otaVersion": 312,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.311",
-  "notesAr": "إصلاح توقف مشغّل يوتيوب الفوري في وضع الأغنية وإصلاح استيراد الملفات الصوتية من تطبيق الملفات.",
-  "notesEn": "Fix immediate YouTube pause in Song mode (opacity 1 behind artwork) and fix audio file import from iPhone Files.",
+  "label": "3.0.0-beta.312",
+  "notesAr": "إصلاح توقف مشغّل يوتيوب الفوري وتشغيل الخلفية لنسخة البناء 310 عبر guardJSOverride بدون الحاجة لإعادة بناء IPA.",
+  "notesEn": "Build-310-safe OTA fix for immediate YouTube pause and background playback via guardJSOverride.",
   "releaseNotesAr": [
-    "إبقاء مشغّل يوتيوب بشفافية كاملة خلف الغلاف في وضع الأغنية لمنع WebKit في iOS 26 من إيقافه تلقائياً.",
-    "استخدام النسخ المتزامن المباشر عند استيراد الأغاني من تطبيق الملفات لمنع iOS من حذف الملفات المؤقتة قبل نسخها."
+    "منع إرسال أحداث paused العابرة إلى Swift في بناء 310 عندما لا يكون المستخدم قد أوقف التشغيل، لمنع التوقف الفوري وتعطل الخلفية.",
+    "إزالة استدعاء v.pause() / mp.pauseVideo() من معالج رسالة userPaused داخل الـ iframe.",
+    "الحفاظ على تزييف visibilityState ومعالجات mediaSession والاستئناف في الخلفية."
   ],
   "releaseNotesEn": [
-    "Keep YouTube WebView at full opacity behind album art in Song mode so iOS 26 WebKit does not auto-pause it.",
-    "Use synchronous file copy importer in handleImportFiles so iOS does not delete temporary asCopy files before copy."
+    "Prevent transient YouTube paused events from triggering Build 310 Swift auto-userPaused bug.",
+    "Remove v.pause() / mp.pauseVideo() from the iframe userPaused message handler.",
+    "Preserve visibility spoofing, mediaSession handlers, and background-only auto-resume."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2119f292b176453ee32f424fe2263bd251b40cc0/ota/v3/main.jsbundle",
-  "sha256": "aa272224a19770c7960df7ede822b32d0fe947405c4753766fa5cc41efe43c53",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b476cb6f546e579073b077a42b9564c1cf351e7d/ota/v3/main.jsbundle",
+  "sha256": "28eb2accc3816795e4e428ed7d1187ae38e8b3feecdae5aefc906cc5d3844874",
   "mandatory": false,
-  "publishedAt": "2027-01-02T13:25:28Z"
+  "publishedAt": "2027-01-02T14:27:12Z"
 }
