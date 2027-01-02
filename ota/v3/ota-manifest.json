@@ -1,11 +1,11 @@
 {
-  "otaVersion": 325,
-  "label": "3.0.0-beta.325",
+  "otaVersion": 326,
+  "label": "3.0.0-beta.326",
   "channel": "v3",
   "minBinaryVersion": "3.0.0",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cf5367547a2d5f9b3c4273becd06191e36bf8b68/ota/v3/main.jsbundle",
-  "sha256": "d85d1608024fe134cd0634ed914cb9ae0086ca6b2dd6b00943a01467344c3125",
-  "size": 2854282,
-  "releasedAt": "2027-01-02T20:54:56Z",
-  "notes": "Full Build #29/11dda18 UI & features (Home, Videos, Library + Reorder Library Tabs, Sync, Lyrics, Settings, Search, Speed Dial, frosted Mini Player, 22px-inset floating 4-tab Water Capsule bar with drag haptics) with 100% Build #16 (dd8c735) IDYouTubeView & native-bridge compatibility."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ce5d08b700ede36bdd7972eabd469eeabaa3e498/ota/v3/main.jsbundle",
+  "sha256": "ee3882e26ab324a8f5c5ca1658d3a104b4aedf2f0427ae02add455108ac5b4bc",
+  "size": 2848726,
+  "releasedAt": "2027-01-02T21:01:03Z",
+  "notes": "Route 100% of online YouTube tracks directly to Build #16 native IDYouTubeView, remove Song Mode Only & YouTube Playback Engine toggles from Settings, and use large 32px bold Apple Music leading-aligned titles on Home, Videos, Library, and Search."
 }
