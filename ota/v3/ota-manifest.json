@@ -1,20 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 316,
+  "otaVersion": 317,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.316",
-  "notesAr": "إضافة خيار في الإعدادات للتبديل بين مشغّل يوتيوب الأصلي (Swift) والمشغّل الصوتي المباشر (AVPlayer) مع حفظ الإعداد تلقائياً.",
-  "notesEn": "Add persisted Settings toggle to switch between Native YouTube Player (Swift) and Direct AVPlayer Audio Stream.",
+  "label": "3.0.0-beta.317",
+  "notesAr": "إضافة خيار «وضعية الأغنية فقط (بدون فيديو)» لتشغيل جميع أغاني يوتيوب صوتياً عبر AVPlayer مع إعادة محاولة تلقائية وتجهيز مسبق للأغنية التالية.",
+  "notesEn": "Add persisted Song Mode Only (Audio-Only) toggle routing all YouTube playback through native AVPlayer with 1x cache-cleared retry and next-track pre-warming.",
   "releaseNotesAr": [
-    "إضافة مفتاح «مشغّل يوتيوب الأصلي (Swift)» في الإعدادات (افتراضياً متوقف على الآيفون لصوت مباشر مستقر ومفعّل على الآيباد لفيديو يوتيوب المدمج).",
-    "منع تداخل الصوت عند التبديل بين المشغّلين مع الحفظ التلقائي للإعداد."
+    "إضافة مفتاح «وضعية الأغنية فقط (بدون فيديو)» في الإعدادات (مفعّل افتراضياً لأعلى ثبات على الآيفون والآيباد).",
+    "تشغيل جميع أغاني يوتيوب صوتياً عبر AVPlayer مع إعادة محاولة تلقائية وتجهيز مسبق للأغنية التالية في قائمة التشغيل.",
+    "مزامنة حالة زر التشغيل/الإيقاف تلقائياً عند العودة من الخلفية ومنع تداخل الصوت عند التبديل."
   ],
   "releaseNotesEn": [
-    "Added \"Native YouTube Player (Swift)\" toggle in Settings (defaults to OFF / Direct AVPlayer on iPhone, ON / Native Swift Video on iPad).",
-    "Prevents dual-audio overlap when toggling and persists user preference."
+    "Added \"Song Mode Only (Audio-Only)\" toggle in Settings (enabled by default for maximum stability on iPhone & iPad).",
+    "Routes YouTube playback through native AVPlayer with 1x cache-cleared retry and next-track pre-warming.",
+    "Synced NativeAudio Play/Pause state on foreground return and stopped active playback on toggle to prevent dual audio."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/36140c248eccab953b22197993530e6f8f948733/ota/v3/main.jsbundle",
-  "sha256": "b7a107359407fe6387e5472b9f7115bf8eb0cacd1f76c11ae8395986d7a5655e",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3123bb9eb81a40910cda238da7f5471b1e4ebb71/ota/v3/main.jsbundle",
+  "sha256": "e15c2cbb9e926a6e9a3597c2aebb9cd9ada8419bbd6686529125ea3087dd82ad",
   "mandatory": false,
-  "publishedAt": "2027-01-02T16:40:02Z"
+  "publishedAt": "2027-01-02T16:54:32Z"
 }
