@@ -1,20 +1,24 @@
 {
   "channel": "v3",
-  "otaVersion": 266,
+  "otaVersion": 267,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.266",
-  "notesAr": "إصلاح الكبسولة الزجاجية (الأيقونات فوق العدسة ومكبّرة)، وإصلاح تعليق تسجيل الدخول عبر Google/Apple.",
-  "notesEn": "Fix glass lens covering tab icons; fix Google/Apple sign-in stuck state.",
+  "label": "3.0.0-beta.267",
+  "notesAr": "إضافة زر lyrics لتفريغ الصوت بكلمات متزامنة عبر Gemini، وتحسين دعم المقاطع المكررة، وزيادة شفافية الكبسولة السفلية.",
+  "notesEn": "Add Gemini verbatim lyrics transcription button, repeat-aware lyrics sync, and more transparent bottom glass capsule.",
   "releaseNotesAr": [
-    "الأيقونات والنصوص تظهر فوق العدسة الزجاجية وتتكبّر عند التحديد.",
-    "زر Google لا يتعطل بعد محاولة Apple، ومهلة لتسجيل Apple."
+    "إضافة زر lyrics بجانب الكلمات لتفريغ كل ما يقوله المغني عبر Gemini API وإضاءة الكلمة المنطوقة.",
+    "تحسين المزامنة لحفظ المقاطع المكررة والكورس في أماكنها الصحيحة عند إعادتها.",
+    "زيادة شفافية الكبسولة الزجاجية السفلية مع بلور بسيط لتبقى واضحة.",
+    "حماية مؤقت الاستئناف بعد التقديم ±10 ثوانٍ حتى لا يعود للتشغيل إذا أوقفته."
   ],
   "releaseNotesEn": [
-    "Icons/labels render above the glass lens and magnify when active.",
-    "Google button no longer blocked by Apple attempt; Apple timeout added."
+    "Added lyrics button next to Lyrics/Up Next to transcribe sung audio verbatim with Gemini word timestamps.",
+    "Improved sync prompt and LRC builder to preserve repeated verses and choruses.",
+    "Increased bottom glass capsule transparency with a subtle blur.",
+    "Guarded post-seek resume timer so pausing right after seeking stays paused."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ca6ed10912c48f4634ead22947a38b3634628c17/ota/v3/main.jsbundle",
-  "sha256": "b4b9e70c02d2888946bb6f630267ce5b07ce379a8042c2911fb9c7abe78718f8",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ad374be73bf4ef51c4da5bf3cc0bd469261c340a/ota/v3/main.jsbundle",
+  "sha256": "73c26f0a224696211b3bb09d8c7990bdb0b4c1e317ef41d229d9a7d3f0aa24b1",
   "mandatory": false,
-  "publishedAt": "2027-01-02T08:00:00Z"
+  "publishedAt": "2027-01-02T08:20:00Z"
 }
