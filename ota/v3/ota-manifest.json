@@ -1,11 +1,11 @@
 {
-  "otaVersion": 328,
-  "label": "3.0.0-beta.328",
+  "otaVersion": 329,
+  "label": "3.0.0-beta.329",
   "channel": "v3",
   "minBinaryVersion": "3.0.0",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/877cf3d1e7866b3db014fb9fa9c18641fff87a80/ota/v3/main.jsbundle",
-  "sha256": "e6feee0e65c26d4585ed3882d045b718d6e85df1e3f39c66202ed5bc76a7abd5",
-  "size": 2846504,
-  "releasedAt": "2027-01-02T21:40:29Z",
-  "notes": "Clean 3-button lyrics toolbar (✨ AI Sync, Edit, Delete), disable auto online lyrics fetch for local/downloaded tracks, manual-only ultra-lightweight Cloud Sync (Speed Dial, pinned tracks, latest 50 history) with red error styling, plus all Build #16 UI & IDYouTubeView fixes."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/f34b10e16c789803558b001d64663d2817f752f5/ota/v3/main.jsbundle",
+  "sha256": "9df4241d619145abb1d1e3e310ac942cf624a12abe8e10d7d1d23f0a10b044d1",
+  "size": 2845733,
+  "releasedAt": "2027-01-02T21:45:24Z",
+  "notes": "Swap header Bell & Settings buttons ([Bell] inner, [Gear] outer, mirrored in RTL) with crisp elevated 44x44 circles, and upgrade bottom 4-tab bar tap & drag haptics to medium impact."
 }
