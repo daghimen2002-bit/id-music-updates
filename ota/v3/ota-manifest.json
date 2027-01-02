@@ -1,10 +1,10 @@
 {
-  "otaVersion": 322,
-  "label": "3.0.0-beta.322",
+  "otaVersion": 323,
+  "label": "3.0.0-beta.323",
   "channel": "v3",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3a158628e4eff28c325fcc16ed8efd7758312ddc/ota/v3/main.jsbundle",
-  "sha256": "43ff44b9a916c2095e6fd6919e727e80ebc2663895a9cc7cd03b3bcf9657a522",
-  "size": 2854087,
-  "releasedAt": "2027-01-02T20:14:36Z",
-  "notes": "iOS 26 Liquid Glass UI layout: centered header with frosted top-right Settings & Bell SF Symbol buttons, 4-tab frosted floating capsule bar with interactive press-and-drag water capsule and light selection haptic ticks (Build #16 compatible + native IDLiquidTabBarView on Build 7382a6c)."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e70625b3744a45f33b27df7bd8402ff867daca91/ota/v3/main.jsbundle",
+  "sha256": "f3bd5c48919a3fc7b82b19a2440563cce671168a77baffb0ac47b952ad1e330e",
+  "size": 2854316,
+  "releasedAt": "2027-01-02T20:20:25Z",
+  "notes": "Exact pixel-level iOS 26 UI: 56px frosted Home header with centered 20px/26px title and right-aligned 44x44 buttons, plus 22px-inset floating 4-tab cool-glass capsule (height 62, radius 31) with cool-gray water capsule pill and drag haptic ticks."
 }
