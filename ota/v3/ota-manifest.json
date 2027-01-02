@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 312,
+  "otaVersion": 313,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.312",
-  "notesAr": "إصلاح توقف مشغّل يوتيوب الفوري وتشغيل الخلفية لنسخة البناء 310 عبر guardJSOverride بدون الحاجة لإعادة بناء IPA.",
-  "notesEn": "Build-310-safe OTA fix for immediate YouTube pause and background playback via guardJSOverride.",
+  "label": "3.0.0-beta.313",
+  "notesAr": "إزالة معالجات navigator.mediaSession في JS لإيقاف حلقة التوقف التلقائي بعد 0.5 ثانية في مشغّل يوتيوب مع بقاء أزرار شاشة القفل عبر Swift.",
+  "notesEn": "Remove JS navigator.mediaSession handlers to eliminate the 0.5s YouTube self-pause loop while native MPRemoteCommandCenter handles Lock Screen controls.",
   "releaseNotesAr": [
-    "منع إرسال أحداث paused العابرة إلى Swift في بناء 310 عندما لا يكون المستخدم قد أوقف التشغيل، لمنع التوقف الفوري وتعطل الخلفية.",
+    "إزالة installMediaSessionHandlers() التي كانت تتسبب في إيقاف يوتيوب تلقائياً بعد 0.5 ثانية عند تحديث شاشة القفل.",
     "إزالة استدعاء v.pause() / mp.pauseVideo() من معالج رسالة userPaused داخل الـ iframe.",
-    "الحفاظ على تزييف visibilityState ومعالجات mediaSession والاستئناف في الخلفية."
+    "الحفاظ على تزييف visibilityState والاستئناف الآمن في الخلفية."
   ],
   "releaseNotesEn": [
-    "Prevent transient YouTube paused events from triggering Build 310 Swift auto-userPaused bug.",
-    "Remove v.pause() / mp.pauseVideo() from the iframe userPaused message handler.",
-    "Preserve visibility spoofing, mediaSession handlers, and background-only auto-resume."
+    "Removed installMediaSessionHandlers() which caused WebKit to fire a pause action 0.5s after play started.",
+    "Removed v.pause() / mp.pauseVideo() from the iframe userPaused message handler.",
+    "Preserved visibility spoofing, __idytGetVideo, safeSeekVideo, and background-only rate-limited auto-resume."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/b476cb6f546e579073b077a42b9564c1cf351e7d/ota/v3/main.jsbundle",
-  "sha256": "28eb2accc3816795e4e428ed7d1187ae38e8b3feecdae5aefc906cc5d3844874",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c9dad45d9162aa0b79c35a5eb6545a18d36f2ee0/ota/v3/main.jsbundle",
+  "sha256": "d194fd4180cb5c8c29efdb451bab0dccf42a7a53c9300dba5ebd87b253870849",
   "mandatory": false,
-  "publishedAt": "2027-01-02T14:27:12Z"
+  "publishedAt": "2027-01-02T14:35:07Z"
 }
