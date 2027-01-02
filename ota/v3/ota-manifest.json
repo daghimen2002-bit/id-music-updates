@@ -1,22 +1,26 @@
 {
   "channel": "v3",
-  "otaVersion": 314,
+  "otaVersion": 315,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.314",
-  "notesAr": "تشغيل أغاني يوتيوب مباشرة عبر مشغّل الصوت الأصلي AVPlayer (واجهة + خلفية + شاشة القفل + المعادل + الكلمات) مع بديل تلقائي للمشغّل المدمج.",
-  "notesEn": "Route YouTube tracks through native AVPlayer (foreground, background, Lock Screen, EQ, and lyrics) via resolveYouTubeBackgroundPlayable with automatic fallback.",
+  "label": "3.0.0-beta.315",
+  "notesAr": "إصلاح تسجيل الدخول عبر Google وإزالة زر Apple، تقليل شفافية المشغّل المصغّر، استعادة مشغّل يوتيوب الأصلي مع مزامنة الحالة، تجميد Speed Dial، وإزالة النقطة الخضراء من الكلمات.",
+  "notesEn": "Fix Google Sign-In fallback & remove Apple Sign-In, frosted Mini Player, restore native IDYouTubeView with AppState sync, freeze Home Speed Dial, and remove green dot in Lyrics.",
   "releaseNotesAr": [
-    "تجاوز WKWebView وتشغيل أغاني يوتيوب عبر resolveYouTubeBackgroundPlayable ومشغّل الصوت الأصلي IDAudioModule (AVPlayer).",
-    "تشغيل سلس في الواجهة والخلفية مع أزرار شاشة القفل والمعادل الصوتي والكلمات المتزامنة.",
-    "الرجوع التلقائي إلى IDYouTubeView فقط إذا تعذّر استخراج رابط البث المباشر."
+    "إزالة زر تسجيل الدخول عبر Apple وتحسين معالجة روابط OAuth والبديل التلقائي لـ Google Sign-In.",
+    "زيادة عتامة التجميد الزجاجي للمشغّل المصغّر فقط لمنع تداخل الخلفية مع العنوان.",
+    "استعادة IDYouTubeView الأصلي كمشغّل يوتيوب أساسي مع مزامنة زر التشغيل/الإيقاف عند العودة من الخلفية.",
+    "تجميد قائمة Speed Dial في الرئيسية أثناء الجلسة لمنع إعادة الترتيب عند العودة للتطبيق.",
+    "إزالة النقطة الخضراء من ترويسة قسم الكلمات."
   ],
   "releaseNotesEn": [
-    "Bypass WKWebView and play YouTube tracks natively via resolveYouTubeBackgroundPlayable and IDAudioModule (AVPlayer).",
-    "Full native foreground, background, Lock Screen controls, EQ, and synced lyrics support.",
-    "Automatic fallback to IDYouTubeView only if direct stream resolution returns null."
+    "Removed Sign in with Apple UI and improved Google Sign-In OAuth parsing + browser fallback.",
+    "Increased frost opacity on Mini Player only (variant=\"mini\") for crisp readability.",
+    "Restored native IDYouTubeView as primary YouTube player with AppState active UI sync.",
+    "Froze Home Speed Dial during app session by removing foreground-return reshuffle.",
+    "Removed the 8x8 green dot indicator from the Lyrics header."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/695239ae797a79f76fb21fe9d04bb95316cb6d3c/ota/v3/main.jsbundle",
-  "sha256": "596dc084e40c9b3100175ce3f5f015e6c4c337592a4f0baea70e2129a617d400",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/94ef9bd491c37b4de70b97c3e22af1ea02bf6466/ota/v3/main.jsbundle",
+  "sha256": "9cf3655b08f5a4687f8dc245b111e4562643533c2bf7e3b5c91c3eb172eef1e5",
   "mandatory": false,
-  "publishedAt": "2027-01-02T14:53:07Z"
+  "publishedAt": "2027-01-02T16:29:22Z"
 }
