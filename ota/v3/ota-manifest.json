@@ -1,11 +1,11 @@
 {
-  "otaVersion": 326,
-  "label": "3.0.0-beta.326",
+  "otaVersion": 327,
+  "label": "3.0.0-beta.327",
   "channel": "v3",
   "minBinaryVersion": "3.0.0",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ce5d08b700ede36bdd7972eabd469eeabaa3e498/ota/v3/main.jsbundle",
-  "sha256": "ee3882e26ab324a8f5c5ca1658d3a104b4aedf2f0427ae02add455108ac5b4bc",
-  "size": 2848726,
-  "releasedAt": "2027-01-02T21:01:03Z",
-  "notes": "Route 100% of online YouTube tracks directly to Build #16 native IDYouTubeView, remove Song Mode Only & YouTube Playback Engine toggles from Settings, and use large 32px bold Apple Music leading-aligned titles on Home, Videos, Library, and Search."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7b38167a4c828c3581fb27893169c378bfc359b0/ota/v3/main.jsbundle",
+  "sha256": "84af010b96cde9b4c48617098fa8d1595b6657fba2a133ae089c8081d9819103",
+  "size": 2851619,
+  "releasedAt": "2027-01-02T21:22:49Z",
+  "notes": "Replace lyrics & Share buttons with ONE manual ✨ AI Sync (✨ مزامنة) button, Build #16-compatible pure-JS <=12MB inlineData & >12MB Files API upload, gemini-transcribe-1 primary with gemini-3.5-flash-lite fallback, exact word-level Enhanced LRC timestamps, plus all OTA #326 Build #16 UI & IDYouTubeView fixes."
 }
