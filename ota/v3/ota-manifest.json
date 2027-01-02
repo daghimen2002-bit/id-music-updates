@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 301,
+  "otaVersion": 302,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.301",
-  "notesAr": "إصلاح تقطيع تشغيل يوتيوب داخل التطبيق وتفعيل أزرار التحكم من شاشة القفل ومركز التحكم عبر تحديث هوائي.",
-  "notesEn": "Fix YouTube pause/play loop inside the app and enable Lock Screen & Control Center controls via OTA.",
+  "label": "3.0.0-beta.302",
+  "notesAr": "إصلاح التوقف الفوري لمشغل يوتيوب داخل التطبيق وإيقاف حلقة التقطيع مع بقاء أزرار شاشة القفل شغالة.",
+  "notesEn": "Fix immediate YouTube stop inside the app by removing the play() blocker while keeping the pause-loop fix and Lock Screen controls active.",
   "releaseNotesAr": [
-    "إيقاف حلقة التوقف والتشغيل اللانهائية لأغاني يوتيوب داخل التطبيق عبر حارس ذكي في customInjectedJS يمنع إعادة التشغيل اللحظية بعد الـ buffering.",
-    "إزالة تعارض أوامر التشغيل المزدوجة في مشغّل يوتيوب داخل التطبيق.",
-    "استبدال معالجات mediaSession الفارغة (noop) بمعالجات حقيقية تعمل مع أزرار شاشة القفل وControl Center (تشغيل/إيقاف، ±10 ثوانٍ، التالي/السابق، وشريط التقديم)."
+    "إزالة تغليف HTMLMediaElement.prototype.play() الذي كان يوقف تشغيل يوتيوب فوراً داخل التطبيق.",
+    "إيقاف مستمع pause->play التلقائي المتكرر فقط بدون المساس بتشغيل يوتيوب الأصلي.",
+    "إعادة مزامنة __idytUserPaused داخل iframe يوتيوب والإبقاء على أزرار شاشة القفل وControl Center مفعلة."
   ],
   "releaseNotesEn": [
-    "Stopped the infinite YouTube pause/play loop inside the app via a smart customInjectedJS guard that suppresses immediate retries after internal buffering pauses.",
-    "Eliminated duplicate play command triggers inside the YouTube player.",
-    "Replaced noop navigator.mediaSession handlers with real handlers connected to Lock Screen and Control Center controls (play/pause, ±10s, next/prev, seek)."
+    "Removed the HTMLMediaElement.prototype.play() wrapper that caused immediate stopping inside the app.",
+    "Surgically skipped only the native pause->play retry callback without affecting YouTube playback.",
+    "Restored __idytUserPaused iframe sync while keeping real Lock Screen & Control Center handlers active."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/90e811220986a7b9c6a6d94067d50f398dbddb61/ota/v3/main.jsbundle",
-  "sha256": "f15018f934cd8b98a48e600f14e643758adac2d90a00a94a1667b1f05c3cdd50",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/374ecd18f1ad3c637c5493fa204073f605e404d3/ota/v3/main.jsbundle",
+  "sha256": "5c8db98cf981b1d7e5330a3fc31efd0edea3d34d85ed0024f4f738f09d100cc9",
   "mandatory": false,
-  "publishedAt": "2027-01-02T11:32:36Z"
+  "publishedAt": "2027-01-02T11:37:16Z"
 }
