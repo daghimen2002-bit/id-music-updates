@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 313,
+  "otaVersion": 314,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.313",
-  "notesAr": "إزالة معالجات navigator.mediaSession في JS لإيقاف حلقة التوقف التلقائي بعد 0.5 ثانية في مشغّل يوتيوب مع بقاء أزرار شاشة القفل عبر Swift.",
-  "notesEn": "Remove JS navigator.mediaSession handlers to eliminate the 0.5s YouTube self-pause loop while native MPRemoteCommandCenter handles Lock Screen controls.",
+  "label": "3.0.0-beta.314",
+  "notesAr": "تشغيل أغاني يوتيوب مباشرة عبر مشغّل الصوت الأصلي AVPlayer (واجهة + خلفية + شاشة القفل + المعادل + الكلمات) مع بديل تلقائي للمشغّل المدمج.",
+  "notesEn": "Route YouTube tracks through native AVPlayer (foreground, background, Lock Screen, EQ, and lyrics) via resolveYouTubeBackgroundPlayable with automatic fallback.",
   "releaseNotesAr": [
-    "إزالة installMediaSessionHandlers() التي كانت تتسبب في إيقاف يوتيوب تلقائياً بعد 0.5 ثانية عند تحديث شاشة القفل.",
-    "إزالة استدعاء v.pause() / mp.pauseVideo() من معالج رسالة userPaused داخل الـ iframe.",
-    "الحفاظ على تزييف visibilityState والاستئناف الآمن في الخلفية."
+    "تجاوز WKWebView وتشغيل أغاني يوتيوب عبر resolveYouTubeBackgroundPlayable ومشغّل الصوت الأصلي IDAudioModule (AVPlayer).",
+    "تشغيل سلس في الواجهة والخلفية مع أزرار شاشة القفل والمعادل الصوتي والكلمات المتزامنة.",
+    "الرجوع التلقائي إلى IDYouTubeView فقط إذا تعذّر استخراج رابط البث المباشر."
   ],
   "releaseNotesEn": [
-    "Removed installMediaSessionHandlers() which caused WebKit to fire a pause action 0.5s after play started.",
-    "Removed v.pause() / mp.pauseVideo() from the iframe userPaused message handler.",
-    "Preserved visibility spoofing, __idytGetVideo, safeSeekVideo, and background-only rate-limited auto-resume."
+    "Bypass WKWebView and play YouTube tracks natively via resolveYouTubeBackgroundPlayable and IDAudioModule (AVPlayer).",
+    "Full native foreground, background, Lock Screen controls, EQ, and synced lyrics support.",
+    "Automatic fallback to IDYouTubeView only if direct stream resolution returns null."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c9dad45d9162aa0b79c35a5eb6545a18d36f2ee0/ota/v3/main.jsbundle",
-  "sha256": "d194fd4180cb5c8c29efdb451bab0dccf42a7a53c9300dba5ebd87b253870849",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/695239ae797a79f76fb21fe9d04bb95316cb6d3c/ota/v3/main.jsbundle",
+  "sha256": "596dc084e40c9b3100175ce3f5f015e6c4c337592a4f0baea70e2129a617d400",
   "mandatory": false,
-  "publishedAt": "2027-01-02T14:35:07Z"
+  "publishedAt": "2027-01-02T14:53:07Z"
 }
