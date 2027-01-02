@@ -1,24 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 267,
+  "otaVersion": 301,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.267",
-  "notesAr": "إضافة زر lyrics لتفريغ الصوت بكلمات متزامنة عبر Gemini، وتحسين دعم المقاطع المكررة، وزيادة شفافية الكبسولة السفلية.",
-  "notesEn": "Add Gemini verbatim lyrics transcription button, repeat-aware lyrics sync, and more transparent bottom glass capsule.",
+  "label": "3.0.0-beta.301",
+  "notesAr": "إصلاح تقطيع تشغيل يوتيوب داخل التطبيق وتفعيل أزرار التحكم من شاشة القفل ومركز التحكم عبر تحديث هوائي.",
+  "notesEn": "Fix YouTube pause/play loop inside the app and enable Lock Screen & Control Center controls via OTA.",
   "releaseNotesAr": [
-    "إضافة زر lyrics بجانب الكلمات لتفريغ كل ما يقوله المغني عبر Gemini API وإضاءة الكلمة المنطوقة.",
-    "تحسين المزامنة لحفظ المقاطع المكررة والكورس في أماكنها الصحيحة عند إعادتها.",
-    "زيادة شفافية الكبسولة الزجاجية السفلية مع بلور بسيط لتبقى واضحة.",
-    "حماية مؤقت الاستئناف بعد التقديم ±10 ثوانٍ حتى لا يعود للتشغيل إذا أوقفته."
+    "إيقاف حلقة التوقف والتشغيل اللانهائية لأغاني يوتيوب داخل التطبيق عبر حارس ذكي في customInjectedJS يمنع إعادة التشغيل اللحظية بعد الـ buffering.",
+    "إزالة تعارض أوامر التشغيل المزدوجة في مشغّل يوتيوب داخل التطبيق.",
+    "استبدال معالجات mediaSession الفارغة (noop) بمعالجات حقيقية تعمل مع أزرار شاشة القفل وControl Center (تشغيل/إيقاف، ±10 ثوانٍ، التالي/السابق، وشريط التقديم)."
   ],
   "releaseNotesEn": [
-    "Added lyrics button next to Lyrics/Up Next to transcribe sung audio verbatim with Gemini word timestamps.",
-    "Improved sync prompt and LRC builder to preserve repeated verses and choruses.",
-    "Increased bottom glass capsule transparency with a subtle blur.",
-    "Guarded post-seek resume timer so pausing right after seeking stays paused."
+    "Stopped the infinite YouTube pause/play loop inside the app via a smart customInjectedJS guard that suppresses immediate retries after internal buffering pauses.",
+    "Eliminated duplicate play command triggers inside the YouTube player.",
+    "Replaced noop navigator.mediaSession handlers with real handlers connected to Lock Screen and Control Center controls (play/pause, ±10s, next/prev, seek)."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ad374be73bf4ef51c4da5bf3cc0bd469261c340a/ota/v3/main.jsbundle",
-  "sha256": "73c26f0a224696211b3bb09d8c7990bdb0b4c1e317ef41d229d9a7d3f0aa24b1",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/90e811220986a7b9c6a6d94067d50f398dbddb61/ota/v3/main.jsbundle",
+  "sha256": "f15018f934cd8b98a48e600f14e643758adac2d90a00a94a1667b1f05c3cdd50",
   "mandatory": false,
-  "publishedAt": "2027-01-02T08:20:00Z"
+  "publishedAt": "2027-01-02T11:32:36Z"
 }
