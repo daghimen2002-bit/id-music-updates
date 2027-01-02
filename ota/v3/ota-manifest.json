@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 265,
+  "otaVersion": 266,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.265",
-  "notesAr": "إصلاح جذري لتشغيل جميع الأغاني في الخلفية بشكل مستمر دون توقف أو تقطع عند الخروج من التطبيق أو الانتقال للأغنية التالية.",
-  "notesEn": "Fix background playback reliability across all songs so playback never stops on app exit or background queue transitions.",
+  "label": "3.0.0-beta.266",
+  "notesAr": "إصلاح الكبسولة الزجاجية (الأيقونات فوق العدسة ومكبّرة)، وإصلاح تعليق تسجيل الدخول عبر Google/Apple.",
+  "notesEn": "Fix glass lens covering tab icons; fix Google/Apple sign-in stuck state.",
   "releaseNotesAr": [
-    "تجهيز بث الصوت عالي التوافق (HLS) فورياً بأقل من نصف ثانية دون انتظار التحميل الكامل قبل الخروج من التطبيق.",
-    "منع توقف الإيقاف التلقائي لـ WebView عند الخروج من إلغاء الانتقال إلى المشغل الأصلي في الخلفية.",
-    "تشغيل الأغنية التالية في قائمة الانتظار مباشرة عبر المشغل الأصلي في الخلفية دون الحاجة لفتح نافذة يوتيوب."
+    "الأيقونات والنصوص تظهر فوق العدسة الزجاجية وتتكبّر عند التحديد.",
+    "زر Google لا يتعطل بعد محاولة Apple، ومهلة لتسجيل Apple."
   ],
   "releaseNotesEn": [
-    "Fast-path HLS audio stream resolution in under 500ms without blocking on full chunked M4A downloads.",
-    "Prevent WKWebView background auto-pause events from canceling NativeAudio handoff.",
-    "Resolve and play queued YouTube tracks directly via NativeAudio when already in background."
+    "Icons/labels render above the glass lens and magnify when active.",
+    "Google button no longer blocked by Apple attempt; Apple timeout added."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/723f55fb7cdd82c001336283ec64f464ec374586/ota/v3/main.jsbundle",
-  "sha256": "af77d653f1dfb9abce2fddda18258092450600e41c268664fa4e49b6a91cd0ba",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/ca6ed10912c48f4634ead22947a38b3634628c17/ota/v3/main.jsbundle",
+  "sha256": "b4b9e70c02d2888946bb6f630267ce5b07ce379a8042c2911fb9c7abe78718f8",
   "mandatory": false,
-  "publishedAt": "2027-01-02T04:00:00Z"
+  "publishedAt": "2027-01-02T08:00:00Z"
 }
