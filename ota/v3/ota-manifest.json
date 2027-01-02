@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 317,
+  "otaVersion": 318,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.317",
-  "notesAr": "إضافة خيار «وضعية الأغنية فقط (بدون فيديو)» لتشغيل جميع أغاني يوتيوب صوتياً عبر AVPlayer مع إعادة محاولة تلقائية وتجهيز مسبق للأغنية التالية.",
-  "notesEn": "Add persisted Song Mode Only (Audio-Only) toggle routing all YouTube playback through native AVPlayer with 1x cache-cleared retry and next-track pre-warming.",
+  "label": "3.0.0-beta.318",
+  "notesAr": "إصلاح تعليق زر تسجيل الدخول عبر Google بعد اختيار الحساب مع بديل مباشر عبر Google userinfo.",
+  "notesEn": "Fix Google Sign-In hanging on Signing in... after account selection with fast timeout and direct Google userinfo fallback.",
   "releaseNotesAr": [
-    "إضافة مفتاح «وضعية الأغنية فقط (بدون فيديو)» في الإعدادات (مفعّل افتراضياً لأعلى ثبات على الآيفون والآيباد).",
-    "تشغيل جميع أغاني يوتيوب صوتياً عبر AVPlayer مع إعادة محاولة تلقائية وتجهيز مسبق للأغنية التالية في قائمة التشغيل.",
-    "مزامنة حالة زر التشغيل/الإيقاف تلقائياً عند العودة من الخلفية ومنع تداخل الصوت عند التبديل."
+    "تقليص مهلة تبادل جلسة المزامنة من 60 ثانية إلى محاولتين سريعتين (6 ثوانٍ) حتى لا يعلّق زر Signing in.",
+    "إضافة بديل مباشر عبر googleapis.com/oauth2/v3/userinfo لإكمال تسجيل الدخول فوراً."
   ],
   "releaseNotesEn": [
-    "Added \"Song Mode Only (Audio-Only)\" toggle in Settings (enabled by default for maximum stability on iPhone & iPad).",
-    "Routes YouTube playback through native AVPlayer with 1x cache-cleared retry and next-track pre-warming.",
-    "Synced NativeAudio Play/Pause state on foreground return and stopped active playback on toggle to prevent dual audio."
+    "Reduced sync session exchange timeout from 60s to 2 fast 6s attempts so Signing in... never hangs.",
+    "Added direct Google userinfo API fallback to complete sign-in immediately."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/3123bb9eb81a40910cda238da7f5471b1e4ebb71/ota/v3/main.jsbundle",
-  "sha256": "e15c2cbb9e926a6e9a3597c2aebb9cd9ada8419bbd6686529125ea3087dd82ad",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/99ee48c21c8862234ca1b3163e2de2b2bd9ef0b5/ota/v3/main.jsbundle",
+  "sha256": "e690fc12181b6a0d1d857c184ad4b77f53e5e22ec3c7026ca40ee88993b84cc9",
   "mandatory": false,
-  "publishedAt": "2027-01-02T16:54:32Z"
+  "publishedAt": "2027-01-02T17:11:12Z"
 }
