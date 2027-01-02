@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 302,
+  "otaVersion": 303,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.302",
-  "notesAr": "إصلاح التوقف الفوري لمشغل يوتيوب داخل التطبيق وإيقاف حلقة التقطيع مع بقاء أزرار شاشة القفل شغالة.",
-  "notesEn": "Fix immediate YouTube stop inside the app by removing the play() blocker while keeping the pause-loop fix and Lock Screen controls active.",
+  "label": "3.0.0-beta.303",
+  "notesAr": "التراجع الكامل عن حقن JS المؤقت في مشغل يوتيوب لإزالة مشكلة التوقف الفوري.",
+  "notesEn": "Fully reverted temporary customInjectedJS YouTube patch to stop the immediate-pause regression.",
   "releaseNotesAr": [
-    "إزالة تغليف HTMLMediaElement.prototype.play() الذي كان يوقف تشغيل يوتيوب فوراً داخل التطبيق.",
-    "إيقاف مستمع pause->play التلقائي المتكرر فقط بدون المساس بتشغيل يوتيوب الأصلي.",
-    "إعادة مزامنة __idytUserPaused داخل iframe يوتيوب والإبقاء على أزرار شاشة القفل وControl Center مفعلة."
+    "إزالة حقن customInjectedJS المؤقت الذي سبّب توقف يوتيوب فوراً داخل التطبيق.",
+    "إعادة YouTubePlayerModal إلى الحالة النظيفة المطابقة للنسخة المثبتة.",
+    "مشكلة حلقة التقطيع وأزرار شاشة القفل مصدرها كود Swift الأصلي وتتطلب إصلاحاً وبناء IPA جديداً."
   ],
   "releaseNotesEn": [
-    "Removed the HTMLMediaElement.prototype.play() wrapper that caused immediate stopping inside the app.",
-    "Surgically skipped only the native pause->play retry callback without affecting YouTube playback.",
-    "Restored __idytUserPaused iframe sync while keeping real Lock Screen & Control Center handlers active."
+    "Removed temporary customInjectedJS patch that caused immediate YouTube stop inside the app.",
+    "Restored YouTubePlayerModal to the clean state matching the installed binary.",
+    "The remaining pause/play loop and Lock Screen control bugs live in native Swift and require a proper IPA rebuild."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/374ecd18f1ad3c637c5493fa204073f605e404d3/ota/v3/main.jsbundle",
-  "sha256": "5c8db98cf981b1d7e5330a3fc31efd0edea3d34d85ed0024f4f738f09d100cc9",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/478e5fd57b317406e407f5f1e8127fcd6787df61/ota/v3/main.jsbundle",
+  "sha256": "d8f83606db30ccd93b54aeeeabe2ec2c203d1c5257856b67d828006b0bcf7e5c",
   "mandatory": false,
-  "publishedAt": "2027-01-02T11:37:16Z"
+  "publishedAt": "2027-01-02T11:42:41Z"
 }
