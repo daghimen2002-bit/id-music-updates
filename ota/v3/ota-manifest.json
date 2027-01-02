@@ -1,11 +1,11 @@
 {
-  "otaVersion": 324,
-  "label": "3.0.0-beta.324",
+  "otaVersion": 325,
+  "label": "3.0.0-beta.325",
   "channel": "v3",
   "minBinaryVersion": "3.0.0",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/65d13c4176e20e7b2d62e7eded5f6e5bb4f48ea9/ota/v3/main.jsbundle",
-  "sha256": "6e1eddbdf02709960ab0f996b08042a0a680c3f3ba6f06d7b56c041b16faa049",
-  "size": 2667479,
-  "releasedAt": "2027-01-02T20:44:22Z",
-  "notes": "Isolated Build #16 (dd8c735) OTA: unclipped 56px frosted Home header with top-right Settings & Bell SF Symbol buttons, polished Recently Played shelf, and 22px-inset 4-tab floating frosted capsule bar with interactive water capsule & drag haptics."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/cf5367547a2d5f9b3c4273becd06191e36bf8b68/ota/v3/main.jsbundle",
+  "sha256": "d85d1608024fe134cd0634ed914cb9ae0086ca6b2dd6b00943a01467344c3125",
+  "size": 2854282,
+  "releasedAt": "2027-01-02T20:54:56Z",
+  "notes": "Full Build #29/11dda18 UI & features (Home, Videos, Library + Reorder Library Tabs, Sync, Lyrics, Settings, Search, Speed Dial, frosted Mini Player, 22px-inset floating 4-tab Water Capsule bar with drag haptics) with 100% Build #16 (dd8c735) IDYouTubeView & native-bridge compatibility."
 }
