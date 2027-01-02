@@ -1,20 +1,24 @@
 {
   "channel": "v3",
-  "otaVersion": 318,
+  "otaVersion": 319,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.318",
-  "notesAr": "إصلاح تعليق زر تسجيل الدخول عبر Google بعد اختيار الحساب مع بديل مباشر عبر Google userinfo.",
-  "notesEn": "Fix Google Sign-In hanging on Signing in... after account selection with fast timeout and direct Google userinfo fallback.",
+  "label": "3.0.0-beta.319",
+  "notesAr": "تسجيل Google عبر Safari مباشرة، شبكة الرئيسية بالأكثر استماعاً وتثبيت ثابت بدون خلط عشوائي، إزالة يوتيوب سويفت نهائياً، وإزالة محرك اهتزاز أبل.",
+  "notesEn": "Direct Safari Google Sign-In, deterministic Most-Played + fixed Pinned Home Speed Dial, removed Swift YouTube player and Apple IDMusicHaptics.",
   "releaseNotesAr": [
-    "تقليص مهلة تبادل جلسة المزامنة من 60 ثانية إلى محاولتين سريعتين (6 ثوانٍ) حتى لا يعلّق زر Signing in.",
-    "إضافة بديل مباشر عبر googleapis.com/oauth2/v3/userinfo لإكمال تسجيل الدخول فوراً."
+    "فتح متصفح Safari مباشرة لتسجيل الدخول عبر Google بدون تعليق.",
+    "ترتيب شبكة القائمة الرئيسية (Speed Dial) بالأغاني المثبّتة أولاً بشكل ثابت ثم الأكثر استماعاً بدون أي تغيير عشوائي.",
+    "إزالة مشغّل يوتيوب سويفت نهائياً والاعتماد على الصوت المباشر ومشغّل المتصفح (IDYouTubeEmbedView).",
+    "إزالة محرك اهتزاز أبل (IDMusicHaptics) نهائياً والاعتماد على محرك اهتزاز التطبيق فقط."
   ],
   "releaseNotesEn": [
-    "Reduced sync session exchange timeout from 60s to 2 fast 6s attempts so Signing in... never hangs.",
-    "Added direct Google userinfo API fallback to complete sign-in immediately."
+    "Open real Safari directly for Google Sign-In so it never hangs.",
+    "Home Speed Dial now shows fixed pinned tracks first followed by most-played tracks with zero random shuffling.",
+    "Removed Swift YouTube player completely; uses Direct Audio (AVPlayer) and YouTube Music Web embed.",
+    "Disabled Apple IDMusicHaptics completely; uses app haptics engine only."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/99ee48c21c8862234ca1b3163e2de2b2bd9ef0b5/ota/v3/main.jsbundle",
-  "sha256": "e690fc12181b6a0d1d857c184ad4b77f53e5e22ec3c7026ca40ee88993b84cc9",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/094c12d37ce286b445701551efad6dd88172ef4c/ota/v3/main.jsbundle",
+  "sha256": "89e955a0130b679c1bcef7bf9bed094bf6092e9259c32c106aed816c67ef7bf0",
   "mandatory": false,
-  "publishedAt": "2027-01-02T17:11:12Z"
+  "publishedAt": "2027-01-02T17:56:11Z"
 }
