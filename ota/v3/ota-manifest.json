@@ -1,22 +1,20 @@
 {
   "channel": "v3",
-  "otaVersion": 303,
+  "otaVersion": 311,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.303",
-  "notesAr": "التراجع الكامل عن حقن JS المؤقت في مشغل يوتيوب لإزالة مشكلة التوقف الفوري.",
-  "notesEn": "Fully reverted temporary customInjectedJS YouTube patch to stop the immediate-pause regression.",
+  "label": "3.0.0-beta.311",
+  "notesAr": "إصلاح توقف مشغّل يوتيوب الفوري في وضع الأغنية وإصلاح استيراد الملفات الصوتية من تطبيق الملفات.",
+  "notesEn": "Fix immediate YouTube pause in Song mode (opacity 1 behind artwork) and fix audio file import from iPhone Files.",
   "releaseNotesAr": [
-    "إزالة حقن customInjectedJS المؤقت الذي سبّب توقف يوتيوب فوراً داخل التطبيق.",
-    "إعادة YouTubePlayerModal إلى الحالة النظيفة المطابقة للنسخة المثبتة.",
-    "مشكلة حلقة التقطيع وأزرار شاشة القفل مصدرها كود Swift الأصلي وتتطلب إصلاحاً وبناء IPA جديداً."
+    "إبقاء مشغّل يوتيوب بشفافية كاملة خلف الغلاف في وضع الأغنية لمنع WebKit في iOS 26 من إيقافه تلقائياً.",
+    "استخدام النسخ المتزامن المباشر عند استيراد الأغاني من تطبيق الملفات لمنع iOS من حذف الملفات المؤقتة قبل نسخها."
   ],
   "releaseNotesEn": [
-    "Removed temporary customInjectedJS patch that caused immediate YouTube stop inside the app.",
-    "Restored YouTubePlayerModal to the clean state matching the installed binary.",
-    "The remaining pause/play loop and Lock Screen control bugs live in native Swift and require a proper IPA rebuild."
+    "Keep YouTube WebView at full opacity behind album art in Song mode so iOS 26 WebKit does not auto-pause it.",
+    "Use synchronous file copy importer in handleImportFiles so iOS does not delete temporary asCopy files before copy."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/478e5fd57b317406e407f5f1e8127fcd6787df61/ota/v3/main.jsbundle",
-  "sha256": "d8f83606db30ccd93b54aeeeabe2ec2c203d1c5257856b67d828006b0bcf7e5c",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/2119f292b176453ee32f424fe2263bd251b40cc0/ota/v3/main.jsbundle",
+  "sha256": "aa272224a19770c7960df7ede822b32d0fe947405c4753766fa5cc41efe43c53",
   "mandatory": false,
-  "publishedAt": "2027-01-02T11:42:41Z"
+  "publishedAt": "2027-01-02T13:25:28Z"
 }
