@@ -1,22 +1,10 @@
 {
+  "otaVersion": 321,
+  "label": "3.0.0-beta.321",
   "channel": "v3",
-  "otaVersion": 320,
-  "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.320",
-  "notesAr": "استعادة تشغيل الخلفية عبر AVAudioSessionCategoryPlayback، إزالة التقطيع عند تبديل الأغاني في AVPlayer، وتسريع العودة للواجهة بدون تجميد.",
-  "notesEn": "Restore AVAudioSessionCategoryPlayback for background audio, remove NativeAudio.pause() on AVPlayer track switches, and eliminate foreground-return stutter.",
-  "releaseNotesAr": [
-    "تهيئة AVAudioSessionCategoryPlayback تلقائياً عند الإقلاع وقبل التشغيل لاستعادة الصوت في الخلفية 100%.",
-    "إزالة استدعاء NativeAudio.pause() قبل تبديل الأغاني في AVPlayer لمنع تجميد الواجهة والتشغيل التلقائي السلس.",
-    "إزالة إعادة التصيير الثقيلة عند العودة للواجهة مع الحفاظ على مزامنة زر التشغيل/الإيقاف."
-  ],
-  "releaseNotesEn": [
-    "Prime AVAudioSessionCategoryPlayback via IDSpeechModule.stopListening on mount and before first AVPlayer play for rock-solid background audio.",
-    "Removed NativeAudio.pause() before AVPlayer track switches so next/previous/auto-next play immediately without UI lag.",
-    "Removed full-tree setResumeTick re-render on foreground return for instant, glitch-free resume."
-  ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/aa084ce9d59add08b7a0edefcb14c09e00dbbdc4/ota/v3/main.jsbundle",
-  "sha256": "10950fbd08c83b8b456a8dcb304defea4b24430bb8440e5774a4b7f1fdd5e1e2",
-  "mandatory": false,
-  "publishedAt": "2027-01-02T18:56:43Z"
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/c788ec9e478213084ce85bf79312233d32e5efb7/ota/v3/main.jsbundle",
+  "sha256": "66f1643e1c81469eec2c49c420bd208095b0b5b0623d3ee14d9c69a982564de0",
+  "size": 2856266,
+  "releasedAt": "2027-01-02T19:14:03Z",
+  "notes": "Fix YouTube & Mini Player buttons (remove dead NativeYouTubeControl hijack), eliminate 15Hz playback lag & FastKV micro-freezes, re-prime AVAudioSessionCategoryPlayback on resume, migrate legacy swift engine to avplayer."
 }
