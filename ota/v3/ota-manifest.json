@@ -1,24 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 319,
+  "otaVersion": 320,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.319",
-  "notesAr": "تسجيل Google عبر Safari مباشرة، شبكة الرئيسية بالأكثر استماعاً وتثبيت ثابت بدون خلط عشوائي، إزالة يوتيوب سويفت نهائياً، وإزالة محرك اهتزاز أبل.",
-  "notesEn": "Direct Safari Google Sign-In, deterministic Most-Played + fixed Pinned Home Speed Dial, removed Swift YouTube player and Apple IDMusicHaptics.",
+  "label": "3.0.0-beta.320",
+  "notesAr": "استعادة تشغيل الخلفية عبر AVAudioSessionCategoryPlayback، إزالة التقطيع عند تبديل الأغاني في AVPlayer، وتسريع العودة للواجهة بدون تجميد.",
+  "notesEn": "Restore AVAudioSessionCategoryPlayback for background audio, remove NativeAudio.pause() on AVPlayer track switches, and eliminate foreground-return stutter.",
   "releaseNotesAr": [
-    "فتح متصفح Safari مباشرة لتسجيل الدخول عبر Google بدون تعليق.",
-    "ترتيب شبكة القائمة الرئيسية (Speed Dial) بالأغاني المثبّتة أولاً بشكل ثابت ثم الأكثر استماعاً بدون أي تغيير عشوائي.",
-    "إزالة مشغّل يوتيوب سويفت نهائياً والاعتماد على الصوت المباشر ومشغّل المتصفح (IDYouTubeEmbedView).",
-    "إزالة محرك اهتزاز أبل (IDMusicHaptics) نهائياً والاعتماد على محرك اهتزاز التطبيق فقط."
+    "تهيئة AVAudioSessionCategoryPlayback تلقائياً عند الإقلاع وقبل التشغيل لاستعادة الصوت في الخلفية 100%.",
+    "إزالة استدعاء NativeAudio.pause() قبل تبديل الأغاني في AVPlayer لمنع تجميد الواجهة والتشغيل التلقائي السلس.",
+    "إزالة إعادة التصيير الثقيلة عند العودة للواجهة مع الحفاظ على مزامنة زر التشغيل/الإيقاف."
   ],
   "releaseNotesEn": [
-    "Open real Safari directly for Google Sign-In so it never hangs.",
-    "Home Speed Dial now shows fixed pinned tracks first followed by most-played tracks with zero random shuffling.",
-    "Removed Swift YouTube player completely; uses Direct Audio (AVPlayer) and YouTube Music Web embed.",
-    "Disabled Apple IDMusicHaptics completely; uses app haptics engine only."
+    "Prime AVAudioSessionCategoryPlayback via IDSpeechModule.stopListening on mount and before first AVPlayer play for rock-solid background audio.",
+    "Removed NativeAudio.pause() before AVPlayer track switches so next/previous/auto-next play immediately without UI lag.",
+    "Removed full-tree setResumeTick re-render on foreground return for instant, glitch-free resume."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/094c12d37ce286b445701551efad6dd88172ef4c/ota/v3/main.jsbundle",
-  "sha256": "89e955a0130b679c1bcef7bf9bed094bf6092e9259c32c106aed816c67ef7bf0",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/aa084ce9d59add08b7a0edefcb14c09e00dbbdc4/ota/v3/main.jsbundle",
+  "sha256": "10950fbd08c83b8b456a8dcb304defea4b24430bb8440e5774a4b7f1fdd5e1e2",
   "mandatory": false,
-  "publishedAt": "2027-01-02T17:56:11Z"
+  "publishedAt": "2027-01-02T18:56:43Z"
 }
