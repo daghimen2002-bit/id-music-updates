@@ -1,10 +1,11 @@
 {
-  "otaVersion": 323,
-  "label": "3.0.0-beta.323",
+  "otaVersion": 324,
+  "label": "3.0.0-beta.324",
   "channel": "v3",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/e70625b3744a45f33b27df7bd8402ff867daca91/ota/v3/main.jsbundle",
-  "sha256": "f3bd5c48919a3fc7b82b19a2440563cce671168a77baffb0ac47b952ad1e330e",
-  "size": 2854316,
-  "releasedAt": "2027-01-02T20:20:25Z",
-  "notes": "Exact pixel-level iOS 26 UI: 56px frosted Home header with centered 20px/26px title and right-aligned 44x44 buttons, plus 22px-inset floating 4-tab cool-glass capsule (height 62, radius 31) with cool-gray water capsule pill and drag haptic ticks."
+  "minBinaryVersion": "3.0.0",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/65d13c4176e20e7b2d62e7eded5f6e5bb4f48ea9/ota/v3/main.jsbundle",
+  "sha256": "6e1eddbdf02709960ab0f996b08042a0a680c3f3ba6f06d7b56c041b16faa049",
+  "size": 2667479,
+  "releasedAt": "2027-01-02T20:44:22Z",
+  "notes": "Isolated Build #16 (dd8c735) OTA: unclipped 56px frosted Home header with top-right Settings & Bell SF Symbol buttons, polished Recently Played shelf, and 22px-inset 4-tab floating frosted capsule bar with interactive water capsule & drag haptics."
 }
