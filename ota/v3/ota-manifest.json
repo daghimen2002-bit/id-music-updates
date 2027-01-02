@@ -1,22 +1,22 @@
 {
   "channel": "v3",
-  "otaVersion": 264,
+  "otaVersion": 265,
   "minBinaryVersion": "3.0.0",
-  "label": "3.0.0-beta.264",
-  "notesAr": "تطوير شبكة Speed Dial لتجديد الأغاني غير المثبتة بأغانٍ ذات صلة عند فتح التطبيق أو السحب للتحديث، مع حماية كاملة للأغاني المثبتة ودعم الأوفلاين.",
-  "notesEn": "Continuously refresh non-pinned Speed Dial tiles with related songs on app launch and pull-to-refresh, preserving pinned tracks and offline fallback.",
+  "label": "3.0.0-beta.265",
+  "notesAr": "إصلاح جذري لتشغيل جميع الأغاني في الخلفية بشكل مستمر دون توقف أو تقطع عند الخروج من التطبيق أو الانتقال للأغنية التالية.",
+  "notesEn": "Fix background playback reliability across all songs so playback never stops on app exit or background queue transitions.",
   "releaseNotesAr": [
-    "حماية الأغاني المثبتة (Pinned) في بداية شبكة Speed Dial بنفس ترتيبها دون تغيير أو تكرار.",
-    "تجديد باقي مربعات الشبكة بأغانٍ ذات صلة عبر تدوير البذور عند كل فتح للتطبيق وعند السحب للتحديث.",
-    "دعم الأوفلاين بالتبديل السلس لأغاني المكتبة المحلية بدون وميض أو فراغات، مع قفل لمنع تداخل التحديثات المتكررة."
+    "تجهيز بث الصوت عالي التوافق (HLS) فورياً بأقل من نصف ثانية دون انتظار التحميل الكامل قبل الخروج من التطبيق.",
+    "منع توقف الإيقاف التلقائي لـ WebView عند الخروج من إلغاء الانتقال إلى المشغل الأصلي في الخلفية.",
+    "تشغيل الأغنية التالية في قائمة الانتظار مباشرة عبر المشغل الأصلي في الخلفية دون الحاجة لفتح نافذة يوتيوب."
   ],
   "releaseNotesEn": [
-    "Keep pinned Speed Dial tracks strictly fixed in place and order without replacement or duplication.",
-    "Refresh non-pinned Speed Dial tiles with related YouTube Music tracks using rotating seeds on app launch and pull-to-refresh.",
-    "Add seamless offline fallback from local library tracks without flicker or empty slots, plus an in-flight lock against rapid pull-to-refresh."
+    "Fast-path HLS audio stream resolution in under 500ms without blocking on full chunked M4A downloads.",
+    "Prevent WKWebView background auto-pause events from canceling NativeAudio handoff.",
+    "Resolve and play queued YouTube tracks directly via NativeAudio when already in background."
   ],
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/5489d82ddfc379f6854ecb1eb339ab714a532667/ota/v3/main.jsbundle",
-  "sha256": "cb52e9f5e03d55839f0a327809ba460709bc4f1f93f9ec4d546103fcbc1b03dd",
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/723f55fb7cdd82c001336283ec64f464ec374586/ota/v3/main.jsbundle",
+  "sha256": "af77d653f1dfb9abce2fddda18258092450600e41c268664fa4e49b6a91cd0ba",
   "mandatory": false,
-  "publishedAt": "2027-01-02T03:45:00Z"
+  "publishedAt": "2027-01-02T04:00:00Z"
 }
