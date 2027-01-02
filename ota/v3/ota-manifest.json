@@ -1,11 +1,11 @@
 {
-  "otaVersion": 327,
-  "label": "3.0.0-beta.327",
+  "otaVersion": 328,
+  "label": "3.0.0-beta.328",
   "channel": "v3",
   "minBinaryVersion": "3.0.0",
-  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/7b38167a4c828c3581fb27893169c378bfc359b0/ota/v3/main.jsbundle",
-  "sha256": "84af010b96cde9b4c48617098fa8d1595b6657fba2a133ae089c8081d9819103",
-  "size": 2851619,
-  "releasedAt": "2027-01-02T21:22:49Z",
-  "notes": "Replace lyrics & Share buttons with ONE manual ✨ AI Sync (✨ مزامنة) button, Build #16-compatible pure-JS <=12MB inlineData & >12MB Files API upload, gemini-transcribe-1 primary with gemini-3.5-flash-lite fallback, exact word-level Enhanced LRC timestamps, plus all OTA #326 Build #16 UI & IDYouTubeView fixes."
+  "bundleUrl": "https://raw.githubusercontent.com/daghimen2002-bit/id-music-updates/877cf3d1e7866b3db014fb9fa9c18641fff87a80/ota/v3/main.jsbundle",
+  "sha256": "e6feee0e65c26d4585ed3882d045b718d6e85df1e3f39c66202ed5bc76a7abd5",
+  "size": 2846504,
+  "releasedAt": "2027-01-02T21:40:29Z",
+  "notes": "Clean 3-button lyrics toolbar (✨ AI Sync, Edit, Delete), disable auto online lyrics fetch for local/downloaded tracks, manual-only ultra-lightweight Cloud Sync (Speed Dial, pinned tracks, latest 50 history) with red error styling, plus all Build #16 UI & IDYouTubeView fixes."
 }
